@@ -18,12 +18,12 @@ notes: "<p><span style='color:rgb(76, 76, 76); font-family:&quot;Avenir Next W01
   \ their globally important cultural or natural interest and require appropriate\
   \ management and protection measures.</span></p>"
 organization: City of Edinburgh Council
-original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::edinburgh-world-heritage-site
+original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/9a58e8a82ad2409284673951cd16d691_9
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::edinburgh-world-heritage-site
+  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/9a58e8a82ad2409284673951cd16d691_9
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://edinburghcouncilmaps.info/arcgis/rest/services/Localplans/LDP2030/MapServer/9

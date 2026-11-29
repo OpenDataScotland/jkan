@@ -37,12 +37,12 @@ notes: "<p><span style='font-size: 16px;'>Population estimates are based on the 
   \ <li><span style='word-spacing: normal;'>The international migration data was finalised\
   \ in May 2025.</span></li>\n </ul>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::stirling-council-mid-year-population-estimates-2024-briefing-note
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/25954287fded4e0b9dad0ceee6c6931c
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::stirling-council-mid-year-population-estimates-2024-briefing-note
+  url: https://data-stirling-council.hub.arcgis.com/apps/25954287fded4e0b9dad0ceee6c6931c
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.reports.esriuk.com/view-report/25954287fded4e0b9dad0ceee6c6931c

@@ -24,15 +24,15 @@ notes: "<div><b>output area centroids scotland's census 2022 - open data</b></di
   <div><ul><li>Local Authority Code</li><li>Local Authority</li><li>Output Area Code</li><li>Master\
   \ Postcode</li><li>Easting (X)</li><li>Northing (Y)</li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::output-area-centroids-scotlands-census-2022-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/87be06d59f4340dea7d2db7ad5675546_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::output-area-centroids-scotlands-census-2022-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/87be06d59f4340dea7d2db7ad5675546_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/census_2022_output_area_centroids/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/census_2022_output_area_centroids/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/87be06d59f4340dea7d2db7ad5675546/csv?layers=0

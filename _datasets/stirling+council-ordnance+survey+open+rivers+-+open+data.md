@@ -2,7 +2,7 @@
 category:
 - Food and Environment
 date_created: '2022-06-09'
-date_updated: '2024-07-26'
+date_updated: '2025-03-22'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<p><b>This dataset is published as Open Data</b><div><br /></div><div><div>What\
@@ -16,15 +16,15 @@ notes: "<p><b>This dataset is published as Open Data</b><div><br /></div><div><d
   \ water bodies and watercourses map data. These include freshwater rivers, tidal\
   \ estuaries and canals.</li></ul></div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::ordnance-survey-open-rivers-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/89888f40acf246f496ac5ecb08792f6a_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::ordnance-survey-open-rivers-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/89888f40acf246f496ac5ecb08792f6a_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/os_open_rivers_watercourse/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/os_open_rivers_watercourse/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/89888f40acf246f496ac5ecb08792f6a/csv?layers=0

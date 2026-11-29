@@ -34,12 +34,12 @@ notes: "<p style='box-sizing:border-box; margin-top:0px; margin-bottom:0px; padd
   and detail your interest in the dashboard, including if you are a member of Glasgow\
   \ Chamber of Commerce.</p>"
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::city-centre-performance-dashboard
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/b1ab62981a49488780849856ca40066a
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::city-centre-performance-dashboard
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/b1ab62981a49488780849856ca40066a
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.glasgowchamberofcommerce.com/city-centre-recovery-dashboard/city-centre-performance-dashboard/

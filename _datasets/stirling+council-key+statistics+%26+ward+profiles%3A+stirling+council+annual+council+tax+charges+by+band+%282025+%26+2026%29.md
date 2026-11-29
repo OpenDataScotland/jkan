@@ -19,12 +19,12 @@ notes: '<p><strong>Key Statistics &amp; Ward Profiles: Stirling Council Annual C
 
   <p>This file is for download only.&nbsp;</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::key-statistics-ward-profiles-stirling-council-annual-council-tax-charges-by-band-2025-2026
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/0977a2dc3ca545fab1b94bb5d7b803bf
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::key-statistics-ward-profiles-stirling-council-annual-council-tax-charges-by-band-2025-2026
+  url: https://data-stirling-council.hub.arcgis.com/datasets/0977a2dc3ca545fab1b94bb5d7b803bf
 schema: default
 title: 'Key Statistics & Ward Profiles: Stirling Council Annual Council Tax Charges
   by Band (2025 & 2026)'

@@ -4,7 +4,7 @@ category:
 - Parks / Recreation
 - Sport and Leisure
 date_created: '2022-04-24'
-date_updated: '2026-01-29'
+date_updated: '2024-08-01'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div><b>This dataset is published as Open Data</b></div>\n<div><br /></div>\n\
@@ -20,15 +20,15 @@ notes: "<div><b>This dataset is published as Open Data</b></div>\n<div><br /></d
   \ public and promote sustainable social and economic development of the communities\
   \ of the area.</div></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-loch-lomond-and-trossachs-national-park-boundary
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/8e9a38d7c2104f299f2cf4a185450e4f_8
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-loch-lomond-and-trossachs-national-park-boundary
+  url: https://data-stirling-council.hub.arcgis.com/datasets/8e9a38d7c2104f299f2cf4a185450e4f_8
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Boundaries_Loch_Lomond_and_Trossachs_National_Park/FeatureServer/8
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Boundaries_Loch_Lomond_and_Trossachs_National_Park/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/8e9a38d7c2104f299f2cf4a185450e4f/csv?layers=8

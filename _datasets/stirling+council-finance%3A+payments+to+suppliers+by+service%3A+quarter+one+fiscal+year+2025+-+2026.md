@@ -31,42 +31,15 @@ notes: "<div style='color:#40566c; font-size:24px; line-height:1.25; margin:0 0 
   \ may appear in multiple records, reflecting expenditure recorded against different\
   \ services, cost centres or accounting periods.</p></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::finance-payments-to-suppliers-by-service-quarter-one-fiscal-year-2025-2026
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/0e99418ab065468e8df5193ac6aaa24f_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::finance-payments-to-suppliers-by-service-quarter-one-fiscal-year-2025-2026
+  url: https://data-stirling-council.hub.arcgis.com/maps/0e99418ab065468e8df5193ac6aaa24f_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/payments_to_suppliers_by_service_quarter_one_2025_2026/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/0e99418ab065468e8df5193ac6aaa24f/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/0e99418ab065468e8df5193ac6aaa24f/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/0e99418ab065468e8df5193ac6aaa24f/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/0e99418ab065468e8df5193ac6aaa24f/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/0e99418ab065468e8df5193ac6aaa24f/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/0e99418ab065468e8df5193ac6aaa24f/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/0e99418ab065468e8df5193ac6aaa24f/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/0e99418ab065468e8df5193ac6aaa24f/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/0e99418ab065468e8df5193ac6aaa24f/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/payments_to_suppliers_by_service_quarter_one_2025_2026/FeatureServer
 schema: default
 title: 'Finance: Payments to Suppliers by Service: Quarter One Fiscal Year 2025 -
   2026'

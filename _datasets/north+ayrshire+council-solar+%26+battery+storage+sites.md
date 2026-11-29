@@ -16,12 +16,12 @@ notes: "<p>This dataset shows polygon boundaries of approved planning applicatio
   \ (Uniform) and by checking consultations from the Scottish Government\u2019s Energy\
   \ Consents Unit.</p>"
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::solar-battery-storage-sites
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/3401750eb901440084415389b06b40d5_2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::solar-battery-storage-sites
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/3401750eb901440084415389b06b40d5_2
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/ArcGISPortal/Open_Data_Portal_6/FeatureServer/2

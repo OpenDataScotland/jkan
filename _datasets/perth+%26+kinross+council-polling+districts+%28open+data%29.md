@@ -13,15 +13,15 @@ notes: <div style='text-align:Left;font-size:12pt'><p><span>Parliamentary pollin
   of the 2017 Electoral Ward boundaries. Adjustments may occur over time to reflect
   new house building or in order to fit in with other electoral administrative boundaries.</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::polling-districts-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/14c74ffb5c3542bc9908b7a440089f9a_86
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::polling-districts-open-data
+  url: https://data.pkc.gov.uk/datasets/14c74ffb5c3542bc9908b7a440089f9a_86
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Polling_Districts_open_data/FeatureServer/86
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Polling_Districts_open_data/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/14c74ffb5c3542bc9908b7a440089f9a/csv?layers=86

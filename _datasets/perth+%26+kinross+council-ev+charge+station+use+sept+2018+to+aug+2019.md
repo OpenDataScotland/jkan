@@ -12,12 +12,12 @@ notes: <p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Nex
   Kinross Council's EV charging stations under the ChargePlace Scotland scheme. Includes
   anonymous data from each individual charging session.</span></p>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::ev-charge-station-use-sept-2018-to-aug-2019
+original_dataset_link: https://data.pkc.gov.uk/datasets/ca6cae3df2624832a2eaf678f2eabee8
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::ev-charge-station-use-sept-2018-to-aug-2019
+  url: https://data.pkc.gov.uk/datasets/ca6cae3df2624832a2eaf678f2eabee8
 schema: default
 title: EV Charge Station Use Sept 2018 to Aug 2019
 ---

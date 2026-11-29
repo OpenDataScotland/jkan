@@ -7,15 +7,15 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: Stirling Council
 notes: '<p>Published Update: June 2026</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::local-nature-conservation-sites-updated-2026
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/c218c01f76044a70a449285097f72b95_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::local-nature-conservation-sites-updated-2026
+  url: https://data-stirling-council.hub.arcgis.com/datasets/c218c01f76044a70a449285097f72b95_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/local_nature_conservation_sites_2026/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/local_nature_conservation_sites_2026/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c218c01f76044a70a449285097f72b95/csv?layers=0

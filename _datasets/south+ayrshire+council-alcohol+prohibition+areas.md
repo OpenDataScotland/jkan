@@ -2,10 +2,10 @@
 category:
 - Health and Social Care
 date_created: '2023-10-16'
-date_updated: '2025-01-22'
+date_updated: '2025-01-21'
 license: No licence
 maintainer: South Ayrshire Council
-notes: ''
+notes: <p>{{description}}</p>
 organization: South Ayrshire Council
 original_dataset_link: https://maps-southayrshire.opendata.arcgis.com/datasets/a9d427675fa84a7fb1ae654ee14cf263_33
 records: null

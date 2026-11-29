@@ -5,7 +5,7 @@ category:
 - Law and Licensing
 - Planning and Development
 date_created: '2026-07-16'
-date_updated: '2026-07-16'
+date_updated: '2026-07-24'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<p><strong>Overview</strong></p>
@@ -30,15 +30,15 @@ notes: '<p><strong>Overview</strong></p>
   Government Licence v3.0. Appropriate attribution should be included when using or
   sharing the dataset.</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::polling-districts-stirling-council-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/6cc46fb0c441488da9f9dec770434ed7_1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::polling-districts-stirling-council-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/6cc46fb0c441488da9f9dec770434ed7_1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_council_polling_districts/FeatureServer/1
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_council_polling_districts/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/6cc46fb0c441488da9f9dec770434ed7/csv?layers=1

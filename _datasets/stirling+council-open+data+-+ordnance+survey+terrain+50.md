@@ -4,7 +4,7 @@ category:
 - Food and Environment
 - Transportation
 date_created: '2023-07-11'
-date_updated: '2023-07-11'
+date_updated: '2024-07-27'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div><b>This dataset is published as Open Data.</b></div>\n<div><br /></div>\n\
@@ -25,15 +25,15 @@ notes: "<div><b>This dataset is published as Open Data.</b></div>\n<div><br /></
   \ estuaries.</li><li>Take account of tides</li><li>The contours dataset also includes\
   \ mean high and low water boundaries.</li></ul></div></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-ordnance-survey-terrain-50
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/96d11a39d2234bc78a8287a51635e0de_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-ordnance-survey-terrain-50
+  url: https://data-stirling-council.hub.arcgis.com/datasets/96d11a39d2234bc78a8287a51635e0de_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/os_terrain50/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/os_terrain50/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/96d11a39d2234bc78a8287a51635e0de/csv?layers=0

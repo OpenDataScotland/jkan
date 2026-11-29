@@ -10,15 +10,15 @@ notes: <p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Nex
   W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif;
   font-size:16px;'>National Cycle Network routes within the Edinburgh Council boundary</span></p>
 organization: City of Edinburgh Council
-original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::national-cycle-network-1
+original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/84bc093ed8024a3a8ad0c666f3a48da5_44
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::national-cycle-network-1
+  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/84bc093ed8024a3a8ad0c666f3a48da5_44
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/FgpikkYuSUOuITxp/arcgis/rest/services/National_Cycle_Network/FeatureServer/44
+  url: https://services-eu1.arcgis.com/FgpikkYuSUOuITxp/arcgis/rest/services/National_Cycle_Network/FeatureServer
 - format: CSV
   name: CSV
   url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/api/download/v1/items/84bc093ed8024a3a8ad0c666f3a48da5/csv?layers=44

@@ -12,18 +12,18 @@ notes: '<div>Coverage data from mobile and fixed telecoms operators, as of May 2
 
   <div><br /></div>'
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/GlasgowGIS::broadband-coverage
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/maps/2058de1e6685468abbe0fdb5ad1e137f
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/GlasgowGIS::broadband-coverage
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/maps/2058de1e6685468abbe0fdb5ad1e137f
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://www.mapping.glasgow.gov.uk/arcgis_web/rest/services/OPEN_DATA/Broadband_Coverage/MapServer/0
+  url: https://www.mapping.glasgow.gov.uk/arcgis_web/rest/services/OPEN_DATA/Broadband_Coverage/MapServer
 - format: OGC WMS
   name: OGC WMS
-  url: https://www.mapping.glasgow.gov.uk/arcgis_web/services/OPEN_DATA/Broadband_Coverage/MapServer/WMSServer?request=GetCapabilities&service=WMS
+  url: https://www.mapping.glasgow.gov.uk/arcgis_web/services/OPEN_DATA/Broadband_Coverage/MapServer
 - format: CSV
   name: CSV
   url: https://open-data-design-glasgowgis.hub.arcgis.com/api/download/v1/items/2058de1e6685468abbe0fdb5ad1e137f/csv?layers=0

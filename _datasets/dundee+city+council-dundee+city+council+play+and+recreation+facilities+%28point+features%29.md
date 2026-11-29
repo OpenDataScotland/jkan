@@ -9,7 +9,7 @@ category:
 - Sport and Leisure
 - Transportation
 date_created: '2024-09-24'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: '<p><strong>Overview</strong></p>
@@ -45,15 +45,15 @@ notes: '<p><strong>Overview</strong></p>
   Dundee City.</li><li>Facilitates informed decision-making regarding facility upgrades,
   accessibility improvements, and maintenance scheduling.</li></ul>'
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-city-council-play-and-recreation-facilities-point-features
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/210351f6652942c392fe7a9371408ea5_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-city-council-play-and-recreation-facilities-point-features
+  url: https://data.dundeecity.gov.uk/datasets/210351f6652942c392fe7a9371408ea5_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Play_Space/FeatureServer/0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Play_Space/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/210351f6652942c392fe7a9371408ea5/csv?layers=0

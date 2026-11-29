@@ -21,15 +21,15 @@ notes: '<div>All taxis and private hire cars operating in the Stirling Council a
   Road), Stirling</li><li>Main Street, Drymen</li><li>Train Station, Dunblane (opposite
   Train Station)</li></ul></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::taxi-rank-locations-2024-public-transport-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/ff430cddce494e32b0691c12bba4bf29_5
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::taxi-rank-locations-2024-public-transport-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/ff430cddce494e32b0691c12bba4bf29_5
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Taxi_Rank_Locations/FeatureServer/5
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Taxi_Rank_Locations/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ff430cddce494e32b0691c12bba4bf29/csv?layers=5

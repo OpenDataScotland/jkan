@@ -7,12 +7,12 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: North Ayrshire Council
 notes: <p>Location of Household Waste Recycling Centres within North Ayrshire</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::recycling-centres
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/cf2a62be1d31495d98b95c4e6ead2fdd_3
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::recycling-centres
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/cf2a62be1d31495d98b95c4e6ead2fdd_3
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal2/MapServer/3

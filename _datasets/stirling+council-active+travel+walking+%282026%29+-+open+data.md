@@ -25,42 +25,15 @@ notes: '<p>Stirling Council currently has a number of sensors deployed in the St
   In addition, where a fault may have occurred, a device can return a range of nil
   activity.</div></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::active-travel-walking-2026-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/b04f2891f31b439e818f4590a79e3d39_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::active-travel-walking-2026-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/b04f2891f31b439e818f4590a79e3d39_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/sc_active_travel_sensors_walking_2026/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b04f2891f31b439e818f4590a79e3d39/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b04f2891f31b439e818f4590a79e3d39/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b04f2891f31b439e818f4590a79e3d39/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b04f2891f31b439e818f4590a79e3d39/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b04f2891f31b439e818f4590a79e3d39/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b04f2891f31b439e818f4590a79e3d39/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b04f2891f31b439e818f4590a79e3d39/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b04f2891f31b439e818f4590a79e3d39/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b04f2891f31b439e818f4590a79e3d39/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/sc_active_travel_sensors_walking_2026/FeatureServer
 schema: default
 title: Active travel walking (2026) - open data
 ---

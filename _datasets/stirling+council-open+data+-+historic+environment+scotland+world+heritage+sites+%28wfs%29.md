@@ -23,12 +23,12 @@ notes: '<div><b>This dataset is published as Open Data</b></div>
   <div>https://inspire.hes.scot/arcgis/services/HES/HES_Designations/MapServer/WFSServer?request=GetCapabilities&amp;service=WFS<br
   /></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::open-data-historic-environment-scotland-world-heritage-sites-wfs
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/9d7a641da06444d0ba37132029fc17db
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::open-data-historic-environment-scotland-world-heritage-sites-wfs
+  url: https://data-stirling-council.hub.arcgis.com/maps/9d7a641da06444d0ba37132029fc17db
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://inspire.hes.scot/arcgis/services/HES/HES_Designations/MapServer/WFSServer

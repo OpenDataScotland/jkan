@@ -7,7 +7,7 @@ category:
 - Law and Licensing
 - Transportation
 date_created: '2024-07-27'
-date_updated: '2024-07-27'
+date_updated: '2026-08-13'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div><b>This dataset is published as Open Data and covers financial year 2024/25.\
@@ -22,42 +22,15 @@ notes: "<div><b>This dataset is published as Open Data and covers financial year
   \ issued</li></ul><div>Parking and Permits - Stirling Council website:\_<a href='https://www.stirling.gov.uk/roads-transport-and-parking/parking-and-permits/pay-or-appeal-a-parking-fine/'\
   \ target='_blank' rel='nofollow ugc noopener noreferrer'><b>LINK</b></a></div></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::penalty-charge-notices-2024-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/8e9a87eea33747498d96a6d42b565f72_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::penalty-charge-notices-2024-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/8e9a87eea33747498d96a6d42b565f72_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_penalty_charge_notices_2024/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/8e9a87eea33747498d96a6d42b565f72/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/8e9a87eea33747498d96a6d42b565f72/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/8e9a87eea33747498d96a6d42b565f72/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/8e9a87eea33747498d96a6d42b565f72/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/8e9a87eea33747498d96a6d42b565f72/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/8e9a87eea33747498d96a6d42b565f72/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/8e9a87eea33747498d96a6d42b565f72/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/8e9a87eea33747498d96a6d42b565f72/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/8e9a87eea33747498d96a6d42b565f72/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_penalty_charge_notices_2024/FeatureServer
 schema: default
 title: Penalty charge notices (2024) - open data
 ---

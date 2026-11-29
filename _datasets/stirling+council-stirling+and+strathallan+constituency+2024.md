@@ -16,12 +16,12 @@ notes: '<p>The new Stirling and Strathallan constituency consists of 7 multi-mem
 
   <p>And part of Strathallan from the Ochil and South Perthshire constituency.</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::stirling-and-strathallan-constituency-2024
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/d237de065d2044e494deea69d1279349
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::stirling-and-strathallan-constituency-2024
+  url: https://data-stirling-council.hub.arcgis.com/apps/d237de065d2044e494deea69d1279349
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://storymaps.arcgis.com/stories/d237de065d2044e494deea69d1279349

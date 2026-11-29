@@ -6,7 +6,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2024-07-20'
-date_updated: '2024-07-31'
+date_updated: '2024-07-20'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<p><b>This dataset is published as Open Data. Scotland's Census 2022 - Ethnic\
@@ -29,42 +29,15 @@ notes: "<p><b>This dataset is published as Open Data. Scotland's Census 2022 - E
   \ identifies a 2019 Council Area.</li><li>Master Postcode: Postcode assigned as\
   \ the Master Postcode for Output Area.</li></ul></div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scotlands-census-2022-ethnic-groupings
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/834199683be64ce38a7060a3beaccd3d_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scotlands-census-2022-ethnic-groupings
+  url: https://data-stirling-council.hub.arcgis.com/maps/834199683be64ce38a7060a3beaccd3d_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scotlands_census_2022_ethnic_grouping/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/834199683be64ce38a7060a3beaccd3d/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/834199683be64ce38a7060a3beaccd3d/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/834199683be64ce38a7060a3beaccd3d/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/834199683be64ce38a7060a3beaccd3d/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/834199683be64ce38a7060a3beaccd3d/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/834199683be64ce38a7060a3beaccd3d/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/834199683be64ce38a7060a3beaccd3d/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/834199683be64ce38a7060a3beaccd3d/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/834199683be64ce38a7060a3beaccd3d/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scotlands_census_2022_ethnic_grouping/FeatureServer
 schema: default
 title: Scotland's census 2022 - ethnic groupings
 ---

@@ -5,7 +5,7 @@ category:
 - Health and Social Care
 - Housing and Estates
 date_created: '2026-05-10'
-date_updated: '2026-11-07'
+date_updated: '2026-05-10'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div>Extract of electronic burial records for St Thomas Cemetery managed and\
@@ -24,42 +24,15 @@ notes: "<div>Extract of electronic burial records for St Thomas Cemetery managed
   \ Died</li><li>Date Buried</li><li>Year of Burial</li><li>Burial Information</li><li>Date\
   \ of when this dataset is processed for publishing</li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::st-thomas-cemetery-burial-records-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/d7f7430a6dd844c9b8349abe3dabdba0_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::st-thomas-cemetery-burial-records-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/d7f7430a6dd844c9b8349abe3dabdba0_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/st_thomas_cemetery_burial_records_open_data/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7f7430a6dd844c9b8349abe3dabdba0/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7f7430a6dd844c9b8349abe3dabdba0/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7f7430a6dd844c9b8349abe3dabdba0/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7f7430a6dd844c9b8349abe3dabdba0/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7f7430a6dd844c9b8349abe3dabdba0/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7f7430a6dd844c9b8349abe3dabdba0/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7f7430a6dd844c9b8349abe3dabdba0/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7f7430a6dd844c9b8349abe3dabdba0/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7f7430a6dd844c9b8349abe3dabdba0/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/st_thomas_cemetery_burial_records_open_data/FeatureServer
 schema: default
 title: St thomas cemetery (burial records) - open data
 ---

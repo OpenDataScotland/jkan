@@ -7,12 +7,12 @@ license: No licence
 maintainer: Glasgow City Council
 notes: <p>Schools and catchemnts areas</p>
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/GlasgowGIS::nd-primary-school-catchments
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/2bfa782d5da84302bf15219e19a05112_6
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/GlasgowGIS::nd-primary-school-catchments
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/2bfa782d5da84302bf15219e19a05112_6
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://utility.arcgis.com/usrsvcs/servers/2bfa782d5da84302bf15219e19a05112/rest/services/OPEN_DATA/Schools_Catchments_Open/MapServer/6

@@ -10,12 +10,12 @@ maintainer: North Ayrshire Council
 notes: <p>Polygons of the 2024 Housing Land Audit sites and data on completions up
   until 2024 and programming to 2029</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::housing-land-audit-2024
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/a1682045ce18449fb092b7487d9d3343_15
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::housing-land-audit-2024
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/a1682045ce18449fb092b7487d9d3343_15
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal/FeatureServer/15

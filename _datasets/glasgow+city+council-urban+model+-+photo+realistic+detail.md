@@ -11,12 +11,12 @@ notes: <p style='margin-top:0px; margin-bottom:0.75rem; max-width:100%; font-fam
   realistic detail (+/- 20 cm accuracy) of the Glasgow Urban Model.</span><div><br
   /></div></p>
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::urban-model-photo-realistic-detail
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/970d5b16b53e42bdb50615556ddd30d3
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::urban-model-photo-realistic-detail
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/970d5b16b53e42bdb50615556ddd30d3
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://gcc-urban-model.ubdc.ac.uk/obj_photo_realistic

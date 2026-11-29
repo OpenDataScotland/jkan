@@ -5,7 +5,7 @@ category:
 - Elections / Politics
 - Planning and Development
 date_created: '2024-08-02'
-date_updated: '2026-02-04'
+date_updated: '2026-07-20'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><div><b>This dataset is published as Open Data</b></div><div><br /></div><div>Scottish
@@ -20,15 +20,15 @@ notes: '<div><div><b>This dataset is published as Open Data</b></div><div><br />
   <div>St Modan''s High School, a denominational school, catchment covers the Stirling
   Council area.<br /></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::secondary-school-catchment-areas-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/1573b1ccc6704279ad7b04df7c9ece96_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::secondary-school-catchment-areas-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/1573b1ccc6704279ad7b04df7c9ece96_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_secondary_school_catchments/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_secondary_school_catchments/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/1573b1ccc6704279ad7b04df7c9ece96/csv?layers=0

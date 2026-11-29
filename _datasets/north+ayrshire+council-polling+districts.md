@@ -10,12 +10,12 @@ maintainer: North Ayrshire Council
 notes: "<p>Boundaries of electoral polling districts (2021) within North Ayrshire\_\
   </p>"
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::polling-districts
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/0cc848cf018e4c1c824ef250541bc5e8_11
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::polling-districts
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/0cc848cf018e4c1c824ef250541bc5e8_11
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal/MapServer/11

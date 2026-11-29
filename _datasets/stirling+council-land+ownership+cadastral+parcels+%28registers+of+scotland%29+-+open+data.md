@@ -18,15 +18,15 @@ notes: "<div>The RoS Cadastral Parcels (INSPIRE) dataset is a maintained and pro
   \ sections of this document, the extent of rights and land contained within a registered\
   \ title cannot be established from the cadastral parcel.\_</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::land-ownership-cadastral-parcels-registers-of-scotland-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/68dba0e4e55349f0b74ad6144ffd187c_12
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::land-ownership-cadastral-parcels-registers-of-scotland-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/68dba0e4e55349f0b74ad6144ffd187c_12
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/ros_cadastral_parcels/FeatureServer/12
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/ros_cadastral_parcels/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/68dba0e4e55349f0b74ad6144ffd187c/csv?layers=12

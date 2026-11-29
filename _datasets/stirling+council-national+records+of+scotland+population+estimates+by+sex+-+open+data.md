@@ -30,42 +30,15 @@ notes: '<p>national records of scotland population estimates by sex - open data 
   the Ministry of Defence.</li><li>Data on prisoners based in Scotland is obtained
   from Justice Analytical Services in the Scottish Government.</li></ul></div></div></p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::national-records-of-scotland-population-estimates-by-sex-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/dc0927dd914142de8722ee354504ab6e_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::national-records-of-scotland-population-estimates-by-sex-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/dc0927dd914142de8722ee354504ab6e_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/nrs_population_estimates_by_sex/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dc0927dd914142de8722ee354504ab6e/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dc0927dd914142de8722ee354504ab6e/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dc0927dd914142de8722ee354504ab6e/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dc0927dd914142de8722ee354504ab6e/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dc0927dd914142de8722ee354504ab6e/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dc0927dd914142de8722ee354504ab6e/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dc0927dd914142de8722ee354504ab6e/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dc0927dd914142de8722ee354504ab6e/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dc0927dd914142de8722ee354504ab6e/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/nrs_population_estimates_by_sex/FeatureServer
 schema: default
 title: National records of scotland population estimates by sex - open data
 ---

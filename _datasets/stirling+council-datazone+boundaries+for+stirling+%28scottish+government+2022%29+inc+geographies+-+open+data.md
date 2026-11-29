@@ -5,7 +5,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2025-01-27'
-date_updated: '2025-03-27'
+date_updated: '2025-02-19'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<p>The Scottish Government published updated versions of\_<b>Data Zones and\
@@ -54,15 +54,15 @@ notes: "<p>The Scottish Government published updated versions of\_<b>Data Zones 
   \ rel='nofollow ugc'>Statistics Updates to Data Zones and Intermediate Zones now\
   \ published - Statistics</a></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::datazone-boundaries-for-stirling-scottish-government-2022-inc-geographies-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/fad9de3f91d04ab6972feb8f0cf57fde_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::datazone-boundaries-for-stirling-scottish-government-2022-inc-geographies-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/fad9de3f91d04ab6972feb8f0cf57fde_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirlingcouncildatazoneboundaries2022/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirlingcouncildatazoneboundaries2022/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/fad9de3f91d04ab6972feb8f0cf57fde/csv?layers=0

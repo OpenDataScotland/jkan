@@ -13,15 +13,15 @@ notes: '<p>This dataset shows secondary and primary school locations, where the 
   all of Stirling Council''s schools, will also be made available within the Open
   Data platform.<br /><div><div><br /></div></div></div></p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::school-capacity-estimates-stirling-council-planning-area-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/c7d47e510d6d49fca5b8e6bcf2ba36b9_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::school-capacity-estimates-stirling-council-planning-area-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/c7d47e510d6d49fca5b8e6bcf2ba36b9_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/all_schools_capacity/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/all_schools_capacity/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c7d47e510d6d49fca5b8e6bcf2ba36b9/csv?layers=0

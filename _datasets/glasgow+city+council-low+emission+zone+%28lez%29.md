@@ -4,7 +4,7 @@ category:
 - Council and Government
 - Food and Environment
 date_created: '2023-02-03'
-date_updated: '2023-02-03'
+date_updated: '2025-11-18'
 license: No licence
 maintainer: Glasgow City Council
 notes: "<div>This Dataset shows the boundary of Glasgow City Council Low Emission\
@@ -19,21 +19,21 @@ notes: "<div>This Dataset shows the boundary of Glasgow City Council Low Emissio
   \ charge. There are some exemptions and zone residents have extra time to comply.</div>\n\
   <div><br /></div>\n<div>For more info visit:\_<a target='_blank' rel='noopener noreferrer'>https://www.glasgow.gov.uk/index.aspx?articleid=23025</a></div>"
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/c15a560be53f45beb0c01f1169b5d8eb_0
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/maps/c15a560be53f45beb0c01f1169b5d8eb
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/c15a560be53f45beb0c01f1169b5d8eb_0
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/maps/c15a560be53f45beb0c01f1169b5d8eb
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://www.mapping.glasgow.gov.uk/arcgis_web/rest/services/OPEN_DATA/Low_Emission_Zone/MapServer/0
+  url: https://www.mapping.glasgow.gov.uk/arcgis_web/rest/services/OPEN_DATA/Low_Emission_Zone/MapServer
 - format: OGC WFS
   name: OGC WFS
-  url: https://www.mapping.glasgow.gov.uk/arcgis_web/services/OPEN_DATA/Low_Emission_Zone/MapServer/WFSServer?request=GetCapabilities&service=WFS
+  url: https://www.mapping.glasgow.gov.uk/arcgis_web/services/OPEN_DATA/Low_Emission_Zone/MapServer
 - format: OGC WMS
   name: OGC WMS
-  url: https://www.mapping.glasgow.gov.uk/arcgis_web/services/OPEN_DATA/Low_Emission_Zone/MapServer/WMSServer?request=GetCapabilities&service=WMS
+  url: https://www.mapping.glasgow.gov.uk/arcgis_web/services/OPEN_DATA/Low_Emission_Zone/MapServer
 - format: CSV
   name: CSV
   url: https://open-data-design-glasgowgis.hub.arcgis.com/api/download/v1/items/c15a560be53f45beb0c01f1169b5d8eb/csv?layers=0

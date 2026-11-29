@@ -16,12 +16,12 @@ notes: "<p><span style='color:rgb(76, 76, 76); font-family:&quot;Avenir Next W01
   \ !important;'>Community Council Boundaries for Edinburgh Council\_from 2019 \u2013\
   \ 27 March 2025.<br /></span></p>"
 organization: City of Edinburgh Council
-original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::community-council-boundaries-from-2019-27-march-2025
+original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/53f1fdbc9e344778984441681f1c5bd4_25
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::community-council-boundaries-from-2019-27-march-2025
+  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/53f1fdbc9e344778984441681f1c5bd4_25
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://edinburghcouncilmaps.info/arcgis/rest/services/Misc/INSPIRE/MapServer/25

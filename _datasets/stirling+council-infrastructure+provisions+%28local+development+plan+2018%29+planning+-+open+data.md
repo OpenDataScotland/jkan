@@ -9,7 +9,7 @@ category:
 - Public Safety
 - Transportation
 date_created: '2024-07-08'
-date_updated: '2024-07-08'
+date_updated: '2025-04-04'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><div>Infrastructure provision points refer to specific locations or nodes
@@ -36,15 +36,15 @@ notes: '<div><div>Infrastructure provision points refer to specific locations or
   infrastructure provision points, ensuring safety and emergency response capabilities.<br
   /></li></ul></div></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::infrastructure-provisions-local-development-plan-2018-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/f21f4b8f593a4ded85e2ab06052d9cff_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::infrastructure-provisions-local-development-plan-2018-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/f21f4b8f593a4ded85e2ab06052d9cff_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_ldp_infrastructure_provisions/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_ldp_infrastructure_provisions/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/f21f4b8f593a4ded85e2ab06052d9cff/csv?layers=0

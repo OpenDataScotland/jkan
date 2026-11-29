@@ -5,7 +5,7 @@ category:
 - Health and Social Care
 - Planning and Development
 date_created: '2018-10-12'
-date_updated: '2025-11-25'
+date_updated: '2026-11-24'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Public Health Scotland
 notes: <p>Annual update to information on births in Scotland. This includes information
@@ -53,7 +53,7 @@ resources:
   name: Problematic drug use in pregnancy by Health Boards
   url: https://www.opendata.nhs.scot/dataset/df10dbd4-81b3-4bfa-83ac-b14a5ec62296/resource/8c8377e1-b1c7-48e7-b313-79eb5ac3c110/download/11.6_hb_drugmisuse.csv
 - format: CSV
-  name: Method of Delivery
+  name: Method of Birth
   url: https://www.opendata.nhs.scot/dataset/df10dbd4-81b3-4bfa-83ac-b14a5ec62296/resource/8654b6d8-9765-4ced-8e9b-4611aa4596eb/download/12.1_delivery.csv
 - format: CSV
   name: Appropriate Birthweight for Gestational Age
@@ -62,7 +62,7 @@ resources:
   name: Neonatal Care
   url: https://www.opendata.nhs.scot/dataset/df10dbd4-81b3-4bfa-83ac-b14a5ec62296/resource/7a023064-9629-4952-a923-5daeb1773efe/download/12.3_neonatalcare.csv
 - format: CSV
-  name: Babies Affected by Maternal Use of Drugs by Council Areas
+  name: Babies Affected by Drugs by Council Areas
   url: https://www.opendata.nhs.scot/dataset/df10dbd4-81b3-4bfa-83ac-b14a5ec62296/resource/66b537ce-cdd4-4313-8e25-4e819e25d0a5/download/12.4_ca_birthsaffectedbydrugs.csv
 - format: CSV
   name: Babies Affected by Drugs by Health Boards

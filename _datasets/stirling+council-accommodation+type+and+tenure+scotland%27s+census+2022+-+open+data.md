@@ -39,15 +39,15 @@ notes: "<div>accommodation type and tenure scotland's census 2022 - open data</d
   \ member</li><li>Private rented: Relative or friend of household member</li><li>Private\
   \ rented: Other</li><li>Living rent free</li><li>Not applicable</li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::accommodation-type-and-tenure-scotlands-census-2022-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/560098e62f4d44239e9d81db85e383b9_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::accommodation-type-and-tenure-scotlands-census-2022-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/560098e62f4d44239e9d81db85e383b9_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/census_2022_accommodation_type_and_tenure/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/census_2022_accommodation_type_and_tenure/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/560098e62f4d44239e9d81db85e383b9/csv?layers=0

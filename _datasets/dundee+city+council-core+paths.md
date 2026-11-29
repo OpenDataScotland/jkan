@@ -8,7 +8,7 @@ category:
 - Sport and Leisure
 - Transportation
 date_created: '2020-09-30'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: "<p style=\"box-sizing:border-box; margin-top:0px; margin-bottom:10px; color:rgb(51,\
@@ -43,15 +43,15 @@ notes: "<p style=\"box-sizing:border-box; margin-top:0px; margin-bottom:10px; co
   \ target=\"_blank\">It is also available as a standard Web Feature Service (WFS)</a>\_\
   \_</p>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::core-paths-2020
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/878bffd7f6ff4b4f93c5a0019dc109b8_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::core-paths-2020
+  url: https://data.dundeecity.gov.uk/datasets/878bffd7f6ff4b4f93c5a0019dc109b8_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Core_Paths_2020/FeatureServer/0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Core_Paths_2020/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/878bffd7f6ff4b4f93c5a0019dc109b8/csv?layers=0

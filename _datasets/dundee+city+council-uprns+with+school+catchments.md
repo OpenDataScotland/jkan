@@ -6,7 +6,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2024-11-13'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: '<p><span style=''font-size:large;''><strong>WARNING</strong></span></p>
@@ -97,15 +97,15 @@ notes: '<p><span style=''font-size:large;''><strong>WARNING</strong></span></p>
   rel=''nofollow ugc noopener noreferrer''>CAG with school catchments</a>. This is
   not available as open data for copyright reasons.</p>'
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::uprns-with-school-catchments
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/e65abfd090bd4cd68d30af1a092e28c6_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::uprns-with-school-catchments
+  url: https://data.dundeecity.gov.uk/datasets/e65abfd090bd4cd68d30af1a092e28c6_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/UPRNs_with_school_catchments/FeatureServer/0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/UPRNs_with_school_catchments/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/e65abfd090bd4cd68d30af1a092e28c6/csv?layers=0

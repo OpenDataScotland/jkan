@@ -7,7 +7,7 @@ category:
 - Planning and Development
 - Transportation
 date_created: '2025-02-13'
-date_updated: '2026-09-28'
+date_updated: '2025-02-13'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><b>Electric Vehicle Charging</b></div>
@@ -52,15 +52,15 @@ notes: '<div><b>Electric Vehicle Charging</b></div>
   power output of 43kW</li></ul><div>ChargePlace Scotland provides an interactive
   map and overview of all of Stirling Council''s chargers</div></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::electric-vehicle-charging-points-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/517b678462984e72b9b8e6793cae1c31_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::electric-vehicle-charging-points-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/517b678462984e72b9b8e6793cae1c31_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/electric_vehicle_charging_points/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/electric_vehicle_charging_points/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/517b678462984e72b9b8e6793cae1c31/csv?layers=0

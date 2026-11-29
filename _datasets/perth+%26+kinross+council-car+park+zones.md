@@ -12,15 +12,15 @@ notes: <div style='text-align:Left;font-size:12pt'><p><span>Car parking zones in
   city centre. Parking in Perth City is divided into three zones. Different pricing
   and waiting periods apply depending on the zone.</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::car-park-zones
+original_dataset_link: https://data.pkc.gov.uk/datasets/2aea35abc08146c4aad5e8650b34d95b_6
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::car-park-zones
+  url: https://data.pkc.gov.uk/datasets/2aea35abc08146c4aad5e8650b34d95b_6
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Car_Park_Zones/FeatureServer/6
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Car_Park_Zones/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/2aea35abc08146c4aad5e8650b34d95b/csv?layers=6

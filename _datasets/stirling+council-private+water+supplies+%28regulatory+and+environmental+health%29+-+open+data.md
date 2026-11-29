@@ -26,15 +26,15 @@ notes: '<p>The Water Intended for Human Consumption (Private Supplies) (Scotland
   <p><br />The data has been processed automatically to try and find closest referenced
   address point, details of which are included along with the resulting search distance.</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::private-water-supplies-regulatory-and-environmental-health-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/c5c9faf10d734b0e81265070ca765f35_3
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::private-water-supplies-regulatory-and-environmental-health-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/c5c9faf10d734b0e81265070ca765f35_3
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/regulation_and_environmental_health_private_water_supplies/FeatureServer/3
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/regulation_and_environmental_health_private_water_supplies/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c5c9faf10d734b0e81265070ca765f35/csv?layers=3

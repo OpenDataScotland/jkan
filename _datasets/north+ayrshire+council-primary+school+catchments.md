@@ -10,12 +10,12 @@ maintainer: North Ayrshire Council
 notes: <p>Boundaries of non denominational primary school catchment areas within North
   Ayrshire</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::primary-school-catchments
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/f72d7974b9084bf4b0ce3db6528543f1_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::primary-school-catchments
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/f72d7974b9084bf4b0ce3db6528543f1_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal/MapServer/0

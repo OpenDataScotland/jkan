@@ -8,7 +8,7 @@ category:
 - Planning and Development
 - Transportation
 date_created: '2023-08-23'
-date_updated: '2024-09-23'
+date_updated: '2025-03-05'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><b>This dataset is published as Open Data</b></div>
@@ -25,15 +25,15 @@ notes: '<div><b>This dataset is published as Open Data</b></div>
   definitive dataset is delineated by Ordnance Survey for inclusion in their BoundaryLine
   product.</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scottish-local-authority-boundaries-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/c9bc21079e5f4254bc1aad8b4188e9cb_4
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scottish-local-authority-boundaries-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/c9bc21079e5f4254bc1aad8b4188e9cb_4
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scottish_local_authority_boundaries/FeatureServer/4
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scottish_local_authority_boundaries/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c9bc21079e5f4254bc1aad8b4188e9cb/csv?layers=4

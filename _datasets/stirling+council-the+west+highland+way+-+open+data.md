@@ -4,7 +4,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2022-04-24'
-date_updated: '2022-04-29'
+date_updated: '2025-03-23'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<p><b>This dataset is published as Open Data</b><div><br /></div><div><div>The\
@@ -18,15 +18,15 @@ notes: "<p><b>This dataset is published as Open Data</b><div><br /></div><div><d
   \ should be based upon ability and fitness and the opportunities available to explore\
   \ places of interest along the route.</div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::the-west-highland-way-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/91453426bbc54cd490e790cb993146b3_4
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::the-west-highland-way-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/91453426bbc54cd490e790cb993146b3_4
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/West_Highland_Way/FeatureServer/4
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/West_Highland_Way/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/91453426bbc54cd490e790cb993146b3/csv?layers=4

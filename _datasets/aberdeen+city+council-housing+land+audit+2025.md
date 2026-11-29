@@ -15,15 +15,15 @@ notes: <div style='text-align:Left;'><div><div><p><span>Other categories are sch
   status, allocated/windfall status, self build register status, tenure (including
   breakdown of numbers where known for market/affordable and housing/flats).</span></p></div></div></div>
 organization: Aberdeen City Council
-original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::housing-land-audit-2025
+original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/fcb14e125450492f8c1b7cba2a432e65_16
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::housing-land-audit-2025
+  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/fcb14e125450492f8c1b7cba2a432e65_16
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Housing_Land_Audit_2025/FeatureServer/16
+  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Housing_Land_Audit_2025/FeatureServer
 - format: CSV
   name: CSV
   url: https://spatialdata-accabdn.opendata.arcgis.com/api/download/v1/items/fcb14e125450492f8c1b7cba2a432e65/csv?layers=16

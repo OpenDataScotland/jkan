@@ -7,15 +7,15 @@ license: No licence
 maintainer: Glasgow City Council
 notes: <p>IPG 6 Green Belt</p>
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/GlasgowGIS::sg6-green-belt
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/maps/889a795b14a3491984450a4937d397d6
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/GlasgowGIS::sg6-green-belt
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/maps/889a795b14a3491984450a4937d397d6
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://utility.arcgis.com/usrsvcs/servers/889a795b14a3491984450a4937d397d6/rest/services/AGOL/IPG6_Green_Belt/MapServer/0
+  url: https://utility.arcgis.com/usrsvcs/servers/889a795b14a3491984450a4937d397d6/rest/services/AGOL/IPG6_Green_Belt/MapServer
 - format: CSV
   name: CSV
   url: https://open-data-design-glasgowgis.hub.arcgis.com/api/download/v1/items/889a795b14a3491984450a4937d397d6/csv?layers=0

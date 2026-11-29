@@ -3,7 +3,7 @@ category:
 - Council and Government
 - Education
 date_created: '2016-05-24'
-date_updated: '2022-12-08'
+date_updated: '2026-11-26'
 license: 'Custom licence: Open'
 maintainer: South Ayrshire Council
 notes: "<p>Scottish councils usually divide towns and country areas into catchments\
@@ -40,8 +40,17 @@ organization: South Ayrshire Council
 original_dataset_link: https://data.spatialhub.scot/dataset/school_catchments-sa
 records: null
 resources:
-- format: No file type
-  name: School Catchments
+- format: WFS
+  name: Non Denominational Primary Catchments
+  url: https://gisext.south-ayrshire.gov.uk/server/services/Inspire/OpenData/MapServer/WFSServer?request=GetCapabilities&service=WFS
+- format: WFS
+  name: Denominational Primary Catchments
+  url: https://gisext.south-ayrshire.gov.uk/server/services/Inspire/OpenData/MapServer/WFSServer?request=GetCapabilities&service=WFS
+- format: WFS
+  name: Non Denominational Secondary Catchments
+  url: https://gisext.south-ayrshire.gov.uk/server/services/Inspire/OpenData/MapServer/WFSServer?request=GetCapabilities&service=WFS
+- format: WFS
+  name: Denominational Secondary Catchments
   url: https://gisext.south-ayrshire.gov.uk/server/services/Inspire/OpenData/MapServer/WFSServer?request=GetCapabilities&service=WFS
 schema: default
 title: School Catchments - South Ayrshire

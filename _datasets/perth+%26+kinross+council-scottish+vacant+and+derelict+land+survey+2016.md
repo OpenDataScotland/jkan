@@ -11,15 +11,15 @@ notes: <div style='text-align:Left;font-size:12pt'><p><span>A survey issued by t
   land in Scotland. Local Authorities return data to the </span><span>Scottish Government</span><span>
   for checking.</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::scottish-vacant-and-derelict-land-survey-2016
+original_dataset_link: https://data.pkc.gov.uk/datasets/fa0634fb6f0c4d88af0d5d8de394438f_6
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::scottish-vacant-and-derelict-land-survey-2016
+  url: https://data.pkc.gov.uk/datasets/fa0634fb6f0c4d88af0d5d8de394438f_6
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Scottish_Vacant_and_Derelict_Land_Survey_2016/FeatureServer/6
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Scottish_Vacant_and_Derelict_Land_Survey_2016/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/fa0634fb6f0c4d88af0d5d8de394438f/csv?layers=6

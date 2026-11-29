@@ -7,12 +7,12 @@ license: No licence
 maintainer: Stirling Council
 notes: ''
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::population-and-society-percentage-children-in-poverty-by-datazone
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/00807d0b37ac4ac58c01c0dab6ad297e
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::population-and-society-percentage-children-in-poverty-by-datazone
+  url: https://data-stirling-council.hub.arcgis.com/maps/00807d0b37ac4ac58c01c0dab6ad297e
 schema: default
 title: Population and society - percentage children in poverty by datazone
 ---

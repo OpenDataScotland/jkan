@@ -10,12 +10,12 @@ maintainer: North Ayrshire Council
 notes: <p>Boundaries of Special Landscape Areas within North Ayrshire as set out in
   the Adopted Local Development Plan 2</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-special-landscape-areas
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/fef34a8202394beba10f98055d2ab123_44
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-special-landscape-areas
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/fef34a8202394beba10f98055d2ab123_44
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/44

@@ -8,7 +8,7 @@ category:
 - Law and Licensing
 - Planning and Development
 date_created: '2026-07-20'
-date_updated: '2026-07-20'
+date_updated: '2026-08-13'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<p>This dataset is an extract of information taken from the following;<br
@@ -49,42 +49,15 @@ notes: '<p>This dataset is an extract of information taken from the following;<b
   <p>The dataset is released under the Open Government Licence, with attribution required
   in line with the published licensing guidance.</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::secondary-school-rolls-2025-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/bd512203b52b49cfabebf4f7708ed8e7_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::secondary-school-rolls-2025-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/bd512203b52b49cfabebf4f7708ed8e7_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/sc_education_secondary_school_rolls_2025/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/bd512203b52b49cfabebf4f7708ed8e7/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/bd512203b52b49cfabebf4f7708ed8e7/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/bd512203b52b49cfabebf4f7708ed8e7/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/bd512203b52b49cfabebf4f7708ed8e7/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/bd512203b52b49cfabebf4f7708ed8e7/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/bd512203b52b49cfabebf4f7708ed8e7/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/bd512203b52b49cfabebf4f7708ed8e7/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/bd512203b52b49cfabebf4f7708ed8e7/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/bd512203b52b49cfabebf4f7708ed8e7/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/sc_education_secondary_school_rolls_2025/FeatureServer
 schema: default
 title: Secondary school rolls (2025) - open data
 ---

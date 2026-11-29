@@ -28,42 +28,15 @@ notes: "<p>The National Records of Scotland publish Dwellings by Council Tax Ban
   \ in the relevant chapters of Scotland's Population - the Registrar General's Annual\
   \ Review of Demographic Trends.</div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::national-records-of-scotland-dwellings-by-council-tax-band-2023-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/9b3f161938c5407db87e27f9e05549be_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::national-records-of-scotland-dwellings-by-council-tax-band-2023-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/9b3f161938c5407db87e27f9e05549be_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/nrs_dwellings_by_council_tax_band_2023/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/9b3f161938c5407db87e27f9e05549be/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/9b3f161938c5407db87e27f9e05549be/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/9b3f161938c5407db87e27f9e05549be/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/9b3f161938c5407db87e27f9e05549be/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/9b3f161938c5407db87e27f9e05549be/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/9b3f161938c5407db87e27f9e05549be/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/9b3f161938c5407db87e27f9e05549be/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/9b3f161938c5407db87e27f9e05549be/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/9b3f161938c5407db87e27f9e05549be/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/nrs_dwellings_by_council_tax_band_2023/FeatureServer
 schema: default
 title: National records of scotland dwellings by council tax band 2023 - open data
 ---

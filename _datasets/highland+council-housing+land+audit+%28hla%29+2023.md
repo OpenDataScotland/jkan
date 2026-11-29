@@ -5,7 +5,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2024-02-14'
-date_updated: '2024-02-29'
+date_updated: '2024-03-04'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Highland Council
 notes: <p style='margin:0in;'><font face='Avenir Next W01, Avenir Next W00, Avenir
@@ -22,7 +22,7 @@ resources:
   url: https://map-highland.opendata.arcgis.com/datasets/1f62c310adbb4b28a5502ee50a124157_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/HLA2023_FINAL/FeatureServer/0
+  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/HLA2023_FINAL/FeatureServer
 - format: CSV
   name: CSV
   url: https://map-highland.opendata.arcgis.com/api/download/v1/items/1f62c310adbb4b28a5502ee50a124157/csv?layers=0

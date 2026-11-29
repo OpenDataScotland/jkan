@@ -41,15 +41,12 @@ notes: "<div style='color:#40566c; font-size:24px; line-height:1.25; margin:0 0 
   \ traffic collisions and casualties. The Department for Transport also publishes\
   \ historical collision statistics for periods before 2020.</p></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::road-traffic-collisions-forth-valley-area-police-scotland-2020-onwards
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/5066aa3bfff0440d8714efbfa9cc0d1d
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::road-traffic-collisions-forth-valley-area-police-scotland-2020-onwards
-- format: ARCGIS GEOSERVICE
-  name: Esri REST
-  url: https://stirling-council.maps.arcgis.com/apps/instant/basic/index.html?appid=3c7b30fe62d14e9e9bc8842f7abab528
+  url: https://data-stirling-council.hub.arcgis.com/maps/5066aa3bfff0440d8714efbfa9cc0d1d
 schema: default
 title: 'Road Traffic Collisions Forth Valley Area: Police Scotland 2020 Onwards'
 ---

@@ -7,15 +7,15 @@ license: No licence
 maintainer: Aberdeen City Council
 notes: ''
 organization: Aberdeen City Council
-original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::call-for-sites-submissions-aldp28
+original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/36ae43175c8040008193f4ebafc7e4a8_25
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::call-for-sites-submissions-aldp28
+  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/36ae43175c8040008193f4ebafc7e4a8_25
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Call_for_Sites_Submissions_ALDP28/FeatureServer/25
+  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Call_for_Sites_Submissions_ALDP28/FeatureServer
 - format: CSV
   name: CSV
   url: https://spatialdata-accabdn.opendata.arcgis.com/api/download/v1/items/36ae43175c8040008193f4ebafc7e4a8/csv?layers=25

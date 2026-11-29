@@ -3,7 +3,7 @@ category:
 - Council and Government
 - Law and Licensing
 date_created: '2024-07-24'
-date_updated: '2024-08-12'
+date_updated: '2024-07-24'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><b>This dataset is published as Open Data and represents a weekly report
@@ -29,42 +29,15 @@ notes: '<div><b>This dataset is published as Open Data and represents a weekly r
 
   <div>https://www.foi.scot/foi-law</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-freedom-of-information-requests-performance-2024
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/b78b7c239bca4ff5b8085ebe88f22caa_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-freedom-of-information-requests-performance-2024
+  url: https://data-stirling-council.hub.arcgis.com/maps/b78b7c239bca4ff5b8085ebe88f22caa_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_freedom_of_information_performance/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b78b7c239bca4ff5b8085ebe88f22caa/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b78b7c239bca4ff5b8085ebe88f22caa/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b78b7c239bca4ff5b8085ebe88f22caa/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b78b7c239bca4ff5b8085ebe88f22caa/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b78b7c239bca4ff5b8085ebe88f22caa/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b78b7c239bca4ff5b8085ebe88f22caa/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b78b7c239bca4ff5b8085ebe88f22caa/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b78b7c239bca4ff5b8085ebe88f22caa/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b78b7c239bca4ff5b8085ebe88f22caa/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_freedom_of_information_performance/FeatureServer
 schema: default
 title: Open data - freedom of information requests performance 2024
 ---

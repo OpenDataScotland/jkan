@@ -22,12 +22,12 @@ notes: "<p>Conservation Areas are areas of &quot;special architectural or histor
   \ is used in DCC website at\_<a href='https://www.dundeecity.gov.uk/service-area/city-development/planning-and-economic-development/development-management/listed-buildings-%26-conservation-areas'\
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/planning-and-economic-development/development-management/listed-buildings-%26-conservation-areas</a></div></p>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/maps/dundeecity::dcc-conservation-areas-wfs
+original_dataset_link: https://data.dundeecity.gov.uk/maps/103be7b98124426a8591c68152795f6d
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/maps/dundeecity::dcc-conservation-areas-wfs
+  url: https://data.dundeecity.gov.uk/maps/103be7b98124426a8591c68152795f6d
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://dservices.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/services/DCC_Conservation_Areas/WFSServer

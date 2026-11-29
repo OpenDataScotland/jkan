@@ -14,12 +14,12 @@ notes: "<div style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W
   \ font-size:16px;'>These have been published to North Ayrshire Council's Open Data\
   \ Portal and are available to download.\_</div>"
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/documents/north-ayrshire::library-visits-2023-2024
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/documents/2f3342465d824e9bb751d059d07841ca
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/documents/north-ayrshire::library-visits-2023-2024
+  url: https://maps-north-ayrshire.opendata.arcgis.com/documents/2f3342465d824e9bb751d059d07841ca
 schema: default
 title: Library Visits 2023 - 2024
 ---

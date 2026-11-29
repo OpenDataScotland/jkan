@@ -16,12 +16,12 @@ notes: <p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); f
   requires local authorities to keep a Building Standards Register for the geographical
   area of the authority.</span></span></p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::building-warrant-applications-weekly
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/e6199d1fb6234964bb70c8fd01d42a29_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::building-warrant-applications-weekly
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/e6199d1fb6234964bb70c8fd01d42a29_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Building_Warrant_Applications_Weekly/FeatureServer/0

@@ -7,7 +7,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2024-06-14'
-date_updated: '2025-07-09'
+date_updated: '2026-08-07'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div><b>This dataset is published as Open Data on Stirling Council's Open\
@@ -37,15 +37,15 @@ notes: "<div><b>This dataset is published as Open Data on Stirling Council's Ope
   \ antennae.</div>\n<div><br /></div>\n<div>This dataset should be used in conjunction\
   \ with the Article 4 Directions dataset also published on a Scotland-wide basis.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::conservation-areas-updated-schema-2024-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/4d15bb95df0343fa94a7059294a7d1b5_1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::conservation-areas-updated-schema-2024-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/4d15bb95df0343fa94a7059294a7d1b5_1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_conservation_areas/FeatureServer/1
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_conservation_areas/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/4d15bb95df0343fa94a7059294a7d1b5/csv?layers=1

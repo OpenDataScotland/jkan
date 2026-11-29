@@ -11,15 +11,15 @@ notes: <p>This dataset has been created as an extract from the land-type classif
   within the Ordnance Survey's OS MasterMap product. The extract covers the Stirling
   Council Planning Policy Area.</p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::tree-cover-planning-policy-area-ordnance-survey-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/6d724c91cb9c4bccb656294b07658124_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::tree-cover-planning-policy-area-ordnance-survey-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/6d724c91cb9c4bccb656294b07658124_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/ordnance_survey_tree_cover/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/ordnance_survey_tree_cover/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/6d724c91cb9c4bccb656294b07658124/csv?layers=0

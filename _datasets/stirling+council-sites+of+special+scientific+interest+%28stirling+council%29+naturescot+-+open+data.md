@@ -24,15 +24,15 @@ notes: '<p style=''margin-top:0px; margin-bottom:0px;''><a href=''https://openda
   Act 1981. All 1981 Act SSSI designations are carried forward, and all new SSSI designations
   are now made, under the Nature Conservation (Scotland) Act 2004.</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::sites-of-special-scientific-interest-stirling-council-naturescot-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/318f94013127492480ffaf1f77dd6b06_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::sites-of-special-scientific-interest-stirling-council-naturescot-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/318f94013127492480ffaf1f77dd6b06_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/sssi_stirling/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/sssi_stirling/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/318f94013127492480ffaf1f77dd6b06/csv?layers=0

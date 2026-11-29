@@ -29,15 +29,15 @@ notes: "<p><b>This dataset is published as Open Data. Scotland's Census 2022 - O
   \ identifies a 2019 Council Area.</li><li>Master Postcode: Postcode assigned as\
   \ the Master Postcode for Output Area.</li></ul></div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scotlands-census-2022-output-area-geographies-for-stirling
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/62e08ad2c029403abef862dc809b51e3_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scotlands-census-2022-output-area-geographies-for-stirling
+  url: https://data-stirling-council.hub.arcgis.com/datasets/62e08ad2c029403abef862dc809b51e3_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scotland_census_2022_output_area_geographies_stirling/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scotland_census_2022_output_area_geographies_stirling/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/62e08ad2c029403abef862dc809b51e3/csv?layers=0

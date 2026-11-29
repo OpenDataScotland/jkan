@@ -1,22 +1,19 @@
 ---
 category:
-- Food and Environment
-- Housing and Estates
-- Transportation
+- Council and Government
 date_created: '2023-02-27'
 date_updated: '2026-11-18'
 license: No licence
 maintainer: Stirling Council
-notes: <p>Climate and Nature Emergency specific indicators and information, along
-  with climate adaptation, active travel, sustainable transport, public transport,
-  and biodiversity datasets.</p>
+notes: <p>DO NOT DELETE OR MODIFY THIS ITEM. This item is managed by the ArcGIS Hub
+  application. To make changes to this page, please visit https://stirling-council.hub.arcgis.com:/overview/edit.</p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/pages/stirling-council::climate-and-nature-emergency-indicators-and-associated-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/pages/d8dded838da84ccbbd4fd5ed3dc14afd
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/pages/stirling-council::climate-and-nature-emergency-indicators-and-associated-data
+  url: https://data-stirling-council.hub.arcgis.com/pages/d8dded838da84ccbbd4fd5ed3dc14afd
 schema: default
 title: Climate and nature emergency indicators and associated data
 ---

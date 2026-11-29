@@ -6,7 +6,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2024-09-17'
-date_updated: '2025-03-26'
+date_updated: '2025-03-27'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div>Play Park and Play Space Survey Responses 2024 - Young Persons (The data\
@@ -32,15 +32,15 @@ notes: "<div>Play Park and Play Space Survey Responses 2024 - Young Persons (The
   \ already have. Your ideas may also help the Council decide where to spend money\
   \ to make our play areas much better.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::play-park-survey-2024-results-young-persons-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/b930a413155e4fe1bdf3ff90f1a2f949_39
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::play-park-survey-2024-results-young-persons-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/b930a413155e4fe1bdf3ff90f1a2f949_39
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Play_Park_Survey_Results_Schools_2024_04/FeatureServer/39
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Play_Park_Survey_Results_Schools_2024_04/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b930a413155e4fe1bdf3ff90f1a2f949/csv?layers=39

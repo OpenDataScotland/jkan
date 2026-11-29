@@ -35,12 +35,12 @@ notes: "<div><font size='4'><b><u>Urban Beach Visitor Count</u></b></font></div>
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a><br\
   \ /></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::urban-beach-visitors-june-2022-snapshot
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/75928c84e7ac4135b95f0c15750920a9
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::urban-beach-visitors-june-2022-snapshot
+  url: https://data.dundeecity.gov.uk/datasets/75928c84e7ac4135b95f0c15750920a9
 schema: default
 title: Urban Beach Visitors June 2022 Snapshot
 ---

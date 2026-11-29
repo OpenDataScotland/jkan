@@ -5,7 +5,7 @@ category:
 - Housing and Estates
 - Transportation
 date_created: '2025-05-09'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next\
@@ -25,15 +25,15 @@ notes: "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Ne
   \ Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><div><br\
   \ /></div><div>Subject to change prior to install.</div></div></p>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::public-cycle-parking-planned-2026-27-public-view
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/a868f60f003046dea65c6799ec08b0d5_4
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::public-cycle-parking-planned-2026-27-public-view
+  url: https://data.dundeecity.gov.uk/datasets/a868f60f003046dea65c6799ec08b0d5_4
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Planned_2026_27_Public_view/FeatureServer/4
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Planned_2026_27_Public_view/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/a868f60f003046dea65c6799ec08b0d5/csv?layers=4

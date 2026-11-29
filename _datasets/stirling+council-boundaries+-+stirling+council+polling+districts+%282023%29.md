@@ -9,15 +9,15 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: Stirling Council
 notes: <p>boundaries - stirling council polling districts (2023)</p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::boundaries-stirling-council-polling-districts-2023
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/9c849191b27543e7847f19cd295baf95_1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::boundaries-stirling-council-polling-districts-2023
+  url: https://data-stirling-council.hub.arcgis.com/datasets/9c849191b27543e7847f19cd295baf95_1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/polling_districts_2023/FeatureServer/1
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/polling_districts_2023/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/9c849191b27543e7847f19cd295baf95/csv?layers=1

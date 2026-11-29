@@ -7,7 +7,7 @@ category:
 - Planning and Development
 - Transportation
 date_created: '2024-10-02'
-date_updated: '2026-10-08'
+date_updated: '2024-10-02'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div><div>This dataset is linked as a public view layer to Open Data and stirling.gov.uk\
@@ -32,15 +32,15 @@ notes: "<div><div>This dataset is linked as a public view layer to Open Data and
   <div><br /></div>\n<div>For more information, please see our Winter Service Strategy,\
   \ and Winter Service Plan</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::winter-maintenance-footway-gritting-routes-2024-public
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/b0a9b5d2ddf74892acf3adaf787d4de2_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::winter-maintenance-footway-gritting-routes-2024-public
+  url: https://data-stirling-council.hub.arcgis.com/datasets/b0a9b5d2ddf74892acf3adaf787d4de2_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/winter_maintenance_footway_gritting_rotues_2024/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/winter_maintenance_footway_gritting_rotues_2024/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b0a9b5d2ddf74892acf3adaf787d4de2/csv?layers=0

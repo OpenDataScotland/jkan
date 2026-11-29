@@ -22,15 +22,15 @@ notes: "<div>Employment Land Audits provide an annual update on the supply of em
   \ currently in use, designated in the LDP, or with planning permission for \u2018\
   employment\u2019 uses.\_</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::employment-land-audit-2022-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/f7f1965ae6d74383a65a67440e2b68af_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::employment-land-audit-2022-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/f7f1965ae6d74383a65a67440e2b68af_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/EmploymentLand_Audit2023/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/EmploymentLand_Audit2023/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/f7f1965ae6d74383a65a67440e2b68af/csv?layers=0

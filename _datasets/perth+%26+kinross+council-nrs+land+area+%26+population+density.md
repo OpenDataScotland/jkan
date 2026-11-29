@@ -16,12 +16,12 @@ notes: "<div>NRS publishes mid-year population estimates on an annual basis. The
   \ table showing Perth and Kinross Council area only together with extracts of previous\
   \ years estimates.</div>"
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::nrs-land-area-population-density
+original_dataset_link: https://data.pkc.gov.uk/datasets/5a56b1a922024db0a827270fcce6de0b
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::nrs-land-area-population-density
+  url: https://data.pkc.gov.uk/datasets/5a56b1a922024db0a827270fcce6de0b
 schema: default
 title: NRS Land Area & Population Density
 ---

@@ -2,20 +2,20 @@
 category:
 - Uncategorised
 date_created: '2024-05-27'
-date_updated: '2025-01-23'
+date_updated: '2025-10-13'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Aberdeen City Council
 notes: ''
 organization: Aberdeen City Council
-original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::ldp23-new-community-sites-and-facilities
+original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/e913c07a9f5341bc9640748981e4b402_36
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::ldp23-new-community-sites-and-facilities
+  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/e913c07a9f5341bc9640748981e4b402_36
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/LDP23_New_Community_Sites_and_Facilities/FeatureServer/36
+  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/LDP23_New_Community_Sites_and_Facilities/FeatureServer
 - format: CSV
   name: CSV
   url: https://spatialdata-accabdn.opendata.arcgis.com/api/download/v1/items/e913c07a9f5341bc9640748981e4b402/csv?layers=36

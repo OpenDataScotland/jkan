@@ -43,12 +43,12 @@ notes: "<p>This profile has been developed to provide an overview of key element
   \ adjustments made to protect privacy).</p>\n<p>email: research@stirling.gov.uk\
   \ | open data: data.stirling.gov.uk | website: stirling.gov.uk</p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::ward-2-forth-endrick-multi-member-ward-profile-scotlands-census-2022
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/78d1eabf73984c61a2b65fb8c3444e88
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::ward-2-forth-endrick-multi-member-ward-profile-scotlands-census-2022
+  url: https://data-stirling-council.hub.arcgis.com/apps/78d1eabf73984c61a2b65fb8c3444e88
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.reports.esriuk.com/view-report/78d1eabf73984c61a2b65fb8c3444e88

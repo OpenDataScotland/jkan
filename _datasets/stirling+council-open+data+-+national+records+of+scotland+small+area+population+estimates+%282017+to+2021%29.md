@@ -23,42 +23,15 @@ notes: "<div><b>This dataset is published as Open Data</b></div>\n<div><br /></d
   \ Parliamentary Constituency (SPC).</li></ul></div>\n<div>\xA9 Crown Copyright 2017,\
   \ 2018, 2019, 2020, 2021, 2022, 2023, 2024</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-national-records-of-scotland-small-area-population-estimates-2017-to-2021
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/a472fb3f3e3545e894529ebdc334e665_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-national-records-of-scotland-small-area-population-estimates-2017-to-2021
+  url: https://data-stirling-council.hub.arcgis.com/maps/a472fb3f3e3545e894529ebdc334e665_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/nrs_small_area_population_estimates_table/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a472fb3f3e3545e894529ebdc334e665/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a472fb3f3e3545e894529ebdc334e665/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a472fb3f3e3545e894529ebdc334e665/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a472fb3f3e3545e894529ebdc334e665/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a472fb3f3e3545e894529ebdc334e665/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a472fb3f3e3545e894529ebdc334e665/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a472fb3f3e3545e894529ebdc334e665/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a472fb3f3e3545e894529ebdc334e665/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a472fb3f3e3545e894529ebdc334e665/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/nrs_small_area_population_estimates_table/FeatureServer
 schema: default
 title: Open data - national records of scotland small area population estimates (2017
   to 2021)

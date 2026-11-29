@@ -2,7 +2,7 @@
 category:
 - Health and Social Care
 date_created: '2019-11-05'
-date_updated: '2026-05-28'
+date_updated: '2026-11-26'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Public Health Scotland
 notes: <p>An inpatient is a patient who stays in hospital for one or more nights and
@@ -46,5 +46,5 @@ resources:
   name: Publication Notes
   url: https://www.opendata.nhs.scot/dataset/d73b93ab-b09f-4d39-9cfb-0e5e34085803/resource/a15a1878-3203-4506-90ac-586bd672545d/download/notes.csv
 schema: default
-title: Inpatient and Day Case Activity
+title: Inpatient and day case activity
 ---

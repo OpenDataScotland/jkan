@@ -16,15 +16,15 @@ notes: <div style="text-align:Left; font-size:12pt;"><p><span>An annual snapshot
   aims to come to full agreement with Homes for Scotland on the position of all sites
   going forward to inform planning and other decisions within the Council</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::housing-land-audit-2025
+original_dataset_link: https://data.pkc.gov.uk/datasets/68583956ffe94b3f92e9d7d03b43e44e_66
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::housing-land-audit-2025
+  url: https://data.pkc.gov.uk/datasets/68583956ffe94b3f92e9d7d03b43e44e_66
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Housing_Land_Audit_2025/FeatureServer/66
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Housing_Land_Audit_2025/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/68583956ffe94b3f92e9d7d03b43e44e/csv?layers=66

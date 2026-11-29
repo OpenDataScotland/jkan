@@ -16,12 +16,12 @@ notes: <p><span style='background-color:rgb(255,255,255); color:rgb(20,20,20); f
   word-spacing:0px;'>Non-Denominational Primary School Locations - Edinburgh Council
   Area</span></span></p>
 organization: City of Edinburgh Council
-original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::primary-schools-locations-non-denominational-
+original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/6619bea3f8cd4d2c8314468364e75344_29
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::primary-schools-locations-non-denominational-
+  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/6619bea3f8cd4d2c8314468364e75344_29
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://edinburghcouncilmaps.info/arcgis/rest/services/CouncilAssets/MiscAssets/MapServer/29

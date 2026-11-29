@@ -3,7 +3,7 @@ category:
 - Council and Government
 - Food and Environment
 date_created: '2017-11-14'
-date_updated: '2023-07-25'
+date_updated: '2026-11-26'
 license: 'Custom licence: Open'
 maintainer: South Ayrshire Council
 notes: '<p>Most councils will keep a record of their recycling and waste management
@@ -18,11 +18,8 @@ original_dataset_link: https://data.spatialhub.scot/dataset/recycling_and_waste_
 records: null
 resources:
 - format: REST
-  name: Historic Landfill sites
+  name: Historic Land Fill Sites
   url: https://gisext.south-ayrshire.gov.uk/server/rest/services/Inspire/OpenData/FeatureServer/6
-- format: REST
-  name: Recycling Points
-  url: https://gisext.south-ayrshire.gov.uk/server/rest/services/Public/PublicMapLayers/MapServer/25
 schema: default
 title: Recycling And Waste Facilities - South Ayrshire
 ---

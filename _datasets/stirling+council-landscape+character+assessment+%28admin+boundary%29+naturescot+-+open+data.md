@@ -33,15 +33,15 @@ notes: "<div>What is Landscape Character Assessment?</div>\n<div><br /></div>\n<
   <div>LCA is also the baseline for, and informs the use of, many landscape tools\
   \ and techniques, such as Landscape and Visual Impact Assessment (LVIA).</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::landscape-character-assessment-admin-boundary-naturescot-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/78fc2efdb55e47319ff563dd89e09861_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::landscape-character-assessment-admin-boundary-naturescot-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/78fc2efdb55e47319ff563dd89e09861_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/landscape_character_assessment_stirling_council/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/landscape_character_assessment_stirling_council/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/78fc2efdb55e47319ff563dd89e09861/csv?layers=0

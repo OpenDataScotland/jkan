@@ -8,7 +8,7 @@ category:
 - Sport and Leisure
 - Transportation
 date_created: '2024-06-26'
-date_updated: '2024-07-19'
+date_updated: '2026-09-19'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><b>This dataset is published as Open Data and replaces all previously
@@ -46,15 +46,15 @@ notes: '<div><b>This dataset is published as Open Data and replaces all previous
   development is planned in a holistic and integrated manner, balancing economic growth
   with social and environmental objectives.</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::policy-boundary-stirling-council-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/1164b7cf2b7045348c8f293284a2c7fd_4
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::policy-boundary-stirling-council-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/1164b7cf2b7045348c8f293284a2c7fd_4
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_council_planning_policy_boundary/FeatureServer/4
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_council_planning_policy_boundary/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/1164b7cf2b7045348c8f293284a2c7fd/csv?layers=4

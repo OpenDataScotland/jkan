@@ -39,42 +39,15 @@ notes: "<div>Data on class sizes in primary schools are collected each year as p
   \ /></div>\n<div>Analysis of class size at a national level is available through\
   \ the following link: https://www.gov.scot/publications/pupil-census-supplementary-statistics/</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-primary-school-class-sizes-2021-education-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/ba8ea87cff0143a38e622eac2f9c9a28_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-primary-school-class-sizes-2021-education-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/ba8ea87cff0143a38e622eac2f9c9a28_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_primary_school_class_sizes_2021/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ba8ea87cff0143a38e622eac2f9c9a28/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ba8ea87cff0143a38e622eac2f9c9a28/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ba8ea87cff0143a38e622eac2f9c9a28/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ba8ea87cff0143a38e622eac2f9c9a28/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ba8ea87cff0143a38e622eac2f9c9a28/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ba8ea87cff0143a38e622eac2f9c9a28/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ba8ea87cff0143a38e622eac2f9c9a28/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ba8ea87cff0143a38e622eac2f9c9a28/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ba8ea87cff0143a38e622eac2f9c9a28/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_primary_school_class_sizes_2021/FeatureServer
 schema: default
 title: Stirling primary school class sizes (2021) education - open data
 ---

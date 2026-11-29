@@ -46,15 +46,15 @@ notes: "<div><span style='font-weight:bold;'>This dataset will be published as O
   \ impact on the Priority  Places for Food Index insights.</p>\n<p><br /><br /><br\
   \ /><br /><br /><br /><br /></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::consumer-data-research-centre-priority-places-for-food-index
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/793e40ba41d445cbac4ff72383e1a861_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::consumer-data-research-centre-priority-places-for-food-index
+  url: https://data-stirling-council.hub.arcgis.com/datasets/793e40ba41d445cbac4ff72383e1a861_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/cdrc_priority_places_for_food_index/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/cdrc_priority_places_for_food_index/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/793e40ba41d445cbac4ff72383e1a861/csv?layers=0

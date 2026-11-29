@@ -8,15 +8,15 @@ maintainer: Perth & Kinross Council
 notes: <p><span style='font-family:&quot;Aptos&quot;,sans-serif; font-size:12.0pt;'><span
   style='line-height:115%;'>Shared Use Footway. Used by cyclists &amp; pedestrians</span></span></p>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::shared-use-footway-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/f24914d9fd1c41c49c1d96165a5b21b7_93
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::shared-use-footway-open-data
+  url: https://data.pkc.gov.uk/datasets/f24914d9fd1c41c49c1d96165a5b21b7_93
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Perth_shared_use/FeatureServer/93
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Perth_shared_use/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/f24914d9fd1c41c49c1d96165a5b21b7/csv?layers=93

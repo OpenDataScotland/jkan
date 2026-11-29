@@ -8,7 +8,7 @@ category:
 - Planning and Development
 - Public Safety
 date_created: '2024-04-09'
-date_updated: '2025-11-19'
+date_updated: '2024-07-30'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div><b>This dataset is published as Open Data</b></div>\n<div><br /></div>\n\
@@ -37,15 +37,15 @@ notes: "<div><b>This dataset is published as Open Data</b></div>\n<div><br /></d
   \ face='Open Sans, sans-serif'><span style='font-size:14px;'>Child Poverty by Datazone\
   \ (2022/23)</span></font></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::population-and-society-simd-population-estimates-and-child-poverty
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/283260ca0ec74ee59a53e4ca4f34df58_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::population-and-society-simd-population-estimates-and-child-poverty
+  url: https://data-stirling-council.hub.arcgis.com/datasets/283260ca0ec74ee59a53e4ca4f34df58_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/new_simd_and_child_poverty/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/new_simd_and_child_poverty/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/283260ca0ec74ee59a53e4ca4f34df58/csv?layers=0

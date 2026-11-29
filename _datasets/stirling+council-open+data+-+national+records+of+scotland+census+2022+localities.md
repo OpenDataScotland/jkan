@@ -5,7 +5,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2024-05-22'
-date_updated: '2024-05-21'
+date_updated: '2024-07-06'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><div><b>This dataset is published as Open Data</b></div><div><b><br /></b></div><div><b>2022
@@ -31,15 +31,15 @@ notes: '<div><div><b>This dataset is published as Open Data</b></div><div><b><br
   shortest distance to the median was then chosen to represent the centroid of the
   Settlement/Locality.</div></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-national-records-of-scotland-census-2022-localities
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/da25091a9de648f1a1dbef701d0bc714_7
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-national-records-of-scotland-census-2022-localities
+  url: https://data-stirling-council.hub.arcgis.com/datasets/da25091a9de648f1a1dbef701d0bc714_7
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/census_localities/FeatureServer/7
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/census_localities/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/da25091a9de648f1a1dbef701d0bc714/csv?layers=7

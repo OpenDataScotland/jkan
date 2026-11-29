@@ -31,12 +31,12 @@ notes: '<div><div><b>This app is published as Open Data</b></div><div><b><br /><
   shortest distance to the median was then chosen to represent the centroid of the
   Settlement/Locality.</div></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::open-data-national-records-of-scotland-census-2022-locality-population-app
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/654eada22a5840b29255f0bb4bb881ac
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::open-data-national-records-of-scotland-census-2022-locality-population-app
+  url: https://data-stirling-council.hub.arcgis.com/apps/654eada22a5840b29255f0bb4bb881ac
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://stirling-council.maps.arcgis.com/apps/instant/basic/index.html?appid=654eada22a5840b29255f0bb4bb881ac

@@ -12,15 +12,15 @@ notes: "<div>Stirling Council is a partner in the multi-agency Inner Forth Futur
   \ page.\_</div>\n<div><br /></div>\n<div>Lines traced and shows Core Project Area\
   \ and Wider Engagement area for the Inner Forth Area.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::inner-forth-areas-2024-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/f08f799880f54c03a28ae8429d022285_65
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::inner-forth-areas-2024-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/f08f799880f54c03a28ae8429d022285_65
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Inner_Forth_Areas/FeatureServer/65
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Inner_Forth_Areas/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/f08f799880f54c03a28ae8429d022285/csv?layers=65

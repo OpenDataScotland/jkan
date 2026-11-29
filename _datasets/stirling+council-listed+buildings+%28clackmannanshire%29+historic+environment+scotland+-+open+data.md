@@ -27,15 +27,15 @@ notes: "<div>The Listed Building Dataset comprises the statutory addresses and s
   \ constructed or moderately altered; and simple traditional buildings which group\
   \ well with others in Categories A and B.</li></ul></div></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::listed-buildings-clackmannanshire-historic-environment-scotland-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/0389baa22850416b8bc035d21c2b25a3_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::listed-buildings-clackmannanshire-historic-environment-scotland-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/0389baa22850416b8bc035d21c2b25a3_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/historic_environment_scotland_listed_buildings_clackmannanshire/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/historic_environment_scotland_listed_buildings_clackmannanshire/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/0389baa22850416b8bc035d21c2b25a3/csv?layers=0

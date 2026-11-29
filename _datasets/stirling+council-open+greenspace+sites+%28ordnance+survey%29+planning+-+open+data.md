@@ -5,7 +5,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2022-09-23'
-date_updated: '2024-08-01'
+date_updated: '2025-03-30'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div>Covering a range of greenspaces in urban and rural areas including playing\
@@ -28,15 +28,15 @@ notes: "<div>Covering a range of greenspaces in urban and rural areas including 
   \ vital tool in helping our emergency services, OS Open Greenspace includes site\
   \ use and access points, making it quicker to get to emergency situations.</li></ul></div></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-greenspace-sites-ordnance-survey-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/54143a52078d48359126e7bde9f47987_1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-greenspace-sites-ordnance-survey-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/54143a52078d48359126e7bde9f47987_1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/os_opendata_-_os_greenspace_sites_(open_data)/FeatureServer/1
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/os_opendata_-_os_greenspace_sites_(open_data)/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/54143a52078d48359126e7bde9f47987/csv?layers=1

@@ -10,15 +10,15 @@ maintainer: Perth & Kinross Council
 notes: <div style='text-align:Left;font-size:12pt'><p><span>Location of gullies within
   Perth and Kinross Council area</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::gullies
+original_dataset_link: https://data.pkc.gov.uk/datasets/67aced658b5442b3a01da4c1c80ee7f6_48
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::gullies
+  url: https://data.pkc.gov.uk/datasets/67aced658b5442b3a01da4c1c80ee7f6_48
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Gullies/FeatureServer/48
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Gullies/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/67aced658b5442b3a01da4c1c80ee7f6/csv?layers=48

@@ -21,15 +21,15 @@ notes: '<div style=''color:#111f2d; font-family:Roboto,Arial,sans-serif; font-si
   />The model selects the highest-quality imagery available for each area, prioritising
   quality over recency. The dataset may therefore include imagery from different years.</div></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::tree-equity-score-stirling
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/1d2a4511d22443928bb37bf0342fd7b8_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::tree-equity-score-stirling
+  url: https://data-stirling-council.hub.arcgis.com/datasets/1d2a4511d22443928bb37bf0342fd7b8_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_tree_equity_score/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_tree_equity_score/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/1d2a4511d22443928bb37bf0342fd7b8/csv?layers=0

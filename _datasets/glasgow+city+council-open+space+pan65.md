@@ -8,12 +8,12 @@ license: No licence
 maintainer: Glasgow City Council
 notes: <p>Open Space categorised using PAN65 methodology</p>
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/maps/GlasgowGIS::open-space-pan65-1
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/maps/31a941574ee9499593d24d089326e67f
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/maps/GlasgowGIS::open-space-pan65-1
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/maps/31a941574ee9499593d24d089326e67f
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://utility.arcgis.com/usrsvcs/servers/31a941574ee9499593d24d089326e67f/rest/services/AGOL/Open_Space_PAN65/MapServer

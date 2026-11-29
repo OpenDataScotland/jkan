@@ -20,12 +20,12 @@ notes: "<p><b>This app is published as Open Data</b><div><br /></div><div><div>T
   \ of rights and land contained within a registered title cannot be established from\
   \ the cadastral parcel.\_</div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::cadastral-parcels-stirling-council-registers-of-scotland-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/b310fa52def74696bff6f2630468e9be
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::cadastral-parcels-stirling-council-registers-of-scotland-open-data
+  url: https://data-stirling-council.hub.arcgis.com/apps/b310fa52def74696bff6f2630468e9be
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://stirling-council.maps.arcgis.com/apps/instant/basic/index.html?appid=b310fa52def74696bff6f2630468e9be

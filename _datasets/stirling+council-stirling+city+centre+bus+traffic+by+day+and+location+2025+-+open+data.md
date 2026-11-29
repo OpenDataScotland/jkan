@@ -12,42 +12,15 @@ notes: <p>Within the city centre there are a number of sensors that have been pl
   In and Out directional counts, along with a Total for that day. A percentage change
   value has also been calculated between the reported days for each location.</div></div></p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-city-centre-bus-traffic-by-day-and-location-2025-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/d7ba1080242043c58e985d249e38d0a7_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-city-centre-bus-traffic-by-day-and-location-2025-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/d7ba1080242043c58e985d249e38d0a7_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/city_centre_bus_traffic_2025/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7ba1080242043c58e985d249e38d0a7/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7ba1080242043c58e985d249e38d0a7/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7ba1080242043c58e985d249e38d0a7/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7ba1080242043c58e985d249e38d0a7/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7ba1080242043c58e985d249e38d0a7/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7ba1080242043c58e985d249e38d0a7/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7ba1080242043c58e985d249e38d0a7/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7ba1080242043c58e985d249e38d0a7/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d7ba1080242043c58e985d249e38d0a7/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/city_centre_bus_traffic_2025/FeatureServer
 schema: default
 title: Stirling city centre bus traffic by day and location 2025 - open data
 ---

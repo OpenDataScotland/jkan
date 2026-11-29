@@ -24,12 +24,12 @@ notes: "<p>Councils are required to supply the total amount of available employm
   \ investor ready i.e. has services, access, planning for commercial use and a buyer\
   \ could buy and immediately start to construct commercial property</div></p>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/apps/dundeecity::employment-land-audit-2024
+original_dataset_link: https://data.dundeecity.gov.uk/apps/c2c40be9e4fd4ad689e43522be27036f
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/apps/dundeecity::employment-land-audit-2024
+  url: https://data.dundeecity.gov.uk/apps/c2c40be9e4fd4ad689e43522be27036f
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://experience.arcgis.com/experience/c2c40be9e4fd4ad689e43522be27036f

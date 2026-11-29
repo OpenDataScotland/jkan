@@ -7,12 +7,12 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: Stirling Council
 notes: ''
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::multi-member-ward-census-2022-report-2025-dunblane-and-bridge-of-allan
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/1a8ea32632e54a3c971fc0b6897cb56c
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::multi-member-ward-census-2022-report-2025-dunblane-and-bridge-of-allan
+  url: https://data-stirling-council.hub.arcgis.com/apps/1a8ea32632e54a3c971fc0b6897cb56c
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.reports.esriuk.com/view-report/1a8ea32632e54a3c971fc0b6897cb56c

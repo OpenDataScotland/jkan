@@ -8,7 +8,7 @@ category:
 - Sport and Leisure
 - Tourism
 date_created: '2024-07-04'
-date_updated: '2024-07-04'
+date_updated: '2025-10-21'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div>Summary for Local Authorities: Green Belt Policy in Scotland</div>\n\
@@ -27,15 +27,15 @@ notes: "<div>Summary for Local Authorities: Green Belt Policy in Scotland</div>\
   \ Developments must demonstrate necessity, minimise impact, and align with green\
   \ belt purposes.</li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::green-belt-boundaries-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/f2cbc8234b254482bb5499731aed3238_2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::green-belt-boundaries-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/f2cbc8234b254482bb5499731aed3238_2
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_green_belt/FeatureServer/2
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_green_belt/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/f2cbc8234b254482bb5499731aed3238/csv?layers=2

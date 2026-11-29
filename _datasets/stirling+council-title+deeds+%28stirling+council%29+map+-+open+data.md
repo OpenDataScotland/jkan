@@ -26,12 +26,12 @@ notes: '<div>Local authorities are large owners of land, much of it not captured
   purposes as part of our work to support Freedom of Information requests and Community
   Council / Elected Member enquiries.</div></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::title-deeds-stirling-council-map-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/509c32dd5a234d5e95b1a95ac737e025
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::title-deeds-stirling-council-map-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/509c32dd5a234d5e95b1a95ac737e025
 schema: default
 title: Title deeds (stirling council) map - open data
 ---

@@ -39,12 +39,12 @@ notes: "<div><font size='4'><b><u>City Centre Night Time Economy \u2013 Count of
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a><br\
   \ /></div>\n<div><br /></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::city-centre-night-time-economy-count-of-people-june-2022-snapshot
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/1735356d0e8d41d4bd1db193fbd1c142
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::city-centre-night-time-economy-count-of-people-june-2022-snapshot
+  url: https://data.dundeecity.gov.uk/datasets/1735356d0e8d41d4bd1db193fbd1c142
 schema: default
 title: City Centre Night Time Economy - Count of People - June 2022 Snapshot
 ---

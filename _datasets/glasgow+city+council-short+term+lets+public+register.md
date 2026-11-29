@@ -10,12 +10,12 @@ notes: <p style='margin-top:0px; margin-bottom:0.75rem; max-width:100%; font-fam
   Neue&quot;, sans-serif; font-size:16px;'><span style='max-width:100%; display:inherit;'>Download
   the view our Short Term Lets Public Register</span></p>
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::short-term-lets-public-register
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/666121bda1f94fd8b5b886dce0c9b5b8
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::short-term-lets-public-register
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/666121bda1f94fd8b5b886dce0c9b5b8
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://glasgow.gov.uk/article/6428/Short-Term-Lets-Public-Register

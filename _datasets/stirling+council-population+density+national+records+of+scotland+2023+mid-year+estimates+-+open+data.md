@@ -23,42 +23,15 @@ notes: "<p>Population estimates are based on the 2022 Census and were updated by
   \ estimates for Scotland are comparable with population estimates from the rest\
   \ of the UK and most countries around the world.</p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::population-density-national-records-of-scotland-2023-mid-year-estimates-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/6215b1e40b3843bba290ab67bc0a6882_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::population-density-national-records-of-scotland-2023-mid-year-estimates-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/6215b1e40b3843bba290ab67bc0a6882_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/population_density_2023_mid_year_estimates/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/6215b1e40b3843bba290ab67bc0a6882/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/6215b1e40b3843bba290ab67bc0a6882/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/6215b1e40b3843bba290ab67bc0a6882/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/6215b1e40b3843bba290ab67bc0a6882/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/6215b1e40b3843bba290ab67bc0a6882/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/6215b1e40b3843bba290ab67bc0a6882/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/6215b1e40b3843bba290ab67bc0a6882/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/6215b1e40b3843bba290ab67bc0a6882/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/6215b1e40b3843bba290ab67bc0a6882/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/population_density_2023_mid_year_estimates/FeatureServer
 schema: default
 title: Population density national records of scotland 2023 mid-year estimates - open
   data

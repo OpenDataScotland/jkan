@@ -45,42 +45,15 @@ notes: "<div><strong>Energy Performance Certificates (EPCs):</strong></div>\n<di
   \ For further information, please visit:&nbsp;<a target='_blank' href='https://osg.scot/portal/'\
   \ rel='nofollow ugc noopener noreferrer'><strong>OSG | One Scotland Gazetteer.&nbsp;</strong></a></li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::energy-perfomance-certificates-for-all-domestic-properties-2025-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/c9e16023b4e74e62b13ea1b584cb7d7e_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::energy-perfomance-certificates-for-all-domestic-properties-2025-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/c9e16023b4e74e62b13ea1b584cb7d7e_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/epc_all_domestic_properties_2025/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c9e16023b4e74e62b13ea1b584cb7d7e/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c9e16023b4e74e62b13ea1b584cb7d7e/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c9e16023b4e74e62b13ea1b584cb7d7e/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c9e16023b4e74e62b13ea1b584cb7d7e/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c9e16023b4e74e62b13ea1b584cb7d7e/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c9e16023b4e74e62b13ea1b584cb7d7e/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c9e16023b4e74e62b13ea1b584cb7d7e/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c9e16023b4e74e62b13ea1b584cb7d7e/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c9e16023b4e74e62b13ea1b584cb7d7e/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/epc_all_domestic_properties_2025/FeatureServer
 schema: default
 title: Energy perfomance certificates for all domestic properties (2025) - open data
 ---

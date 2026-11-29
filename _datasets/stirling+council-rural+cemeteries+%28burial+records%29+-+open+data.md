@@ -6,7 +6,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2026-08-05'
-date_updated: '2026-11-07'
+date_updated: '2026-08-05'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div>Extract of electronic burial records for the Rural Cemeteries managed\
@@ -26,42 +26,15 @@ notes: "<div>Extract of electronic burial records for the Rural Cemeteries manag
   \ Died</li><li>Date Buried</li><li>Year of Burial</li><li>Burial Information</li><li>Date\
   \ of when this dataset is processed for publishing</li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::rural-cemeteries-burial-records-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/45b61b4a534645b2957b90aaad8a8e24_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::rural-cemeteries-burial-records-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/45b61b4a534645b2957b90aaad8a8e24_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/rural_cemeteries_burial_records/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/45b61b4a534645b2957b90aaad8a8e24/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/45b61b4a534645b2957b90aaad8a8e24/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/45b61b4a534645b2957b90aaad8a8e24/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/45b61b4a534645b2957b90aaad8a8e24/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/45b61b4a534645b2957b90aaad8a8e24/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/45b61b4a534645b2957b90aaad8a8e24/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/45b61b4a534645b2957b90aaad8a8e24/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/45b61b4a534645b2957b90aaad8a8e24/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/45b61b4a534645b2957b90aaad8a8e24/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/rural_cemeteries_burial_records/FeatureServer
 schema: default
 title: Rural cemeteries (burial records) - open data
 ---

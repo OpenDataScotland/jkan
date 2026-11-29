@@ -7,7 +7,7 @@ category:
 - Law and Licensing
 - Planning and Development
 date_created: '2026-03-01'
-date_updated: '2026-08-03'
+date_updated: '2026-03-12'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<p><strong>Overview</strong></p>
@@ -47,15 +47,15 @@ notes: '<p><strong>Overview</strong></p>
   council land ownership references.</li><li>Reduction of FOI requests and community
   enquiries by providing transparent open data access.</li></ul>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::title-deeds-stirling-council-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/3a48f8731de94483ab9b1e6a013bb7cf_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::title-deeds-stirling-council-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/3a48f8731de94483ab9b1e6a013bb7cf_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_council_title_deeds_open_data/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_council_title_deeds_open_data/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/3a48f8731de94483ab9b1e6a013bb7cf/csv?layers=0

@@ -18,15 +18,15 @@ notes: '<p>Community Council boundaries adopted in November 2019. Also includes 
 
   <p>&nbsp;</p>'
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::community-councils-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/79a0aae3424544b3bc0ccaf97452927d_28
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::community-councils-open-data
+  url: https://data.pkc.gov.uk/datasets/79a0aae3424544b3bc0ccaf97452927d_28
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Community_Councils/FeatureServer/28
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Community_Councils/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/79a0aae3424544b3bc0ccaf97452927d/csv?layers=28

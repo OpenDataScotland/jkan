@@ -19,15 +19,15 @@ notes: <p><b>community council boundaries simplified - open data</b><div><br /><
   within the gaps.</div></div><div><br /></div><div><b>Schema;</b></div><div><ul><li>Local
   Authority Code</li><li>Local Authority</li><li>Community Council Name</li></ul></div></p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::community-council-boundaries-simplified-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/b5f8983037b8476797b3db7aad314de3_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::community-council-boundaries-simplified-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/b5f8983037b8476797b3db7aad314de3_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/community_council_boundaries_simplified/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/community_council_boundaries_simplified/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b5f8983037b8476797b3db7aad314de3/csv?layers=0

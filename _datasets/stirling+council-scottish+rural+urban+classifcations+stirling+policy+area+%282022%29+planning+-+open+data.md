@@ -23,15 +23,15 @@ notes: '<p>This dataset has been clipped to Stirling Council''s Planning Policy 
   is normally updated on a biennial basis, with the current dataset reflective of
   the year 2022.</div></p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scottish-rural-urban-classifcations-stirling-policy-area-2022-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/e35c92b8ce63448c98de5f45049a13ba_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scottish-rural-urban-classifcations-stirling-policy-area-2022-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/e35c92b8ce63448c98de5f45049a13ba_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/rural_urban_classifications_2022/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/rural_urban_classifications_2022/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/e35c92b8ce63448c98de5f45049a13ba/csv?layers=0

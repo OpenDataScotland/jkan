@@ -33,12 +33,12 @@ notes: "<div><font size='4'><b><u>Road Vehicle Count\_</u></b></font></div>\n<di
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a><br\
   \ /></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::road-vehicle-counts-may-2022
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/099b260c1c39478aa634fea1d661d2b2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::road-vehicle-counts-may-2022
+  url: https://data.dundeecity.gov.uk/datasets/099b260c1c39478aa634fea1d661d2b2
 schema: default
 title: Road Vehicle Counts May 2022
 ---

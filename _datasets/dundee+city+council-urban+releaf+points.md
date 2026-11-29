@@ -2,20 +2,20 @@
 category:
 - Planning and Development
 date_created: '2023-11-16'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: <p>{{description}}</p>
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::urban-releaf-points
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/441c3aacba924c3c94b367fe245bd93a_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::urban-releaf-points
+  url: https://data.dundeecity.gov.uk/datasets/441c3aacba924c3c94b367fe245bd93a_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Urban_ReLeaf_Points/FeatureServer/0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Urban_ReLeaf_Points/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/441c3aacba924c3c94b367fe245bd93a/csv?layers=0

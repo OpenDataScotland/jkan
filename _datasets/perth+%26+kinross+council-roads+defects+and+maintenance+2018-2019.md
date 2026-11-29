@@ -17,12 +17,12 @@ notes: <p>Summary of roads defects and maintenance carried out in financial year
   for safety inspections on public roads in the Perth and Kinross Council area including
   the nature and priority of response to defects encountered.</p>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::roads-defects-and-maintenance-2018-2019
+original_dataset_link: https://data.pkc.gov.uk/datasets/ec461dd7be844a458d9b9a68c3562371
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::roads-defects-and-maintenance-2018-2019
+  url: https://data.pkc.gov.uk/datasets/ec461dd7be844a458d9b9a68c3562371
 schema: default
 title: Roads Defects And Maintenance 2018-2019
 ---

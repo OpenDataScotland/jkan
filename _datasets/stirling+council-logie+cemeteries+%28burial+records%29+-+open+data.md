@@ -5,7 +5,7 @@ category:
 - Health and Social Care
 - Housing and Estates
 date_created: '2026-05-10'
-date_updated: '2026-11-07'
+date_updated: '2026-05-10'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div>Extract of electronic burial records for the Logie Cemeteries managed\
@@ -25,42 +25,15 @@ notes: "<div>Extract of electronic burial records for the Logie Cemeteries manag
   \ Died</li><li>Date Buried</li><li>Year of Burial</li><li>Burial Information</li><li>Date\
   \ of when this dataset is processed for publishing</li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::logie-cemeteries-burial-records-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/c8979bc6eee54dab8f7430ba490e8f3b_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::logie-cemeteries-burial-records-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/c8979bc6eee54dab8f7430ba490e8f3b_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/logie_cemeteries_burial_records_open_data/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c8979bc6eee54dab8f7430ba490e8f3b/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c8979bc6eee54dab8f7430ba490e8f3b/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c8979bc6eee54dab8f7430ba490e8f3b/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c8979bc6eee54dab8f7430ba490e8f3b/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c8979bc6eee54dab8f7430ba490e8f3b/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c8979bc6eee54dab8f7430ba490e8f3b/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c8979bc6eee54dab8f7430ba490e8f3b/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c8979bc6eee54dab8f7430ba490e8f3b/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c8979bc6eee54dab8f7430ba490e8f3b/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/logie_cemeteries_burial_records_open_data/FeatureServer
 schema: default
 title: Logie cemeteries (burial records) - open data
 ---

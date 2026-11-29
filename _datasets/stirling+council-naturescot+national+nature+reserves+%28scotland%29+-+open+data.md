@@ -4,7 +4,7 @@ category:
 - Parks / Recreation
 - Sport and Leisure
 date_created: '2024-07-08'
-date_updated: '2026-09-17'
+date_updated: '2026-07-26'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div style='text-align:Left;'><div><div><p style='margin-top:0px; margin-bottom:0px;'><b>This\
@@ -22,12 +22,12 @@ notes: "<div style='text-align:Left;'><div><div><p style='margin-top:0px; margin
   s recommended places under the National Parks and Access to the Countryside Act\
   \ 1949 and the Wildlife and Countryside Act 1981.</span></span></p></div></div></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::naturescot-national-nature-reserves-scotland-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/822047d5c80c4a6d9019c26897bc250f_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::naturescot-national-nature-reserves-scotland-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/822047d5c80c4a6d9019c26897bc250f_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://services1.arcgis.com/LM9GyVFsughzHdbO/arcgis/rest/services/National_Nature_Reserves/FeatureServer/0

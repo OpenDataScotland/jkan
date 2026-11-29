@@ -11,15 +11,15 @@ maintainer: Stirling Council
 notes: '<p>railway stations (public transport) - open data : simple dataset showing
   railway station locations within the Stirling Council area</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::railway-stations-public-transport-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/55e0ab8e3420416cbebe989c2da72ca2_4
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::railway-stations-public-transport-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/55e0ab8e3420416cbebe989c2da72ca2_4
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/railway_stations/FeatureServer/4
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/railway_stations/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/55e0ab8e3420416cbebe989c2da72ca2/csv?layers=4

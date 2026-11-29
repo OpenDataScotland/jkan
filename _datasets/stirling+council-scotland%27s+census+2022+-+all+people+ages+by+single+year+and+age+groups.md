@@ -30,42 +30,15 @@ notes: "<p><b>This dataset is published as Open Data. Scotland's Census 2022 - A
   \ identifies a 2019 Council Area.</li><li>Master Postcode: Postcode assigned as\
   \ the Master Postcode for Output Area.</li></ul></div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scotlands-census-2022-all-people-ages-by-single-year-and-age-groups
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/fd7c9d6d333540ab8413c9c6db2ef56b_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scotlands-census-2022-all-people-ages-by-single-year-and-age-groups
+  url: https://data-stirling-council.hub.arcgis.com/maps/fd7c9d6d333540ab8413c9c6db2ef56b_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scotlands_census_2022_ages_by_single_year/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/fd7c9d6d333540ab8413c9c6db2ef56b/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/fd7c9d6d333540ab8413c9c6db2ef56b/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/fd7c9d6d333540ab8413c9c6db2ef56b/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/fd7c9d6d333540ab8413c9c6db2ef56b/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/fd7c9d6d333540ab8413c9c6db2ef56b/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/fd7c9d6d333540ab8413c9c6db2ef56b/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/fd7c9d6d333540ab8413c9c6db2ef56b/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/fd7c9d6d333540ab8413c9c6db2ef56b/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/fd7c9d6d333540ab8413c9c6db2ef56b/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scotlands_census_2022_ages_by_single_year/FeatureServer
 schema: default
 title: Scotland's census 2022 - all people ages by single year and age groups
 ---

@@ -6,7 +6,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2026-07-02'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: '<p style=''background-color:rgb(255, 255, 255); border-style:solid; border-width:0px;
@@ -101,15 +101,15 @@ notes: '<p style=''background-color:rgb(255, 255, 255); border-style:solid; bord
   background-origin:initial; background-position:initial; background-repeat:initial;
   background-size:initial; border:0px solid currentcolor; box-sizing:border-box; line-height:1.5;''>localdevplan@dundeecity.gov.uk</span></span></a></p>'
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-housing-land-audit-2026-2
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/a58e98a0b89f483f89f64caab94af8a4_52
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-housing-land-audit-2026-2
+  url: https://data.dundeecity.gov.uk/datasets/a58e98a0b89f483f89f64caab94af8a4_52
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Dundee_Housing_Land_Audit_2026/FeatureServer/52
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Dundee_Housing_Land_Audit_2026/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/a58e98a0b89f483f89f64caab94af8a4/csv?layers=52

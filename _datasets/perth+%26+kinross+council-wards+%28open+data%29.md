@@ -14,15 +14,15 @@ notes: <div style='text-align:Left;font-size:12pt'><p><span>Ward boundaries from
   purposes of an election to be held on or after 4th May 2017. This data also includes
   the changes made at Keltybridge etc in Feb 2018.</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::wards-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/678761d6019446ffa5f5ed4b75a31176_27
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::wards-open-data
+  url: https://data.pkc.gov.uk/datasets/678761d6019446ffa5f5ed4b75a31176_27
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Wards_2017_open_data/FeatureServer/27
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Wards_2017_open_data/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/678761d6019446ffa5f5ed4b75a31176/csv?layers=27

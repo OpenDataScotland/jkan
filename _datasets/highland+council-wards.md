@@ -17,7 +17,7 @@ resources:
   url: https://map-highland.opendata.arcgis.com/datasets/51c0a4e2d6d0431b99bf4cb7c926d4b6_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/Wards/FeatureServer/0
+  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/Wards/FeatureServer
 - format: CSV
   name: CSV
   url: https://map-highland.opendata.arcgis.com/api/download/v1/items/51c0a4e2d6d0431b99bf4cb7c926d4b6/csv?layers=0

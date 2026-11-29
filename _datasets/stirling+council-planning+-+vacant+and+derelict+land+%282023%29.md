@@ -9,12 +9,12 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: Stirling Council
 notes: <p>planning - vacant and derelict land (2023)</p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::planning-vacant-and-derelict-land-2023
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/342d8b21a25b482ab8ed618895641472
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::planning-vacant-and-derelict-land-2023
+  url: https://data-stirling-council.hub.arcgis.com/maps/342d8b21a25b482ab8ed618895641472
 schema: default
 title: Planning - vacant and derelict land (2023)
 ---

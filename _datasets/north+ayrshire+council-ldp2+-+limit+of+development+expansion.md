@@ -8,12 +8,12 @@ maintainer: North Ayrshire Council
 notes: <p>Limits of Development Expansion within North Ayrshire as set out in the
   Adopted Local Development Plan 2</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-limit-of-development-expansion
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/4a49863646d34ed0890c561e718150c0_59
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-limit-of-development-expansion
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/4a49863646d34ed0890c561e718150c0_59
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/59

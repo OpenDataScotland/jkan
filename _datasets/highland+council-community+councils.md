@@ -4,7 +4,7 @@ category:
 - Elections / Politics
 - Planning and Development
 date_created: '2017-05-15'
-date_updated: '2026-08-25'
+date_updated: '2026-08-11'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Highland Council
 notes: '<div><span style=''font-size:medium;''>Community Councils in The Highland
@@ -38,7 +38,7 @@ resources:
   url: https://map-highland.opendata.arcgis.com/datasets/d5519409fc9043e6b15d2ef77089993e_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/CommunityCouncils/FeatureServer/0
+  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/CommunityCouncils/FeatureServer
 - format: CSV
   name: CSV
   url: https://map-highland.opendata.arcgis.com/api/download/v1/items/d5519409fc9043e6b15d2ef77089993e/csv?layers=0

@@ -20,12 +20,12 @@ notes: "<div><b>This dataset is published as Open Data and replaces all previous
   \ potentially be used for some kinds of spatial analysis e.g. point in polygon,\
   \ because some point locations may fall within the gaps.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::community-councils-stirling-council-democracy-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/5f927067776f4e3db227201ed73bb024
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::community-councils-stirling-council-democracy-open-data
+  url: https://data-stirling-council.hub.arcgis.com/apps/5f927067776f4e3db227201ed73bb024
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://stirling-council.maps.arcgis.com/apps/instant/basic/index.html?appid=5f927067776f4e3db227201ed73bb024

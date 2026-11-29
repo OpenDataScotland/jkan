@@ -11,15 +11,15 @@ notes: <div style='text-align:Left;font-size:12pt'><div><p><span>This audit has 
   prepared from information provided in the Local Development Plan and through the
   monitoring of planning application approvals.</span></p></div></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::employment-land-audit-2016
+original_dataset_link: https://data.pkc.gov.uk/datasets/926ec12cdcc0409baad3608934b0a645_12
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::employment-land-audit-2016
+  url: https://data.pkc.gov.uk/datasets/926ec12cdcc0409baad3608934b0a645_12
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Employment_Land_Audit_2016/FeatureServer/12
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Employment_Land_Audit_2016/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/926ec12cdcc0409baad3608934b0a645/csv?layers=12

@@ -16,12 +16,12 @@ notes: <p><span style='background-color:rgb(255,255,255); color:rgb(76,76,76); f
   text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>Roman
   Catholic Primary School Locations - Edinburgh Council Area</span></span></p>
 organization: City of Edinburgh Council
-original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::primary-schools-locations-roman-catholic
+original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/77d6f52a090248a3a4722f1543dedbcb_30
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::primary-schools-locations-roman-catholic
+  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/77d6f52a090248a3a4722f1543dedbcb_30
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://edinburghcouncilmaps.info/arcgis/rest/services/CouncilAssets/MiscAssets/MapServer/30

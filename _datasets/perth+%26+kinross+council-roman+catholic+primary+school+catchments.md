@@ -18,7 +18,7 @@ resources:
   url: https://data.pkc.gov.uk/datasets/ecc419ba3bd14db9b0aac0a362f80a3d_6
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Roman_Catholic_Primary_School_Catchments/FeatureServer/6
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Roman_Catholic_Primary_School_Catchments/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/ecc419ba3bd14db9b0aac0a362f80a3d/csv?layers=6

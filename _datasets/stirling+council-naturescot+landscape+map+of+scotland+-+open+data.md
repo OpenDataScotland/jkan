@@ -2,7 +2,7 @@
 category:
 - Food and Environment
 date_created: '2024-07-09'
-date_updated: '2023-07-19'
+date_updated: '2026-07-26'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: <div style='text-align:Left; font-size:12pt;'><p style='margin-top:0px; margin-bottom:0px;
@@ -21,12 +21,12 @@ notes: <div style='text-align:Left; font-size:12pt;'><p style='margin-top:0px; m
   landscapes is not diminished. It is about place at the broad scale</span><span style='font-size:12pt;'>.</span><br
   /></p></div>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::naturescot-landscape-map-of-scotland-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/63dde7ec21ea4514b47dd09c8b3f06a3_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::naturescot-landscape-map-of-scotland-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/63dde7ec21ea4514b47dd09c8b3f06a3_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://services1.arcgis.com/LM9GyVFsughzHdbO/arcgis/rest/services/Landscape_Map_of_Scotland/FeatureServer/0

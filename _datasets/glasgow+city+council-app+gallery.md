@@ -5,17 +5,15 @@ date_created: '2022-02-03'
 date_updated: '2023-06-23'
 license: No licence
 maintainer: Glasgow City Council
-notes: "<p>Our open data is about more than the numbers \u2013 it relates to real\
-  \ people, places and issues. We want to bring the data to life by sharing some stories\
-  \ around what it tells us about the city and how we might use these insights to\
-  \ improve the lives of those who live and work in Glasgow.</p>"
+notes: <p>DO NOT DELETE OR MODIFY THIS ITEM. This item is managed by the ArcGIS Hub
+  application. To make changes to this page, please visit https://GlasgowGIS.hub.arcgis.com:/overview/edit.</p>
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/pages/GlasgowGIS::app-gallery-1
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/pages/bffac4e5691841fca72288f82bfde58e
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/pages/GlasgowGIS::app-gallery-1
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/pages/bffac4e5691841fca72288f82bfde58e
 schema: default
 title: App Gallery
 ---

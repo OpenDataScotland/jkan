@@ -26,15 +26,15 @@ notes: "<div>Local Place Plans offer communities the opportunity to develop prop
   \ and registration of Local Place Plans came into force on 22nd January 2023. See\
   \ Circular 1/2022: Local Place Plans which contains Scottish Government guidance.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::thornhill-local-place-plan-boundary-2025-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/16649b11e0a545c5b3d738f05bee6faf_76
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::thornhill-local-place-plan-boundary-2025-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/16649b11e0a545c5b3d738f05bee6faf_76
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Thornhill_Local_Place_Plan_LPP_2025/FeatureServer/76
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Thornhill_Local_Place_Plan_LPP_2025/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/16649b11e0a545c5b3d738f05bee6faf/csv?layers=76

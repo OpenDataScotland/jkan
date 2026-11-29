@@ -5,7 +5,7 @@ category:
 - Housing and Estates
 - Parks / Recreation
 date_created: '2023-03-30'
-date_updated: '2023-03-30'
+date_updated: '2025-03-30'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div>The Native Woodland Survey of Scotland (NWSS) identified and mapped the\
@@ -20,15 +20,15 @@ notes: "<div>The Native Woodland Survey of Scotland (NWSS) identified and mapped
   \ Threats from non-native tree species and invasive non-native shrub species (especially\
   \ rhododendron) are locally important.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::native-woodland-of-scotland-survey-stirling-council-scottish-forestry-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/095a41520f974f7c8505cb297c966d8d_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::native-woodland-of-scotland-survey-stirling-council-scottish-forestry-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/095a41520f974f7c8505cb297c966d8d_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scottish_forestry_native_woodland_of_scotland_survey/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scottish_forestry_native_woodland_of_scotland_survey/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/095a41520f974f7c8505cb297c966d8d/csv?layers=0

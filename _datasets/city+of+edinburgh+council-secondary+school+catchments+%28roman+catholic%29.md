@@ -18,12 +18,12 @@ notes: <p><span style='background-color:rgb(255,255,255); color:rgb(76,76,76); f
   schools you will be given a priority place. This dataset displays the boundaries
   of Roman Catholic secondary school catchment areas for the Edinburgh Council area.</span></span></p>
 organization: City of Edinburgh Council
-original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::secondary-school-catchments-roman-catholic-1
+original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/19629f68e3e344aba7668926fe9e7b65_7
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::secondary-school-catchments-roman-catholic-1
+  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/19629f68e3e344aba7668926fe9e7b65_7
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://edinburghcouncilmaps.info/arcgis/rest/services/AdminBoundaries/MiscBoundaries/MapServer/7

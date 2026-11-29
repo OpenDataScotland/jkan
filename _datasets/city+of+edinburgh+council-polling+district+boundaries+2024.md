@@ -4,20 +4,20 @@ category:
 - Elections / Politics
 - Planning and Development
 date_created: '2024-06-19'
-date_updated: '2024-06-19'
+date_updated: '2026-05-21'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: City of Edinburgh Council
 notes: ''
 organization: City of Edinburgh Council
-original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::polling-district-boundaries-2024
+original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/6504e769f85a4ad1b4eb48f12cc22e5c_63
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::polling-district-boundaries-2024
+  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/6504e769f85a4ad1b4eb48f12cc22e5c_63
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/FgpikkYuSUOuITxp/arcgis/rest/services/Polling_District_Boundaries_2024/FeatureServer/63
+  url: https://services-eu1.arcgis.com/FgpikkYuSUOuITxp/arcgis/rest/services/Polling_District_Boundaries_2024/FeatureServer
 - format: CSV
   name: CSV
   url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/api/download/v1/items/6504e769f85a4ad1b4eb48f12cc22e5c/csv?layers=63

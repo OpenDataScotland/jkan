@@ -11,15 +11,15 @@ notes: <p>This dataset shows secondary school catchment areas within Stirling Co
   Planning Policy area. Data has been provided by Education Services, July 2024, and
   includes capacity, current and project pupil numbers</p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::secondary-school-catchments-and-school-roll-july-2024-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/e4b1da7040f44803b024a90c391d4683_2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::secondary-school-catchments-and-school-roll-july-2024-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/e4b1da7040f44803b024a90c391d4683_2
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/High_School_Poly_Catchment_Report_2024_07_03rd_05/FeatureServer/2
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/High_School_Poly_Catchment_Report_2024_07_03rd_05/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/e4b1da7040f44803b024a90c391d4683/csv?layers=2

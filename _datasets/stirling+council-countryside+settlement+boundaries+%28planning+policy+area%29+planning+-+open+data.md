@@ -3,7 +3,7 @@ category:
 - Council and Government
 - Planning and Development
 date_created: '2024-07-04'
-date_updated: '2024-07-04'
+date_updated: '2025-03-30'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><b>This dataset is published as Open Data and replaces all previously
@@ -14,15 +14,15 @@ notes: '<div><b>This dataset is published as Open Data and replaces all previous
   <p>Defined boundaries that show areas representing the boundaries between settlements
   and countryside areas within a planning authority''s boundary.</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::countryside-settlement-boundaries-planning-policy-area-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/a84e046b0b624300bf2f2b8db6ea4a25_3
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::countryside-settlement-boundaries-planning-policy-area-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/a84e046b0b624300bf2f2b8db6ea4a25_3
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_countryside_boundaries/FeatureServer/3
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_countryside_boundaries/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a84e046b0b624300bf2f2b8db6ea4a25/csv?layers=3

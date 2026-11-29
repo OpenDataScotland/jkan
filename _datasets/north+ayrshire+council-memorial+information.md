@@ -9,12 +9,12 @@ maintainer: North Ayrshire Council
 notes: <p>Shows the location of Memorials within North Ayrshire cemeteries and also
   gives their Section, Layer Number and the Surname of who was buried there.</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::memorial-information
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/97e9f0355cbf446db4e35886a1f2d07c_2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::memorial-information
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/97e9f0355cbf446db4e35886a1f2d07c_2
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal5/FeatureServer/2

@@ -19,12 +19,12 @@ notes: "<p><b>This map is published as Open Data</b><div><br /></div><div><div>T
   \ of rights and land contained within a registered title cannot be established from\
   \ the cadastral parcel.\_</div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::registers-of-scotland-cadastral-parcels-land-ownership-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/12d7541d551442b6a0d34611e16c40d7
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::registers-of-scotland-cadastral-parcels-land-ownership-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/12d7541d551442b6a0d34611e16c40d7
 schema: default
 title: Registers of scotland cadastral parcels (land ownership) - open data
 ---

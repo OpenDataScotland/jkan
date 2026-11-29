@@ -2,7 +2,7 @@
 category:
 - Uncategorised
 date_created: '2015-09-18'
-date_updated: '2022-01-13'
+date_updated: '2025-07-18'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Highland Council
 notes: "<p>The 8 historical\_Operational Areas from 1999-2007 - ie. Caithness, Sutherland,\
@@ -20,7 +20,7 @@ resources:
   url: https://map-highland.opendata.arcgis.com/datasets/65ebc11167ff4772801b874fc8da6fe5_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/OperationalAreas_8old/FeatureServer/0
+  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/OperationalAreas_8old/FeatureServer
 - format: CSV
   name: CSV
   url: https://map-highland.opendata.arcgis.com/api/download/v1/items/65ebc11167ff4772801b874fc8da6fe5/csv?layers=0

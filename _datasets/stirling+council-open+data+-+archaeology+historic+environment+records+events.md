@@ -54,15 +54,15 @@ notes: '<div><b>This dataset is published as Open Data on Stirling Council''s Op
   Known Site Extents and Areas of Archaeological Interest) - Historic Environment
   Events (also known as interventions)</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-archaeology-historic-environment-records-events
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/7255eae651fd4ad0a5e07e02a2e6ad4e_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-archaeology-historic-environment-records-events
+  url: https://data-stirling-council.hub.arcgis.com/datasets/7255eae651fd4ad0a5e07e02a2e6ad4e_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/archaeology_open_data_historic_environment_records_events/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/archaeology_open_data_historic_environment_records_events/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/7255eae651fd4ad0a5e07e02a2e6ad4e/csv?layers=0

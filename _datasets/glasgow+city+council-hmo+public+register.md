@@ -28,18 +28,18 @@ notes: '<div><span style=''font-family:&quot;Avenir Next W01&quot;, &quot;Avenir
 
   <div><br /></div>'
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/GlasgowGIS::hmo-public-register-1
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/maps/c4d432bf3bb34b7583c07527c770a373
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/GlasgowGIS::hmo-public-register-1
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/maps/c4d432bf3bb34b7583c07527c770a373
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://utility.arcgis.com/usrsvcs/servers/c4d432bf3bb34b7583c07527c770a373/rest/services/OPEN_DATA/HMO_Public_Register/MapServer/0
+  url: https://utility.arcgis.com/usrsvcs/servers/c4d432bf3bb34b7583c07527c770a373/rest/services/OPEN_DATA/HMO_Public_Register/MapServer
 - format: OGC WMS
   name: OGC WMS
-  url: https://utility.arcgis.com/usrsvcs/servers/c4d432bf3bb34b7583c07527c770a373/services/OPEN_DATA/HMO_Public_Register/MapServer/WMSServer?request=GetCapabilities&service=WMS
+  url: https://utility.arcgis.com/usrsvcs/servers/c4d432bf3bb34b7583c07527c770a373/services/OPEN_DATA/HMO_Public_Register/MapServer
 - format: CSV
   name: CSV
   url: https://open-data-design-glasgowgis.hub.arcgis.com/api/download/v1/items/c4d432bf3bb34b7583c07527c770a373/csv?layers=0

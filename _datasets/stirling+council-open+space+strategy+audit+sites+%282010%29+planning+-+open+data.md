@@ -27,15 +27,15 @@ notes: "<div>Stirling Council's Open Space Strategy 2011 set out a framework for
   s growing population.</div>\n<div><br /></div>\n<div><a href='https://www.stirling.gov.uk/media/cqrpdrgz/open-space-strategy.pdf'\
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>Supporting Document</a></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-space-strategy-audit-sites-2010-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/a7177c5a3af3455cb5167daa2449466a_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-space-strategy-audit-sites-2010-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/a7177c5a3af3455cb5167daa2449466a_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_space_strategy_audit_sites_2010/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_space_strategy_audit_sites_2010/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a7177c5a3af3455cb5167daa2449466a/csv?layers=0

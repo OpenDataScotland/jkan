@@ -28,42 +28,15 @@ notes: "<div>This dataset will be updated quarterly.</div>\n<div>&nbsp;</div>\n<
   \ sustainable tourism, the Stirling Council area provides an unforgettable experience\
   \ for visitors seeking both adventure and relaxation.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::the-national-wallace-monument-vistor-survey-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/84a526a4d3f843ddb297d7450d881cb4_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::the-national-wallace-monument-vistor-survey-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/84a526a4d3f843ddb297d7450d881cb4_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/sc_open_data_wallace_monument/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/84a526a4d3f843ddb297d7450d881cb4/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/84a526a4d3f843ddb297d7450d881cb4/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/84a526a4d3f843ddb297d7450d881cb4/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/84a526a4d3f843ddb297d7450d881cb4/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/84a526a4d3f843ddb297d7450d881cb4/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/84a526a4d3f843ddb297d7450d881cb4/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/84a526a4d3f843ddb297d7450d881cb4/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/84a526a4d3f843ddb297d7450d881cb4/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/84a526a4d3f843ddb297d7450d881cb4/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/sc_open_data_wallace_monument/FeatureServer
 schema: default
 title: The national wallace monument vistor survey - open data
 ---

@@ -9,12 +9,12 @@ maintainer: North Ayrshire Council
 notes: <p>Route of Proposed Cycle Route within North Ayrshire as set out in the Adopted
   Local Development Plan 2</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-proposed-cycle-route
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/c347abd2448d4fc691813648ee225543_48
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-proposed-cycle-route
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/c347abd2448d4fc691813648ee225543_48
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/48

@@ -10,12 +10,12 @@ notes: <p>Data set for Perth and Kinross Council's electric vehicle charging sta
   usage September 2016-August 2017 under the ChargePlace Scotland Scheme. Includes
   anonymous data from each individual charging session.</p>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::ev-chargestation-use-sept-2016-to-aug-2017
+original_dataset_link: https://data.pkc.gov.uk/datasets/79cec80b01764d9db32961c3476c9346
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::ev-chargestation-use-sept-2016-to-aug-2017
+  url: https://data.pkc.gov.uk/datasets/79cec80b01764d9db32961c3476c9346
 schema: default
 title: EV ChargeStation Use Sept 2016 to Aug 2017
 ---

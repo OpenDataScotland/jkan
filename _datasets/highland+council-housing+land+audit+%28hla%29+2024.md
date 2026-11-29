@@ -5,7 +5,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2025-03-26'
-date_updated: '2025-03-31'
+date_updated: '2026-01-27'
 license: No licence
 maintainer: Highland Council
 notes: <p>Housing Land Audit Data (HLA2024) for 1st April 2024 snapshot. This data
@@ -20,7 +20,7 @@ resources:
   url: https://map-highland.opendata.arcgis.com/datasets/b169bc97e1fe41f7a676cdd6cf25bf0c_251
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/HLA_2024_FINAL_PUBLIC/FeatureServer/251
+  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/HLA_2024_FINAL_PUBLIC/FeatureServer
 - format: CSV
   name: CSV
   url: https://map-highland.opendata.arcgis.com/api/download/v1/items/b169bc97e1fe41f7a676cdd6cf25bf0c/csv?layers=251

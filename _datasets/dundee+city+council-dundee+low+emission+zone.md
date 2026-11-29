@@ -6,7 +6,7 @@ category:
 - Sport and Leisure
 - Transportation
 date_created: '2024-02-13'
-date_updated: '2024-02-13'
+date_updated: '2024-07-17'
 license: No licence
 maintainer: Dundee City Council
 notes: <p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next
@@ -31,12 +31,12 @@ notes: <p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Nex
   Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><br
   /></span></div></p>
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/apps/dundeecity::dundee-low-emission-zone
+original_dataset_link: https://data.dundeecity.gov.uk/apps/2b85845123fe4a46ae42a71bb706f553
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/apps/dundeecity::dundee-low-emission-zone
+  url: https://data.dundeecity.gov.uk/apps/2b85845123fe4a46ae42a71bb706f553
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://dundeecity.maps.arcgis.com/apps/instant/basic/index.html?appid=2b85845123fe4a46ae42a71bb706f553

@@ -16,15 +16,15 @@ notes: <p>This dataset, whilst unmaintained, supports the forest and woodland st
   in the current Local Development Plan (LDP3) and the supporting Evidence Report
   (2025)</div></p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::forest-and-woodland-strategy-areas-stirling-council-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/ede2d06c736c4a9cabe11541b0a5226a_2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::forest-and-woodland-strategy-areas-stirling-council-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/ede2d06c736c4a9cabe11541b0a5226a_2
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/forestry_and_woodland_strategy_areas_stirling_clacks/FeatureServer/2
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/forestry_and_woodland_strategy_areas_stirling_clacks/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ede2d06c736c4a9cabe11541b0a5226a/csv?layers=2

@@ -14,15 +14,15 @@ notes: <div style='text-align:Left;font-size:12pt'><p style='font-size:16ptmargi
   0 0 0;'><span>Countryside sites offer a different sort of experience and are particularly
   good places to walk, enjoy views and look out for wildlife.</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::major-parks-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/f974af74abc847f285e8130b656187b4_80
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::major-parks-open-data
+  url: https://data.pkc.gov.uk/datasets/f974af74abc847f285e8130b656187b4_80
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Major_Parks_open_data/FeatureServer/80
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Major_Parks_open_data/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/f974af74abc847f285e8130b656187b4/csv?layers=80

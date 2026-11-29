@@ -4,7 +4,7 @@ category:
 - Health and Social Care
 - Law and Licensing
 date_created: '2023-04-02'
-date_updated: '2023-04-02'
+date_updated: '2026-08-13'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: <p><b>This dataset is published as Open Data</b><div><br /></div><div>Local
@@ -17,15 +17,15 @@ notes: <p><b>This dataset is published as Open Data</b><div><br /></div><div>Loc
   have such by-laws. They range from a total ban on drinking at all times, to a ban
   at specified times or on specified days.<br /></div></p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::regulation-and-environmental-health-alcohol-prohibition-areas-updated-2020-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/38bb5acb4d9443daaf480829558a9c07_9
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::regulation-and-environmental-health-alcohol-prohibition-areas-updated-2020-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/38bb5acb4d9443daaf480829558a9c07_9
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/regulation_and_environmental_health_alcohol_prohibition_areas_2020/FeatureServer/9
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/regulation_and_environmental_health_alcohol_prohibition_areas_2020/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/38bb5acb4d9443daaf480829558a9c07/csv?layers=9

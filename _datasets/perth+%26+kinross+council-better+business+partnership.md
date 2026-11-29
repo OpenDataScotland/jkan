@@ -13,15 +13,15 @@ notes: "<p>The aim is to help traders comply with the law while improving consum
   \ not many updates but this should be checked &amp; updated monthly if necessary\
   \ as it is on the Open Data Hub.</p>"
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::better-business-partnership
+original_dataset_link: https://data.pkc.gov.uk/datasets/f8f37c462dfd4f59a02a470c7d415c48_82
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::better-business-partnership
+  url: https://data.pkc.gov.uk/datasets/f8f37c462dfd4f59a02a470c7d415c48_82
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://utility.arcgis.com/usrsvcs/servers/f8f37c462dfd4f59a02a470c7d415c48/rest/services/Better_Business_Partnership/FeatureServer/82
+  url: https://utility.arcgis.com/usrsvcs/servers/f8f37c462dfd4f59a02a470c7d415c48/rest/services/Better_Business_Partnership/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/f8f37c462dfd4f59a02a470c7d415c48/csv?layers=82

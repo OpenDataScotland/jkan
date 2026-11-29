@@ -8,15 +8,15 @@ maintainer: Perth & Kinross Council
 notes: <div style='text-align:Left;font-size:12pt'><p><span>Boundary for the Roman
   Catholic secondary school catchment area in PKC</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::roman-catholic-secondary-school-catchments-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/79d614fddacd4877809cec3e265957cf_27
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::roman-catholic-secondary-school-catchments-open-data
+  url: https://data.pkc.gov.uk/datasets/79d614fddacd4877809cec3e265957cf_27
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Roman_Catholic_Secondary_School_Catchments/FeatureServer/27
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Roman_Catholic_Secondary_School_Catchments/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/79d614fddacd4877809cec3e265957cf/csv?layers=27

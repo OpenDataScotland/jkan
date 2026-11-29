@@ -41,15 +41,15 @@ notes: "<div><b>This dataset is published as Open Data.</b></div>\n<div><br /></
   \ shortest distance to the median was then chosen to represent the centroid of the\
   \ Settlement/Locality.</div></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-national-records-of-scotland-census-2022-settlement-centroids
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/b884e563612d45a39ba3800b56b6e182_9
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-national-records-of-scotland-census-2022-settlement-centroids
+  url: https://data-stirling-council.hub.arcgis.com/datasets/b884e563612d45a39ba3800b56b6e182_9
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/census_settlement_centroids/FeatureServer/9
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/census_settlement_centroids/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b884e563612d45a39ba3800b56b6e182/csv?layers=9

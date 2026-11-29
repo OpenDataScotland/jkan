@@ -71,12 +71,12 @@ notes: "<p style='background-color:rgb(255, 255, 255); border:0px solid currentc
   \ text-transform:none; word-spacing:0px;'><span style='font-family:Arial;'>For further\
   \ information please contact planning@dundeecity.gov.uk</span></p>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/maps/dundeecity::business-land-audit-2026-2
+original_dataset_link: https://data.dundeecity.gov.uk/maps/fba11697a8334fb4a98334e42baf77b9
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/maps/dundeecity::business-land-audit-2026-2
+  url: https://data.dundeecity.gov.uk/maps/fba11697a8334fb4a98334e42baf77b9
 schema: default
 title: Business Land Audit 2026
 ---

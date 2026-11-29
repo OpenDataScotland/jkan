@@ -10,12 +10,12 @@ maintainer: North Ayrshire Council
 notes: <p>Boundaries of Local Landscape Character Areas within North Ayrshire as set
   out in the Adopted Local Development Plan 2</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-local-landscape-character-areas
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/827e8052f50d4b0f84bae1b2d2b1f0d8_55
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-local-landscape-character-areas
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/827e8052f50d4b0f84bae1b2d2b1f0d8_55
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/55

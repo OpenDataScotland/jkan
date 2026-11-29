@@ -7,7 +7,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2026-04-09'
-date_updated: '2026-04-09'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: '<p><strong>Overview</strong></p>
@@ -25,15 +25,15 @@ notes: '<p><strong>Overview</strong></p>
   areas and include multiple bin types such as free-standing, pole-mounted, recycling,
   cigarette, and wheelie bins.&nbsp;</p>'
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::public-litter-bins-in-dundee-city-view-version
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/601ec6f7fbbe400198abfc12b2f21706_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::public-litter-bins-in-dundee-city-view-version
+  url: https://data.dundeecity.gov.uk/datasets/601ec6f7fbbe400198abfc12b2f21706_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Litter_Bins_Map_view/FeatureServer/0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Litter_Bins_Map_view/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/601ec6f7fbbe400198abfc12b2f21706/csv?layers=0

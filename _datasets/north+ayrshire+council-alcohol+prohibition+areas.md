@@ -4,17 +4,17 @@ category:
 - Health and Social Care
 - Planning and Development
 date_created: '2017-05-25'
-date_updated: '2026-11-20'
+date_updated: '2017-08-03'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: North Ayrshire Council
 notes: <p>Boundaries of Alcohol Prohibition Areas within North Ayrshire</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::alcohol-prohibition-areas
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/22c119a3d18043f9b4a0b55943f33d3b_7
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::alcohol-prohibition-areas
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/22c119a3d18043f9b4a0b55943f33d3b_7
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal/MapServer/7

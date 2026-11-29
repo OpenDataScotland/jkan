@@ -21,15 +21,15 @@ notes: <div style='text-align:Left;'><div><div><p style='margin:0 0 0 0;'><span>
   April 2024), with programming and completions data provided by relevant housebuilders
   and/or site owners where possible. </span></p></div></div></div>
 organization: Aberdeen City Council
-original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::housing-land-audit-2023
+original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/3e20905f70ef474d95b03d548e57f1e6_92
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::housing-land-audit-2023
+  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/3e20905f70ef474d95b03d548e57f1e6_92
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Housing_Land_Audit_2024/FeatureServer/92
+  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Housing_Land_Audit_2024/FeatureServer
 - format: CSV
   name: CSV
   url: https://spatialdata-accabdn.opendata.arcgis.com/api/download/v1/items/3e20905f70ef474d95b03d548e57f1e6/csv?layers=92

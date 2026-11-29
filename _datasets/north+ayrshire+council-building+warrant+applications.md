@@ -11,12 +11,12 @@ notes: <p>The Building Standards Register is list of applications designed to me
   local authorities to keep a Building Standards Register for the geographical area
   of the authority.</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::building-warrant-applications
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/596fa66b53a948e4b74fea86dbe44690_2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::building-warrant-applications
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/596fa66b53a948e4b74fea86dbe44690_2
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Building_Warrant_Applications_Weekly/FeatureServer/2

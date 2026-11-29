@@ -15,12 +15,12 @@ notes: <p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Nex
   on public roads in the Perth and Kinross Council area including the nature and priority
   of response to defects encountered.</span></p>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/documents/perth-kinross::road-safety-inspection-and-defect-categorisation-policy
+original_dataset_link: https://data.pkc.gov.uk/documents/0de8c5d4b7394778be74f10fb40846fb
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/documents/perth-kinross::road-safety-inspection-and-defect-categorisation-policy
+  url: https://data.pkc.gov.uk/documents/0de8c5d4b7394778be74f10fb40846fb
 schema: default
 title: Road Safety Inspection and Defect  Categorisation Policy
 ---

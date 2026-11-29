@@ -9,12 +9,12 @@ maintainer: North Ayrshire Council
 notes: <p>Boundaries of Life Sciences Enterprise Area within North Ayrshire as set
   out in the Adopted Local Development Plan 2</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-life-sciences-enterprise-area
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/f8a3a2b2b595461da54dfe3d4031866a_60
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-life-sciences-enterprise-area
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/f8a3a2b2b595461da54dfe3d4031866a_60
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/60

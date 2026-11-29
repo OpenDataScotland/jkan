@@ -1,19 +1,20 @@
 ---
 category:
+- Council and Government
 - Housing and Estates
 date_created: '2023-02-27'
 date_updated: '2026-08-05'
 license: No licence
 maintainer: Stirling Council
-notes: <p>burial records(published monthly), cemetery maps, lair (grave) locations,
-  and information</p>
+notes: <p>DO NOT DELETE OR MODIFY THIS ITEM. This item is managed by the ArcGIS Hub
+  application. To make changes to this page, please visit https://stirling-council.hub.arcgis.com:/overview/edit.</p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/pages/stirling-council::burial-records-and-cemeteries
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/pages/f8dd9982cb7f4cf08f8c47311837bd7b
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/pages/stirling-council::burial-records-and-cemeteries
+  url: https://data-stirling-council.hub.arcgis.com/pages/f8dd9982cb7f4cf08f8c47311837bd7b
 schema: default
 title: Burial records and cemeteries
 ---

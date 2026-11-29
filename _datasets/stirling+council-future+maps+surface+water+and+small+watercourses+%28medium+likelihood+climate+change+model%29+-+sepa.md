@@ -27,12 +27,12 @@ notes: '<p><strong>Future Maps - Climate Change Model</strong></p>
   <p><strong>When using this map, a visibility scale has been set due to the size
   and number of records.</strong></p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::future-maps-surface-water-and-small-watercourses-medium-likelihood-climate-change-model-sepa-2
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/0b153c3c6a524f4cbecbcda0250d765e
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::future-maps-surface-water-and-small-watercourses-medium-likelihood-climate-change-model-sepa-2
+  url: https://data-stirling-council.hub.arcgis.com/maps/0b153c3c6a524f4cbecbcda0250d765e
 schema: default
 title: Future maps surface water and small watercourses (medium likelihood climate
   change model) - sepa

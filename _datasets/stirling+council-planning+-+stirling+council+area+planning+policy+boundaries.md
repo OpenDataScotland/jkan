@@ -48,12 +48,12 @@ notes: '<div><b>planning - stirling council area planning policy boundaries</b><
   development is planned in a holistic and integrated manner, balancing economic growth
   with social and environmental objectives.</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::planning-stirling-council-area-planning-policy-boundaries-3
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/57adaef8a0a34f90bbba65663487b33b
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::planning-stirling-council-area-planning-policy-boundaries-3
+  url: https://data-stirling-council.hub.arcgis.com/apps/57adaef8a0a34f90bbba65663487b33b
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://stirling-council.maps.arcgis.com/apps/instant/basic/index.html?appid=57adaef8a0a34f90bbba65663487b33b

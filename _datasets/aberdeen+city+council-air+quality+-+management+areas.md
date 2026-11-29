@@ -11,15 +11,15 @@ notes: <div style='text-align:Left;'><div><div><p><span>Air Quality Management A
   (AQAP) within 12 months, setting out measures it intends to put in place in pursuit
   of the objectives.</span></p></div></div></div>
 organization: Aberdeen City Council
-original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::air-quality-management-areas-1
+original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/0ac95978a97c4adfbdab0c429f943c4e_2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::air-quality-management-areas-1
+  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/0ac95978a97c4adfbdab0c429f943c4e_2
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Air_Quality_Management_Areas/FeatureServer/2
+  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Air_Quality_Management_Areas/FeatureServer
 - format: CSV
   name: CSV
   url: https://spatialdata-accabdn.opendata.arcgis.com/api/download/v1/items/0ac95978a97c4adfbdab0c429f943c4e/csv?layers=2

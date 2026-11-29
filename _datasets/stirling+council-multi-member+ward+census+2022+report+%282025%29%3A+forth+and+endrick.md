@@ -26,12 +26,12 @@ notes: "<p>Scotland\u2019s Census is the official count of every person and hous
   \ Team have created a profile for each Multi-member Ward within the Stirling Council\
   \ area.</p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::multi-member-ward-census-2022-report-2025-forth-and-endrick
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/e702c022ffbf401b8fdd08a1d4f747b9
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::multi-member-ward-census-2022-report-2025-forth-and-endrick
+  url: https://data-stirling-council.hub.arcgis.com/apps/e702c022ffbf401b8fdd08a1d4f747b9
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.reports.esriuk.com/view-report/e702c022ffbf401b8fdd08a1d4f747b9

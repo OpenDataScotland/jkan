@@ -6,7 +6,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2024-05-30'
-date_updated: '2024-05-30'
+date_updated: '2025-03-23'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<p style='margin-top:0pt; margin-bottom:0pt; color:rgb(21, 21, 21); font-family:&quot;Avenir\
@@ -236,42 +236,15 @@ notes: "<p style='margin-top:0pt; margin-bottom:0pt; color:rgb(21, 21, 21); font
   \ font-variant-numeric:normal; font-variant-east-asian:normal; font-variant-alternates:normal;'>\_\
   can be found of the Council's website.</span></p></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::payments-to-suppliers-1-april-2022-to-31-march-2023-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/75321c392a214d3284ed463c8a703326_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::payments-to-suppliers-1-april-2022-to-31-march-2023-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/75321c392a214d3284ed463c8a703326_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/finance_payments_to_suppliers_2022_2023/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/75321c392a214d3284ed463c8a703326/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/75321c392a214d3284ed463c8a703326/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/75321c392a214d3284ed463c8a703326/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/75321c392a214d3284ed463c8a703326/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/75321c392a214d3284ed463c8a703326/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/75321c392a214d3284ed463c8a703326/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/75321c392a214d3284ed463c8a703326/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/75321c392a214d3284ed463c8a703326/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/75321c392a214d3284ed463c8a703326/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/finance_payments_to_suppliers_2022_2023/FeatureServer
 schema: default
 title: Payments to suppliers (1 April 2022 to 31 March 2023) - open data
 ---

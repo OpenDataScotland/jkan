@@ -13,15 +13,15 @@ notes: <div style='text-align:Left;font-size:12pt'><p><span>Location of polling 
   a polling station is located. There can be more than one polling station in a polling
   place. Polling Places can change over time due to the availability of the buildings.</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::polling-places-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/41da2d9cbb13439392f1cbf5ec054edf_7
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::polling-places-open-data
+  url: https://data.pkc.gov.uk/datasets/41da2d9cbb13439392f1cbf5ec054edf_7
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Polling_Places_open_data/FeatureServer/7
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Polling_Places_open_data/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/41da2d9cbb13439392f1cbf5ec054edf/csv?layers=7

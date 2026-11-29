@@ -4,7 +4,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2024-07-03'
-date_updated: '2025-09-09'
+date_updated: '2025-10-14'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<p>Vacant land is defined by the Scottish Government as 'land viewed as an\
@@ -16,15 +16,15 @@ notes: "<p>Vacant land is defined by the Scottish Government as 'land viewed as 
   \ has not occurred.\_<div><br /></div><div>They are sometimes referred to as 'brownfield'\
   \ sites.</div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::vacant-and-derelict-land-2024-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/1a8427f9b9914c72ae47ad82d16e9491_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::vacant-and-derelict-land-2024-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/1a8427f9b9914c72ae47ad82d16e9491_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/vacant_and_derelict_land/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/vacant_and_derelict_land/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/1a8427f9b9914c72ae47ad82d16e9491/csv?layers=0

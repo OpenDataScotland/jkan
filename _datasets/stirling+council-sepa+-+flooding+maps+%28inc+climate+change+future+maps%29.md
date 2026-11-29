@@ -68,12 +68,12 @@ notes: '<p><strong>River:</strong></p>
 
   <p>&nbsp;</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::sepa-flooding-maps-inc-climate-change-future-maps
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/f1083a27cf804dedb8cf1613031f8d36
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::sepa-flooding-maps-inc-climate-change-future-maps
+  url: https://data-stirling-council.hub.arcgis.com/apps/f1083a27cf804dedb8cf1613031f8d36
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://stirling-council.maps.arcgis.com/apps/instant/gallery/index.html?appid=f1083a27cf804dedb8cf1613031f8d36

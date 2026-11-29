@@ -37,12 +37,12 @@ notes: "<div><font size='4'><b><u>Road Classification Count</u></b></font></div>
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a><br\
   \ /></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::road-vehicle-classification-counts-may-2022
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/9c82fce9c2fa43518866be17ee5ebc21
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::road-vehicle-classification-counts-may-2022
+  url: https://data.dundeecity.gov.uk/datasets/9c82fce9c2fa43518866be17ee5ebc21
 schema: default
 title: Road Vehicle Classification Counts May 2022
 ---

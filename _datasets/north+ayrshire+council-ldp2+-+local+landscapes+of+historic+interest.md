@@ -10,12 +10,12 @@ maintainer: North Ayrshire Council
 notes: <p>Boundaries of Local Landscapes of Historic Interest within North Ayrshire
   as set out in the Adopted Local Development Plan 2</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-local-landscapes-of-historic-interest
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/7e436fabc6684070a05c8da50b2f9af0_62
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-local-landscapes-of-historic-interest
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/7e436fabc6684070a05c8da50b2f9af0_62
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/62

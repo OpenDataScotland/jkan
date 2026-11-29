@@ -15,15 +15,15 @@ notes: '<p>Core paths are a system of paths, track and other routes identified b
   <p>Gemini metadata record is at <a href=''https://www.spatialdata.gov.scot/geonetwork/srv/eng/catalog.search#/metadata/8937f063-73b9-45ec-82af-416c4df3b2e0''
   rel=''nofollow ugc''>https://www.spatialdata.gov.scot/geonetwork/srv/eng/catalog.search#/metadata/8937f063-73b9-45ec-82af-416c4df3b2e0</a>.</p>'
 organization: Highland Council
-original_dataset_link: https://map-highland.opendata.arcgis.com/datasets/Highland::core-paths
+original_dataset_link: https://map-highland.opendata.arcgis.com/datasets/4ff063a3130b4914bec21d1e90434b5c_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://map-highland.opendata.arcgis.com/datasets/Highland::core-paths
+  url: https://map-highland.opendata.arcgis.com/datasets/4ff063a3130b4914bec21d1e90434b5c_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/CorePaths/FeatureServer/0
+  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/CorePaths/FeatureServer
 - format: CSV
   name: CSV
   url: https://map-highland.opendata.arcgis.com/api/download/v1/items/4ff063a3130b4914bec21d1e90434b5c/csv?layers=0

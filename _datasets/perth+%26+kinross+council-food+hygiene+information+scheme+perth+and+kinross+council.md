@@ -17,12 +17,12 @@ notes: "<p><span style='color:rgb(45, 45, 45); font-family:&quot;Futura LT W01 B
   \ of Scottish local authorities participating in the FSS' national food hygiene\
   \ information scheme.</span></p>"
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/documents/perth-kinross::food-hygiene-information-scheme-perth-and-kinross-council
+original_dataset_link: https://data.pkc.gov.uk/documents/2982b65d65cd4adeb6c7d379a7c99fdf
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/documents/perth-kinross::food-hygiene-information-scheme-perth-and-kinross-council
+  url: https://data.pkc.gov.uk/documents/2982b65d65cd4adeb6c7d379a7c99fdf
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.foodstandards.gov.scot/downloads/Food_Hygiene_Information_Scheme_%E2%80%93_Perth_and_Kinross_Council.xml

@@ -5,14 +5,14 @@ date_created: '2026-08-21'
 date_updated: '2026-08-21'
 license: No licence
 maintainer: North Ayrshire Council
-notes: ''
+notes: <p>{{description}}</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ardeer-special-development-order-1953-shapefile
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/6fb2e9e6c70a4e5fbeae053cd60785c7_48
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ardeer-special-development-order-1953-shapefile
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/6fb2e9e6c70a4e5fbeae053cd60785c7_48
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/LDP2_Online/FeatureServer/48

@@ -12,15 +12,15 @@ notes: "<p>ordnance survey code-point (postcode points) - open data: free and op
   \ rel='nofollow ugc noopener noreferrer'>Code-Point\xAE Open | Map Postcode Data\
   \ | Free OS Data downloads</a></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::ordnance-survey-code-point-postcode-points-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/fe8fac7c12b1478786fd5affb7a3e009_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::ordnance-survey-code-point-postcode-points-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/fe8fac7c12b1478786fd5affb7a3e009_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/os_code_point/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/os_code_point/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/fe8fac7c12b1478786fd5affb7a3e009/csv?layers=0

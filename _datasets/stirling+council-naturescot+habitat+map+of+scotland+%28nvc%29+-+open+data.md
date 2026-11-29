@@ -2,7 +2,7 @@
 category:
 - Uncategorised
 date_created: '2024-07-09'
-date_updated: '2023-12-07'
+date_updated: '2026-07-26'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: <div style='text-align:Left;'><p style='margin-top:0px; margin-bottom:0px;'><b>This
@@ -19,12 +19,12 @@ notes: <div style='text-align:Left;'><p style='margin-top:0px; margin-bottom:0px
   Scotland as of October 2023.   This dataset does not include the Saltmarsh survey
   2013, Sand Dune Vegetation survey 2012 or Coastal Vegetated Shingle survey.</p></div>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::naturescot-habitat-map-of-scotland-nvc-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/1ef6499c5dba48bfbe341f8a2ab0ce81_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::naturescot-habitat-map-of-scotland-nvc-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/1ef6499c5dba48bfbe341f8a2ab0ce81_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://services1.arcgis.com/LM9GyVFsughzHdbO/arcgis/rest/services/HabMoS_NVC_No_Overlaps_Coverages/FeatureServer/0

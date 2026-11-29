@@ -19,15 +19,15 @@ notes: '<p>This dataset provides information on;</p>
   reference purposes only and is not indicative of a complete asset dataset as some
   changes may have been implemented.</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::gully-locations-roads-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/1565162b972e4eb09bb5bd3e150a7b7f_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::gully-locations-roads-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/1565162b972e4eb09bb5bd3e150a7b7f_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/road_gullies_open_data/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/road_gullies_open_data/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/1565162b972e4eb09bb5bd3e150a7b7f/csv?layers=0

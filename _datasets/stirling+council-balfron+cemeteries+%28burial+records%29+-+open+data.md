@@ -5,7 +5,7 @@ category:
 - Health and Social Care
 - Housing and Estates
 date_created: '2026-05-10'
-date_updated: '2026-11-07'
+date_updated: '2026-05-10'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div>Extract of electronic burial records for the Balfron Cemeteries managed\
@@ -24,42 +24,15 @@ notes: "<div>Extract of electronic burial records for the Balfron Cemeteries man
   \ Died</li><li>Date Buried</li><li>Year of Burial</li><li>Burial Information</li><li>Date\
   \ of when this dataset is processed for publishing</li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::balfron-cemeteries-burial-records-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/07375d37761e4331a0aa78770d39a7bb_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::balfron-cemeteries-burial-records-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/07375d37761e4331a0aa78770d39a7bb_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/balfron_cemeteries_burial_records_open_data/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/07375d37761e4331a0aa78770d39a7bb/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/07375d37761e4331a0aa78770d39a7bb/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/07375d37761e4331a0aa78770d39a7bb/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/07375d37761e4331a0aa78770d39a7bb/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/07375d37761e4331a0aa78770d39a7bb/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/07375d37761e4331a0aa78770d39a7bb/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/07375d37761e4331a0aa78770d39a7bb/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/07375d37761e4331a0aa78770d39a7bb/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/07375d37761e4331a0aa78770d39a7bb/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/balfron_cemeteries_burial_records_open_data/FeatureServer
 schema: default
 title: Balfron cemeteries (burial records) - open data
 ---

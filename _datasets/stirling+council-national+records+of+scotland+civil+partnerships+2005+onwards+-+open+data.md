@@ -28,42 +28,15 @@ notes: "<p>The National Records of Scotland publish Registered Civil Partnership
   \ calendar years as a whole can be found in the relevant chapters of Scotland's\
   \ Population - the Registrar General's Annual Review of Demographic Trends.</div></div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::national-records-of-scotland-civil-partnerships-2005-onwards-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/518f8cbf51044d90aa46298acf6239f0_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::national-records-of-scotland-civil-partnerships-2005-onwards-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/518f8cbf51044d90aa46298acf6239f0_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/nrs_civil_partnerships_2005_onwards/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/518f8cbf51044d90aa46298acf6239f0/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/518f8cbf51044d90aa46298acf6239f0/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/518f8cbf51044d90aa46298acf6239f0/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/518f8cbf51044d90aa46298acf6239f0/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/518f8cbf51044d90aa46298acf6239f0/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/518f8cbf51044d90aa46298acf6239f0/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/518f8cbf51044d90aa46298acf6239f0/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/518f8cbf51044d90aa46298acf6239f0/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/518f8cbf51044d90aa46298acf6239f0/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/nrs_civil_partnerships_2005_onwards/FeatureServer
 schema: default
 title: National records of scotland civil partnerships 2005 onwards - open data
 ---

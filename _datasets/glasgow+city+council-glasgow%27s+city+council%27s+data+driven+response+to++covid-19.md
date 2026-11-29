@@ -8,12 +8,12 @@ license: No licence
 maintainer: Glasgow City Council
 notes: <p>{{description}}</p>
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/apps/GlasgowGIS::glasgows-city-councils-data-driven-response-to-covid-19
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/apps/1d7eec0258714a4e991a2013218b10fd
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/apps/GlasgowGIS::glasgows-city-councils-data-driven-response-to-covid-19
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/apps/1d7eec0258714a4e991a2013218b10fd
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://storymaps.arcgis.com/stories/1d7eec0258714a4e991a2013218b10fd

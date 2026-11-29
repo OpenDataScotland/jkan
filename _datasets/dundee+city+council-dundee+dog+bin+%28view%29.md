@@ -7,7 +7,7 @@ category:
 - Law and Licensing
 - Planning and Development
 date_created: '2026-04-09'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: '<p><b>Overview</b><p>This Feature Service provides detailed spatial information
@@ -27,15 +27,15 @@ notes: '<p><b>Overview</b><p>This Feature Service provides detailed spatial info
   from Ordnance Survey under the Open Government Licence 3.0, ensuring compliant re-use
   and distribution.</p></p>'
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-dog-bin-view
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/eac8f8d56a1d49a9b9af5c6049f1a45b_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-dog-bin-view
+  url: https://data.dundeecity.gov.uk/datasets/eac8f8d56a1d49a9b9af5c6049f1a45b_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Dog_Bins_(view_Layer)/FeatureServer/0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Dog_Bins_(view_Layer)/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/eac8f8d56a1d49a9b9af5c6049f1a45b/csv?layers=0

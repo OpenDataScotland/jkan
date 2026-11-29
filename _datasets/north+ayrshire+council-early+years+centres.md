@@ -7,12 +7,12 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: North Ayrshire Council
 notes: <p>Location of Early Years Centres within North Ayrshire</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::early-years-centres
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/c42e7bc86eb040dfa51d71d14ecd74f0_4
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::early-years-centres
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/c42e7bc86eb040dfa51d71d14ecd74f0_4
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal/MapServer/4

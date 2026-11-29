@@ -2,7 +2,7 @@
 category:
 - Uncategorised
 date_created: '2022-04-24'
-date_updated: '2024-07-29'
+date_updated: '2026-07-26'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><b>This dataset is published as Open Data</b></div>
@@ -42,15 +42,15 @@ notes: '<div><b>This dataset is published as Open Data</b></div>
 
   <div>Learn about designating Ramsar sites on the Ramsar website.</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::naturescot-ramsar-wetlands-of-international-importance-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/854410e357bc4f02ab14285d01fab37f_10
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::naturescot-ramsar-wetlands-of-international-importance-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/854410e357bc4f02ab14285d01fab37f_10
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Natural_Environment_RAMSAR_Sites/FeatureServer/10
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Natural_Environment_RAMSAR_Sites/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/854410e357bc4f02ab14285d01fab37f/csv?layers=10

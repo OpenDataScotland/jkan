@@ -4,7 +4,7 @@ category:
 - Law and Licensing
 - Planning and Development
 date_created: '2024-06-19'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: "<p>Within 3km of an aerodrome \u2013 Dundee Airport</p>\n<p>The layer creates\
@@ -15,15 +15,15 @@ notes: "<p>Within 3km of an aerodrome \u2013 Dundee Airport</p>\n<p>The layer cr
   \ buildings EXCEPT where they are within 3km of an aerodrome or technical site.</p>\n\
   <p>INDICATIVE ONLY - PLEASE MEASURE SITES CLOSE TO THE 3KM BUFFER BOUNDARY<br /></p>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-airport-3km-buffer
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/741a3295371343bcb776669519e01bb2_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-airport-3km-buffer
+  url: https://data.dundeecity.gov.uk/datasets/741a3295371343bcb776669519e01bb2_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/3kmAirportBufferExclude/FeatureServer/0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/3kmAirportBufferExclude/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/741a3295371343bcb776669519e01bb2/csv?layers=0

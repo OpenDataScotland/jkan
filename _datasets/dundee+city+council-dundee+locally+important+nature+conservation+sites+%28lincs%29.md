@@ -3,7 +3,7 @@ category:
 - Council and Government
 - Planning and Development
 date_created: '2024-01-17'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: <p>This data shows the boundaries of Local Important Nature Conservation Sites
@@ -12,15 +12,15 @@ notes: <p>This data shows the boundaries of Local Important Nature Conservation 
   The data also includes some basic ownership information such as whether the area
   is owned by Dundee City Council (DCC) or is in in private ownership.</p>
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-locally-important-nature-conservation-sites-lincs
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/84f7e1631b6448e3993718ec141fcada_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-locally-important-nature-conservation-sites-lincs
+  url: https://data.dundeecity.gov.uk/datasets/84f7e1631b6448e3993718ec141fcada_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Dundee_Locally_Important_Nature_Conservation_Sites_(LINCS)_view/FeatureServer/0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Dundee_Locally_Important_Nature_Conservation_Sites_(LINCS)_view/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/84f7e1631b6448e3993718ec141fcada/csv?layers=0

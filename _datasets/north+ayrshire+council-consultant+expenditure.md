@@ -8,12 +8,12 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: North Ayrshire Council
 notes: <p>North Ayrshire Council Consultant Expenditure</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::consultant-expenditure
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/maps/90f3316f562746b58921a6f71f5ac248_29
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::consultant-expenditure
+  url: https://maps-north-ayrshire.opendata.arcgis.com/maps/90f3316f562746b58921a6f71f5ac248_29
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal3/MapServer/29
@@ -23,18 +23,6 @@ resources:
 - format: OGC WMS
   name: OGC WMS
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/services/AGOL/Open_Data_Portal3/MapServer/WMSServer?request=GetCapabilities&service=WMS
-- format: CSV
-  name: CSV
-  url: https://maps-north-ayrshire.opendata.arcgis.com/api/download/v1/items/90f3316f562746b58921a6f71f5ac248/csv?layers=29
-- format: ZIP
-  name: Shapefile
-  url: https://maps-north-ayrshire.opendata.arcgis.com/api/download/v1/items/90f3316f562746b58921a6f71f5ac248/shapefile?layers=29
-- format: GEOJSON
-  name: GeoJSON
-  url: https://maps-north-ayrshire.opendata.arcgis.com/api/download/v1/items/90f3316f562746b58921a6f71f5ac248/geojson?layers=29
-- format: KML
-  name: KML
-  url: https://maps-north-ayrshire.opendata.arcgis.com/api/download/v1/items/90f3316f562746b58921a6f71f5ac248/kml?layers=29
 schema: default
 title: Consultant Expenditure
 ---

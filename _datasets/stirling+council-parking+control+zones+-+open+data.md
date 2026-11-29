@@ -3,7 +3,7 @@ category:
 - Housing and Estates
 - Transportation
 date_created: '2022-04-24'
-date_updated: '2023-04-03'
+date_updated: '2025-03-22'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><b>This dataset is published as Open Data and is currently under review.</b></div>
@@ -20,15 +20,15 @@ notes: '<div><b>This dataset is published as Open Data and is currently under re
   <div>Aware this has moved to the Regulatory team, so will be reviewed and updated
   by them. No longer Roads responsibility.</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::parking-control-zones-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/e559a9f94cc24dbfa07238af94121d51_4
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::parking-control-zones-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/e559a9f94cc24dbfa07238af94121d51_4
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Traffic_Management_Parking_Control_Zones/FeatureServer/4
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Traffic_Management_Parking_Control_Zones/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/e559a9f94cc24dbfa07238af94121d51/csv?layers=4

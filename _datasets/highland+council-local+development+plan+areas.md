@@ -4,7 +4,7 @@ category:
 - Elections / Politics
 - Planning and Development
 date_created: '2023-11-15'
-date_updated: '2025-10-06'
+date_updated: '2026-02-16'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Highland Council
 notes: "<p>Local Development Plan Areas in The Highland Council area.<div><br /></div><div><span\
@@ -22,7 +22,7 @@ resources:
   url: https://map-highland.opendata.arcgis.com/datasets/dc76564218f64adfa9b8069e1efe8f01_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/LocalDevelopmentPlanAreas/FeatureServer/0
+  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/LocalDevelopmentPlanAreas/FeatureServer
 - format: CSV
   name: CSV
   url: https://map-highland.opendata.arcgis.com/api/download/v1/items/dc76564218f64adfa9b8069e1efe8f01/csv?layers=0

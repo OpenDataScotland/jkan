@@ -4,7 +4,7 @@ category:
 - Elections / Politics
 - Planning and Development
 date_created: '2026-02-07'
-date_updated: '2026-08-07'
+date_updated: '2026-02-07'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><div>Boundaries Scotland is responsible for reviewing and making recommendations
@@ -28,15 +28,15 @@ notes: '<div><div>Boundaries Scotland is responsible for reviewing and making re
 
   <div>Source:&nbsp;https://www.spatialdata.gov.scot/ and OS Boundaries dataset.</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-council-multi-member-ward-boundaries-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/98ffc4a579a147258db64faad1d9c012_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-council-multi-member-ward-boundaries-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/98ffc4a579a147258db64faad1d9c012_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_council_multi_member_wards/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_council_multi_member_wards/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/98ffc4a579a147258db64faad1d9c012/csv?layers=0

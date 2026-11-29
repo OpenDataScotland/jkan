@@ -77,15 +77,15 @@ notes: "<p><b>Usual Resident Population Census 2022 - data has been processed to
   \ in Northern Ireland. Data and supporting information is available on the NISRA\
   \ website.</div></div><div><br /></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::usual-resident-population-census-2022-open-data-2
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/74023c9e16ab43c9b6cd486d154c358d_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::usual-resident-population-census-2022-open-data-2
+  url: https://data-stirling-council.hub.arcgis.com/datasets/74023c9e16ab43c9b6cd486d154c358d_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/census_2022_usual_resident_population/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/census_2022_usual_resident_population/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/74023c9e16ab43c9b6cd486d154c358d/csv?layers=0

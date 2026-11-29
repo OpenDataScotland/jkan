@@ -15,12 +15,12 @@ notes: <p>Locations of Major GCC and Glasgow Life Buildings, by specified type. 
   Sector. Selected Community Facilities - Community Centres, Youth Centres, Recreation
   Centres - managed and operated by Glasgow Life. </p>
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/GlasgowGIS::community-managed-facilities-1
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/ea63fcac577e4cefb6e632cd8d84365b_2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/GlasgowGIS::community-managed-facilities-1
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/ea63fcac577e4cefb6e632cd8d84365b_2
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://utility.arcgis.com/usrsvcs/servers/ea63fcac577e4cefb6e632cd8d84365b/rest/services/OPEN_DATA/Public_Buildings/MapServer/2

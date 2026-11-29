@@ -8,12 +8,12 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: North Ayrshire Council
 notes: <p>North Ayrshire Locality Boundaries wihtin North Ayrshire</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::north-ayrshire-locality-boundaries
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/9823b6cd24b64e1f85eaba6efdfc29b2_10
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::north-ayrshire-locality-boundaries
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/9823b6cd24b64e1f85eaba6efdfc29b2_10
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal/MapServer/10

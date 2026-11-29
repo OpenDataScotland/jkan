@@ -10,12 +10,12 @@ notes: <p style='margin-top:0px; margin-bottom:0.75rem; max-width:100%; font-fam
   Neue&quot;, sans-serif; font-size:16px;'><span style='max-width:100%; display:inherit;'>Search
   our Public Registers for information on Taxi and Private Hire Licences.</span></p>
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::taxi-and-private-hire-cars-drivers-and-booking-offices
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/7e276fa65bce49849ece05f467f2ec87
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::taxi-and-private-hire-cars-drivers-and-booking-offices
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/7e276fa65bce49849ece05f467f2ec87
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://glasgow.gov.uk/article/5248/Taxi-and-Private-Hire-Cars-Drivers-and-Booking-Offices

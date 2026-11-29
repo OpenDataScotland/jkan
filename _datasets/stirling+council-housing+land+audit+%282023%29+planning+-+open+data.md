@@ -6,7 +6,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2025-01-17'
-date_updated: '2025-03-30'
+date_updated: '2025-03-20'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div>A Housing Land Audit (HLA) is a key document in the planning process\
@@ -37,15 +37,15 @@ notes: "<div>A Housing Land Audit (HLA) is a key document in the planning proces
   \ whether councils are meeting housing targets.</li><li>Communities &amp; Stakeholders\
   \ \u2013 To understand where new housing developments may be proposed in their area.</li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::housing-land-audit-2023-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/c9ee133e2a804f8ca165f59964f8a2b0_62
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::housing-land-audit-2023-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/c9ee133e2a804f8ca165f59964f8a2b0_62
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/HLA_2024_01/FeatureServer/62
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/HLA_2024_01/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c9ee133e2a804f8ca165f59964f8a2b0/csv?layers=62

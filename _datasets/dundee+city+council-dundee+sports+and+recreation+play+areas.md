@@ -10,7 +10,7 @@ category:
 - Public Safety
 - Sport and Leisure
 date_created: '2024-06-18'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: '<p><strong>Overview</strong></p>
@@ -44,15 +44,15 @@ notes: '<p><strong>Overview</strong></p>
   be widely used while supporting consistent updates and quality assurance by Dundee
   City Council9s Neighbourhood Services Environment Management Team.</p>'
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-sports-and-recreation-play-areas
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/b6576874778f4c7fabcb589ddaf8a26c_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-sports-and-recreation-play-areas
+  url: https://data.dundeecity.gov.uk/datasets/b6576874778f4c7fabcb589ddaf8a26c_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Play_Area_Sports_and_Recreation_Playground_(View_Layer)/FeatureServer/0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Play_Area_Sports_and_Recreation_Playground_(View_Layer)/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/b6576874778f4c7fabcb589ddaf8a26c/csv?layers=0

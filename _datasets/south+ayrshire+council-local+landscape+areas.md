@@ -5,7 +5,7 @@ date_created: '2023-10-16'
 date_updated: '2023-10-16'
 license: No licence
 maintainer: South Ayrshire Council
-notes: ''
+notes: <p>{{description}}</p>
 organization: South Ayrshire Council
 original_dataset_link: https://maps-southayrshire.opendata.arcgis.com/datasets/31c99e4447114ea0859bb2b6a3e01095_44
 records: null

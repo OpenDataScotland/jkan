@@ -22,15 +22,15 @@ notes: "<div>Local nature conservation sites (LNCS) is a non-statutory designati
   \ 14 LNCS within the Stirling Local Development Plan area, with a further 94 sites\_\
   \ currently identified as provisional (p)LNCS.\_</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::local-nature-conservation-sites-planning-policy-area-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/72e21566d359416094a942a908f4d673_85
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::local-nature-conservation-sites-planning-policy-area-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/72e21566d359416094a942a908f4d673_85
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Local_Nature_Conservation_Sites/FeatureServer/85
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Local_Nature_Conservation_Sites/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/72e21566d359416094a942a908f4d673/csv?layers=85

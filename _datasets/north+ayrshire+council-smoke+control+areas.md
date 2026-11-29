@@ -11,12 +11,12 @@ notes: <p>This dataset contains maps showing the boundaries for all Smoke Contro
   Areas within North Ayrshire Council<br />This was last reviewed in November 2025<br
   />This data is static and does not change.</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::smoke-control-areas
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/98d6a48729ad4f599fa646ca85bf2fc2_8
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::smoke-control-areas
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/98d6a48729ad4f599fa646ca85bf2fc2_8
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal/MapServer/8

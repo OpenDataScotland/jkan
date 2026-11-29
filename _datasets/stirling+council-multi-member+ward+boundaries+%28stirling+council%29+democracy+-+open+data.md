@@ -4,7 +4,7 @@ category:
 - Elections / Politics
 - Planning and Development
 date_created: '2022-04-24'
-date_updated: '2025-12-15'
+date_updated: '2025-03-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><b>This dataset is published as Open Data</b></div>
@@ -23,15 +23,15 @@ notes: '<div><b>This dataset is published as Open Data</b></div>
 
   <div>Latest boundaries as per 2017 review.<br /></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::multi-member-ward-boundaries-stirling-council-democracy-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/624892890746446c825011b03de6b88c_9
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::multi-member-ward-boundaries-stirling-council-democracy-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/624892890746446c825011b03de6b88c_9
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Political_Boundaries_Stirling_Ward_Boundaries_2017/FeatureServer/9
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Political_Boundaries_Stirling_Ward_Boundaries_2017/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/624892890746446c825011b03de6b88c/csv?layers=9

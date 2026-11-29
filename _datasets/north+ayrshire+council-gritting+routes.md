@@ -7,12 +7,12 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: North Ayrshire Council
 notes: <p>Winter Gritting Routes within North Ayrshire</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::gritting-routes
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/1a91bc0438354a679999f0fa84264a57_14
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::gritting-routes
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/1a91bc0438354a679999f0fa84264a57_14
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal/MapServer/14

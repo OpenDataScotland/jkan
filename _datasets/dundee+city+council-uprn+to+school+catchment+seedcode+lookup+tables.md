@@ -6,7 +6,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2024-11-08'
-date_updated: '2024-12-13'
+date_updated: '2026-11-02'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: "<p><span style='background-color:rgb(255, 255, 0);'><font size='4'><b>WARNING<br\
@@ -58,12 +58,12 @@ notes: "<p><span style='background-color:rgb(255, 255, 0);'><font size='4'><b>WA
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>UPRNs with school catchments</a>&quot;\
   \ layer.</div></div></div></div></p>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::uprn-to-school-catchment-seedcode-lookup-tables
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/8790bb869f1b4f609a8e24dd28c1feba
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::uprn-to-school-catchment-seedcode-lookup-tables
+  url: https://data.dundeecity.gov.uk/datasets/8790bb869f1b4f609a8e24dd28c1feba
 schema: default
 title: UPRN to school catchment seedcode lookup tables
 ---

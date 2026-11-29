@@ -6,7 +6,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2025-04-24'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: "<p style='margin-top:0px; margin-bottom:8px; font-family:&quot;Avenir Next\
@@ -34,15 +34,15 @@ notes: "<p style='margin-top:0px; margin-bottom:8px; font-family:&quot;Avenir Ne
   \ ugc noopener noreferrer'>https://www.gov.scot/collections/planning-statistics/</a><span\
   \ style='font-family:inherit; font-size:inherit;'>\_\_</span></p>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::scottish-vacant-and-derelict-land-survey-2024
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/4a02de43a5dd46febc79e14207697fa5_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::scottish-vacant-and-derelict-land-survey-2024
+  url: https://data.dundeecity.gov.uk/datasets/4a02de43a5dd46febc79e14207697fa5_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Scottish_Vacant_and_Derelict_Land_Survey_2024_view/FeatureServer/0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Scottish_Vacant_and_Derelict_Land_Survey_2024_view/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/4a02de43a5dd46febc79e14207697fa5/csv?layers=0

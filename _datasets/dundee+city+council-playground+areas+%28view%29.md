@@ -5,7 +5,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2025-04-14'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: <div style='text-align:Left;'><div><div><p><span style='background-color:rgb(255,255,255);
@@ -21,15 +21,15 @@ notes: <div style='text-align:Left;'><div><div><p><span style='background-color:
   multi-play unit areas, skate parks, outdoor gym areas, agility trails, football
   pitches, basketball courts and other recreational and sporting facilities.</span></span></p></div></div></div>
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::playground-areas-view
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/51433cf0c6694e8ab372cce460ec8379_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::playground-areas-view
+  url: https://data.dundeecity.gov.uk/datasets/51433cf0c6694e8ab372cce460ec8379_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Playground_Area_Boundary/FeatureServer/0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Playground_Area_Boundary/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/51433cf0c6694e8ab372cce460ec8379/csv?layers=0

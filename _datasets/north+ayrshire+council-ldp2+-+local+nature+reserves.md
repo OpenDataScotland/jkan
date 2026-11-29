@@ -15,12 +15,12 @@ notes: <p>LNRs  are  established  in  a  variety   of locations  with  very vari
   for the enjoyment and education of local people whose involvement in site management
   is encouraged.</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-local-nature-reserves
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/9a07b55eae3b47838bc101014dcf00c8_56
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-local-nature-reserves
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/9a07b55eae3b47838bc101014dcf00c8_56
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/56

@@ -19,12 +19,12 @@ notes: <p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); f
   the preparation of a housing land audit, carried out annually by the planning authority
   in conjunction with housing and infrastructure providers.</span></span></p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::housing-land-audit-2024-2025
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/48a326f858754cf69980d9e945f32b8f_45
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::housing-land-audit-2024-2025
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/48a326f858754cf69980d9e945f32b8f_45
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal2/FeatureServer/45

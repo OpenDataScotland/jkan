@@ -3,7 +3,7 @@ category:
 - Council and Government
 - Food and Environment
 date_created: '2017-11-14'
-date_updated: '2024-01-25'
+date_updated: '2026-11-26'
 license: 'Custom licence: Open'
 maintainer: City of Edinburgh Council
 notes: '<p>Most councils will keep a record of their recycling and waste management
@@ -17,9 +17,6 @@ organization: City of Edinburgh Council
 original_dataset_link: https://data.spatialhub.scot/dataset/recycling_and_waste_facilities-ce
 records: null
 resources:
-- format: No file type
-  name: Landfill CEC derived
-  url: https://edinburghcouncilmaps.info/arcgis/services/Misc/INSPIRE/MapServer/WFSServer?
 - format: REST
   name: Recycling Sites
   url: https://edinburghcouncilmaps.info/arcgis/rest/services/Atlas/Atlas/MapServer/15
@@ -41,6 +38,9 @@ resources:
 - format: REST
   name: Communal bins - Landfill (general waste)
   url: https://edinburghcouncilmaps.info/arcgis/rest/services/Atlas/Atlas/MapServer/170
+- format: WFS
+  name: Landfill CEC derived
+  url: https://edinburghcouncilmaps.info/arcgis/services/Misc/INSPIRE/MapServer/WFSServer?
 schema: default
 title: Recycling And Waste Facilities - City of Edinburgh
 ---

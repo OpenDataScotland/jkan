@@ -25,12 +25,15 @@ notes: '<p>The following probabilities are available for surface water &amp; sma
   <p><strong>When using this map, a visibility scale has been set due to the size
   and number of records.</strong></p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::surface-water-and-small-watercourses-flooding-low-likelihood-sepa-2
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/59c0496bf90749909a1102b9d18d6995
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::surface-water-and-small-watercourses-flooding-low-likelihood-sepa-2
+  url: https://data-stirling-council.hub.arcgis.com/apps/59c0496bf90749909a1102b9d18d6995
+- format: ARCGIS GEOSERVICE
+  name: Esri REST
+  url: https://stirling-council.maps.arcgis.com/apps/instant/basic/index.html?appid=59c0496bf90749909a1102b9d18d6995
 schema: default
 title: Surface water and small watercourses flooding (low likelihood) - sepa
 ---

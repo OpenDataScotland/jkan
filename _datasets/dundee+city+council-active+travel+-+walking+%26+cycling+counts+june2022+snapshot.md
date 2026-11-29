@@ -33,12 +33,12 @@ notes: "<div><font size='4'><b><u>Active Travel \u2013 Walking and Cycling Count
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a><br\
   \ /></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::active-travel-walking-cycling-counts-june2022-snapshot
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/07163de6cd104dca9ce5be00aa0bc2fe
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::active-travel-walking-cycling-counts-june2022-snapshot
+  url: https://data.dundeecity.gov.uk/datasets/07163de6cd104dca9ce5be00aa0bc2fe
 schema: default
 title: Active Travel - Walking & Cycling Counts June2022 Snapshot
 ---

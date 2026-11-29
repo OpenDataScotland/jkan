@@ -23,12 +23,12 @@ notes: '<div><b>This map is published as Open Data</b></div>
 
   <div>Latest boundaries as per 2017 review.</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::multi-member-ward-boundaries-stirling-council-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/9a2e2cd135f9468d974ab4d6fb2ea7a8
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::multi-member-ward-boundaries-stirling-council-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/9a2e2cd135f9468d974ab4d6fb2ea7a8
 schema: default
 title: Multi-member ward boundaries (stirling council) - open data
 ---

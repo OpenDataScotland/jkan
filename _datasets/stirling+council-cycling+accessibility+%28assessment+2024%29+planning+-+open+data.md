@@ -8,15 +8,15 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: Stirling Council
 notes: ''
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::cycling-accessibility-assessment-2024-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/f7aed30915934d20bfbe3bf3925441dc_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::cycling-accessibility-assessment-2024-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/f7aed30915934d20bfbe3bf3925441dc_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/cycling_accessibility_assessment/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/cycling_accessibility_assessment/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/f7aed30915934d20bfbe3bf3925441dc/csv?layers=0

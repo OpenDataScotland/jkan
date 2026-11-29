@@ -8,12 +8,12 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: Stirling Council
 notes: <p>by Stirling Council Planning Service</p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::stirling-city-
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/aae0421bb1214068a5b3f69bfd64b090
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::stirling-city-
+  url: https://data-stirling-council.hub.arcgis.com/apps/aae0421bb1214068a5b3f69bfd64b090
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://storymaps.arcgis.com/collections/aae0421bb1214068a5b3f69bfd64b090

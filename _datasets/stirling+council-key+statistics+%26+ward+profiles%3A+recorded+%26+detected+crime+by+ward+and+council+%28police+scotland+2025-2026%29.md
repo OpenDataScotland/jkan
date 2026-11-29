@@ -30,12 +30,12 @@ notes: '<p><strong>Key Statistics &amp; Ward Profiles: Recorded &amp; Detected C
 
   <p>This file is for download only.&nbsp;</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::key-statistics-ward-profiles-recorded-detected-crime-by-ward-and-council-police-scotland-2025-2026
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/a6f5c0f1e37d45d684843218ef66e8f2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::key-statistics-ward-profiles-recorded-detected-crime-by-ward-and-council-police-scotland-2025-2026
+  url: https://data-stirling-council.hub.arcgis.com/datasets/a6f5c0f1e37d45d684843218ef66e8f2
 schema: default
 title: 'Key Statistics & Ward Profiles: Recorded & Detected Crime by Ward and Council
   (Police Scotland 2025-2026)'

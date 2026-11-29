@@ -30,12 +30,12 @@ notes: "<p>Object Count data collected from over 40 CCTV cameras owned by Glasgo
   \ it every time it detects the object in the image frame. One of the image count\
   \ data are retained or stored after they have been counted.</span></p>\n<p><br /></p>"
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::glasgow-cctv-object-count-data
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/d5e7b1ef86e24bd7acd20989b0263006
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::glasgow-cctv-object-count-data
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/d5e7b1ef86e24bd7acd20989b0263006
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://developer.glasgow.gov.uk/apis

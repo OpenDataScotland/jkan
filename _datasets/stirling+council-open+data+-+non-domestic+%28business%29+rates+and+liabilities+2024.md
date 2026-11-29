@@ -24,42 +24,15 @@ notes: "<div><b>This dataset is published as Open Data and is also available fro
   \ website to estimate your rates bill.\_</div>\n<div>You can also find out about\
   \ any relief (discounts) your property may be eligible for.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-non-domestic-business-rates-and-liabilities-2024
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/eec63b117f97487ab1661397f294edc6_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-non-domestic-business-rates-and-liabilities-2024
+  url: https://data-stirling-council.hub.arcgis.com/maps/eec63b117f97487ab1661397f294edc6_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_business_rates/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/eec63b117f97487ab1661397f294edc6/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/eec63b117f97487ab1661397f294edc6/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/eec63b117f97487ab1661397f294edc6/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/eec63b117f97487ab1661397f294edc6/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/eec63b117f97487ab1661397f294edc6/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/eec63b117f97487ab1661397f294edc6/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/eec63b117f97487ab1661397f294edc6/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/eec63b117f97487ab1661397f294edc6/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/eec63b117f97487ab1661397f294edc6/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_business_rates/FeatureServer
 schema: default
 title: Open data - non-domestic (business) rates and liabilities 2024
 ---

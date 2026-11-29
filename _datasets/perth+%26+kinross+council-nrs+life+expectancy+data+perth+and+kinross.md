@@ -13,12 +13,12 @@ notes: '<div>NRS publishes life expectancy estimates on an annual basis. The mos
 
   <div><br /></div>'
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::nrs-life-expectancy-data-perth-and-kinross
+original_dataset_link: https://data.pkc.gov.uk/datasets/e650d70e264b4b59bc7a0a5551b575f1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::nrs-life-expectancy-data-perth-and-kinross
+  url: https://data.pkc.gov.uk/datasets/e650d70e264b4b59bc7a0a5551b575f1
 schema: default
 title: NRS Life expectancy data Perth and Kinross
 ---

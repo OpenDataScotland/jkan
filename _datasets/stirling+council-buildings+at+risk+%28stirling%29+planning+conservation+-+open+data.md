@@ -29,15 +29,15 @@ notes: '<div><b>Historic Environment Scotland Guidance;</b></div>
   unsound</li><li>damaged by fire</li><li>unsecured and open to the elements</li><li>threatened
   with demolition</li></ul></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::buildings-at-risk-stirling-planning-conservation-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/e22960a0d35f45c6877e18e33ee6600e_9
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::buildings-at-risk-stirling-planning-conservation-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/e22960a0d35f45c6877e18e33ee6600e_9
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Planning_Conservation_Buildings_at_Risk/FeatureServer/9
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Planning_Conservation_Buildings_at_Risk/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/e22960a0d35f45c6877e18e33ee6600e/csv?layers=9

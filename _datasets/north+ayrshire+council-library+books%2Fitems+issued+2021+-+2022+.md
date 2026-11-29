@@ -10,12 +10,12 @@ notes: "<div>Statistics representing Library Book and other Library Items issued
   \ 2021 and 2022.</div>\n<div>These have been published to North Ayrshire Council's\
   \ Open Data Portal and are available to download.\_</div>"
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/documents/north-ayrshire::library-books-items-issued-2021-2022-
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/documents/b3f79825070c48ecadb9dc6a4cd8ab12
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/documents/north-ayrshire::library-books-items-issued-2021-2022-
+  url: https://maps-north-ayrshire.opendata.arcgis.com/documents/b3f79825070c48ecadb9dc6a4cd8ab12
 schema: default
 title: 'Library Books/Items Issued 2021 - 2022 '
 ---

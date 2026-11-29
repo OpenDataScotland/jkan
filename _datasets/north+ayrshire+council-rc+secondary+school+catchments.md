@@ -10,12 +10,12 @@ maintainer: North Ayrshire Council
 notes: <p>Boundaries of Roman Catholic secondary school catchment areas within North
   Ayrshire</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::rc-secondary-school-catchments
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/b0f75649838e49b08c31653258d9516d_3
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::rc-secondary-school-catchments
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/b0f75649838e49b08c31653258d9516d_3
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal/MapServer/3

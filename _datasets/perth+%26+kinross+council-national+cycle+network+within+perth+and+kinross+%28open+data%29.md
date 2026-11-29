@@ -2,22 +2,22 @@
 category:
 - Transportation
 date_created: '2026-07-15'
-date_updated: '2026-07-15'
+date_updated: '2026-07-21'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Perth & Kinross Council
 notes: <div style="text-align:Left; font-size:12pt;"><p><span>The National Cycle Network
   is a UK-wide network of signed paths and routes for walking, wheeling, cycling and
   exploring outdoors</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::national-cycle-network-within-perth-and-kinross-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/a2b22e057c404adfa267366baaca2efa_86
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::national-cycle-network-within-perth-and-kinross-open-data
+  url: https://data.pkc.gov.uk/datasets/a2b22e057c404adfa267366baaca2efa_86
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/National_Cycle_Network/FeatureServer/86
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/National_Cycle_Network/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/a2b22e057c404adfa267366baaca2efa/csv?layers=86

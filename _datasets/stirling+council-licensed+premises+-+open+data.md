@@ -26,12 +26,12 @@ notes: '<div><b>This dataset is published as Open Data and under development to 
   driver competence and vehicle safety. This comprehensive oversight maintains public
   safety and upholds standards across licensed activities in Scotland.</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::licensed-premises-open-data-1
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/03bfa74083704259b583eecfe69bda5c
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::licensed-premises-open-data-1
+  url: https://data-stirling-council.hub.arcgis.com/apps/03bfa74083704259b583eecfe69bda5c
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://stirling-council.maps.arcgis.com/apps/instant/basic/index.html?appid=03bfa74083704259b583eecfe69bda5c

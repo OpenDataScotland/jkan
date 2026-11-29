@@ -2,7 +2,7 @@
 category:
 - Uncategorised
 date_created: '2020-04-08'
-date_updated: '2026-09-01'
+date_updated: '2026-11-25'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Public Health Scotland
 notes: '<p>A quarterly summary of waiting times and waiting lists for IVF in Scotland.\r\n\r\nTheField
@@ -15,10 +15,11 @@ notes: '<p>A quarterly summary of waiting times and waiting lists for IVF in Sco
   by IVF Centre by Month and Waiting by Referring Board by Month to provide additional
   monthly data, with the values also expressed in Number of Weeks. \r\n\r\nIn this
   release, data on the number of patients screened and their length of wait are available
-  up to 30 June 2026 at a Scotland level and for each IVF centre.\r\n\r\nAll other
-  data at a Scotland level, including those on referrals and patients waiting, are
-  only available up to 30 April 2026 because data are incomplete for three of the
-  IVF centres.</p>'
+  up to 30 September 2026 at a Scotland level and for each IVF centre.\r\n\r\nAll
+  other data at Scotland level, including those on referrals and patients waiting,
+  are only available up to 30 June 2026.\r\n\r\nThese data are available up to 30
+  June 2026 for Glasgow, to 31 July 2026 for Edinburgh and to 30 September 2026 for
+  Aberdeen and Dundee.</p>'
 organization: Public Health Scotland
 original_dataset_link: https://www.opendata.nhs.scot/dataset/ivf-waiting-times-in-scotland
 records: null

@@ -20,15 +20,15 @@ notes: "<p>Employment safeguard areas are designated by local authorities within
   \ areas are guided by national planning policies, economic strategies, and local\
   \ priorities to maintain a diverse and resilient economy.</div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::employment-safeguard-areas-local-development-plan-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/476109884640450cb6bd5d7f7ab44125_39
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::employment-safeguard-areas-local-development-plan-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/476109884640450cb6bd5d7f7ab44125_39
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Planning_LDP_Employment_Safeguarding_Areas/FeatureServer/39
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Planning_LDP_Employment_Safeguarding_Areas/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/476109884640450cb6bd5d7f7ab44125/csv?layers=39

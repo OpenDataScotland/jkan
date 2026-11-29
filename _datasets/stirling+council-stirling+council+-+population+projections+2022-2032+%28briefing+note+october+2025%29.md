@@ -28,12 +28,12 @@ notes: "<p>The <strong>National Records of Scotland (NRS)</strong> recently publ
   \ are also used for teacher workforce models and looking at the implications of\
   \ an ageing population. &nbsp;</p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::stirling-council-population-projections-2022-2032-briefing-note-october-2025
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/244b51e2c7f340099db5e93c419c8a3f
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::stirling-council-population-projections-2022-2032-briefing-note-october-2025
+  url: https://data-stirling-council.hub.arcgis.com/apps/244b51e2c7f340099db5e93c419c8a3f
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.reports.esriuk.com/view-report/244b51e2c7f340099db5e93c419c8a3f

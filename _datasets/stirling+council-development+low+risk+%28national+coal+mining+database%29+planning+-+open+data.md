@@ -2,7 +2,7 @@
 category:
 - Planning and Development
 date_created: '2024-07-25'
-date_updated: '2024-07-25'
+date_updated: '2025-03-30'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div><b>This dataset is published as Open Data</b><b><br /></b></div>\n<div><b><br\
@@ -22,15 +22,15 @@ notes: "<div><b>This dataset is published as Open Data</b><b><br /></b></div>\n<
   <div>Extract of data from the National Coal Mining Database Data update frequency:\
   \ As needed\_</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::development-low-risk-national-coal-mining-database-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/6aa021be22e6446cb65e0c9f8d5d3d82_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::development-low-risk-national-coal-mining-database-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/6aa021be22e6446cb65e0c9f8d5d3d82_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/coal_board_development_low_risk/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/coal_board_development_low_risk/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/6aa021be22e6446cb65e0c9f8d5d3d82/csv?layers=0

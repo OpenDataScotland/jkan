@@ -48,15 +48,15 @@ notes: '<div>How demand-responsive transport works;</div>
 
   <div><ul><li>Croftamie and Drymen</li><li>Fintry</li><li>Killin and Strathfillan</li></ul></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::demand-responsive-transport-operating-areas-drt-public-transport-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/a53ec8743ad94d78b4ab1c5356eb9668_1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::demand-responsive-transport-operating-areas-drt-public-transport-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/a53ec8743ad94d78b4ab1c5356eb9668_1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/public_transportation_-_drt_operating_areas_(public)/FeatureServer/1
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/public_transportation_-_drt_operating_areas_(public)/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a53ec8743ad94d78b4ab1c5356eb9668/csv?layers=1

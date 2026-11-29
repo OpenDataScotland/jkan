@@ -15,12 +15,12 @@ notes: "<div style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W
   \ have been published to North Ayrshire Council's Open Data Portal and are available\
   \ to download.\_</div>"
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/documents/north-ayrshire::library-pc-statistics-2021-2022
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/documents/916ad361cfa34e32b87f8900ade0937b
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/documents/north-ayrshire::library-pc-statistics-2021-2022
+  url: https://maps-north-ayrshire.opendata.arcgis.com/documents/916ad361cfa34e32b87f8900ade0937b
 schema: default
 title: Library PC Statistics 2021 - 2022
 ---

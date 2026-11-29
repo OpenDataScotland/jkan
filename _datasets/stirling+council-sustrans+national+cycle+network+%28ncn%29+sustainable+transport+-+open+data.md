@@ -3,7 +3,7 @@ category:
 - Arts / Culture / History
 - Transportation
 date_created: '2022-12-12'
-date_updated: '2026-11-17'
+date_updated: '2025-03-22'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<ul><li><b>Audience</b>: Public</li><li><b>Extent</b>: UK</li><li><b>Update\
@@ -92,15 +92,15 @@ notes: "<ul><li><b>Audience</b>: Public</li><li><b>Extent</b>: UK</li><li><b>Upd
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>GISSupport@sustrans.org.uk</a>\_\
   if you require this.</div></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::sustrans-national-cycle-network-ncn-sustainable-transport-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/f4a76caf04b548b38d0ac7eca816de3e_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::sustrans-national-cycle-network-ncn-sustainable-transport-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/f4a76caf04b548b38d0ac7eca816de3e_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services5.arcgis.com/1ZHcUS1lwPTg4ms0/arcgis/rest/services/National_Cycle_Network_Public/FeatureServer/0
+  url: https://services5.arcgis.com/1ZHcUS1lwPTg4ms0/arcgis/rest/services/National_Cycle_Network_Public/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/f4a76caf04b548b38d0ac7eca816de3e/csv?layers=0

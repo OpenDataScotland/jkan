@@ -31,12 +31,12 @@ notes: "<p style='text-align:justify;'></p>\n<p style='text-align:justify;'><fon
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a><br\
   \ /></p>\n<div style='text-align:justify;'><br /></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::people-counts-may-2022
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/976e97bf048c4aa6b985b260c3f39804
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::people-counts-may-2022
+  url: https://data.dundeecity.gov.uk/datasets/976e97bf048c4aa6b985b260c3f39804
 schema: default
 title: People Counts May 2022
 ---

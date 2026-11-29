@@ -19,12 +19,12 @@ notes: '<p><strong>Key Statistics &amp; Ward Profiles: Stirling Council Council 
 
   <p>This file is for download only.&nbsp;</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::key-statistics-ward-profiles-stirling-council-council-tax-charageable-households-2025
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/75dda12f0fb9403c876bb0de1200fac2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::key-statistics-ward-profiles-stirling-council-council-tax-charageable-households-2025
+  url: https://data-stirling-council.hub.arcgis.com/datasets/75dda12f0fb9403c876bb0de1200fac2
 schema: default
 title: 'Key Statistics & Ward Profiles: Stirling Council Council Tax Charageable Households
   (2025)'

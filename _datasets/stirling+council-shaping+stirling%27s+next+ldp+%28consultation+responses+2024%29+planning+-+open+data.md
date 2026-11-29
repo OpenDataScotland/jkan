@@ -7,7 +7,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2024-11-21'
-date_updated: '2025-03-26'
+date_updated: '2025-03-27'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div>Shaping Stirling's Next Local Development Plan - Consultation Reponses\
@@ -31,15 +31,15 @@ notes: "<div>Shaping Stirling's Next Local Development Plan - Consultation Repon
   \ people often visit in other towns or areas for their play parks, playing fields\
   \ or fun activity places\u201D.</li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::shaping-stirlings-next-ldp-consultation-responses-2024-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/ab8467c7fdc444579a8952b0a7505915_58
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::shaping-stirlings-next-ldp-consultation-responses-2024-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/ab8467c7fdc444579a8952b0a7505915_58
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Consultation_Response_Locations_Shaping_Stirlings_Next_LDP/FeatureServer/58
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Consultation_Response_Locations_Shaping_Stirlings_Next_LDP/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ab8467c7fdc444579a8952b0a7505915/csv?layers=58

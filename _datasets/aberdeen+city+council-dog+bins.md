@@ -2,7 +2,7 @@
 category:
 - Food and Environment
 date_created: '2020-07-20'
-date_updated: '2024-03-08'
+date_updated: '2024-12-19'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Aberdeen City Council
 notes: '<div style=''text-align:Left;''><div><div><p style=''margin:0 0 0 0;''><span><span>Map
@@ -13,15 +13,15 @@ notes: '<div style=''text-align:Left;''><div><div><p style=''margin:0 0 0 0;''><
 
   </p>'
 organization: Aberdeen City Council
-original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::dog-bins
+original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/e7554f0209e743669ff0ffc928d8ed53_68
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::dog-bins
+  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/e7554f0209e743669ff0ffc928d8ed53_68
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Dog_Bins/FeatureServer/68
+  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Dog_Bins/FeatureServer
 - format: CSV
   name: CSV
   url: https://spatialdata-accabdn.opendata.arcgis.com/api/download/v1/items/e7554f0209e743669ff0ffc928d8ed53/csv?layers=68

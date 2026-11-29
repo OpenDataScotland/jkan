@@ -7,7 +7,7 @@ category:
 - Sport and Leisure
 - Transportation
 date_created: '2024-07-22'
-date_updated: '2024-07-22'
+date_updated: '2025-03-30'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<p><b>This dataset is published as Open Data.</b><div><br /></div><div><div>Please\
@@ -41,15 +41,15 @@ notes: "<p><b>This dataset is published as Open Data.</b><div><br /></div><div><
   \ data architecture terms, through dialogue with these key agencies.</div><div><br\
   \ /></div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::local-development-plan-sites-2018-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/384d7fb9c4fa4cbdb4fe7e2278af6ac8_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::local-development-plan-sites-2018-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/384d7fb9c4fa4cbdb4fe7e2278af6ac8_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_local_development_plan_sites_2018/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_local_development_plan_sites_2018/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/384d7fb9c4fa4cbdb4fe7e2278af6ac8/csv?layers=0

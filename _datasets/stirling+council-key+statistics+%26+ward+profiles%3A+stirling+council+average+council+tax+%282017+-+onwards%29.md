@@ -19,12 +19,12 @@ notes: '<p><strong>Key Statistics &amp; Ward Profiles: Stirling Council Average 
 
   <p>This file is for download only.&nbsp;</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::key-statistics-ward-profiles-stirling-council-average-council-tax-2017-onwards
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/40807d353c454ce7811aee89f3ac8882
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::key-statistics-ward-profiles-stirling-council-average-council-tax-2017-onwards
+  url: https://data-stirling-council.hub.arcgis.com/datasets/40807d353c454ce7811aee89f3ac8882
 schema: default
 title: 'Key Statistics & Ward Profiles: Stirling Council Average Council Tax (2017
   - Onwards)'

@@ -2,7 +2,7 @@
 category:
 - Uncategorised
 date_created: '2024-07-08'
-date_updated: '2023-03-02'
+date_updated: '2026-07-26'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: <div style='text-align:Left;'><div><div><p style='margin:0 0 0 0;'><b>This
@@ -19,12 +19,12 @@ notes: <div style='text-align:Left;'><div><div><p style='margin:0 0 0 0;'><b>Thi
   it manages for nature with some provision for people to visit. SNH also manages
   some properties as National Nature Reserves. </span></span></p></div></div></div>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::naturescot-nature-reserves-scotland-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/2cc04069d2984506a583d38e3a81b793_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::naturescot-nature-reserves-scotland-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/2cc04069d2984506a583d38e3a81b793_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://services1.arcgis.com/LM9GyVFsughzHdbO/arcgis/rest/services/Nature_Reserves/FeatureServer/0

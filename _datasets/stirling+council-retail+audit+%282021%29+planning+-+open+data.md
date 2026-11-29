@@ -31,15 +31,15 @@ notes: '<div>Monitoring helps us understand whether our planning policies and pr
   <div>This is all the retail survey polygons and data including 1st floor and 2010
   (historic). To be used as a bases of updating on the platform with this years survey.</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::retail-audit-2021-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/de3325d96e88442482a43f48e3b8bc50_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::retail-audit-2021-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/de3325d96e88442482a43f48e3b8bc50_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Retail_ALL_2021_07/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Retail_ALL_2021_07/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/de3325d96e88442482a43f48e3b8bc50/csv?layers=0

@@ -10,15 +10,15 @@ maintainer: Perth & Kinross Council
 notes: <div style='text-align:Left;font-size:12pt'><p><span>Boundaries for secondary
   school catchment areas excluding Roman Catholic schools</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::secondary-school-catchments-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/2a0dd8ba0e5b4a0e9accd4995f69a233_27
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::secondary-school-catchments-open-data
+  url: https://data.pkc.gov.uk/datasets/2a0dd8ba0e5b4a0e9accd4995f69a233_27
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Secondary_School_Catchments/FeatureServer/27
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Secondary_School_Catchments/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/2a0dd8ba0e5b4a0e9accd4995f69a233/csv?layers=27

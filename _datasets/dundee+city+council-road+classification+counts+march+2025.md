@@ -3,7 +3,7 @@ category:
 - Public Safety
 - Transportation
 date_created: '2025-04-10'
-date_updated: '2025-04-10'
+date_updated: '2025-04-22'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: <p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next
@@ -13,27 +13,15 @@ notes: <p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Nex
   using Briefcam Software. Please note due to technical difficulties data for camera
   332 waterfront is not available for the dates 28/03/25 to 31/03/2025 inclusive.</span></p>
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::road-classification-counts-march-2025
+original_dataset_link: https://data.dundeecity.gov.uk/maps/3da224bfabeb4929a82cad5bcbdbc0f8_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::road-classification-counts-march-2025
+  url: https://data.dundeecity.gov.uk/maps/3da224bfabeb4929a82cad5bcbdbc0f8_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Road_Classification_Counts_March_2025/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data.dundeecity.gov.uk/api/download/v1/items/3da224bfabeb4929a82cad5bcbdbc0f8/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data.dundeecity.gov.uk/api/download/v1/items/3da224bfabeb4929a82cad5bcbdbc0f8/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data.dundeecity.gov.uk/api/download/v1/items/3da224bfabeb4929a82cad5bcbdbc0f8/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data.dundeecity.gov.uk/api/download/v1/items/3da224bfabeb4929a82cad5bcbdbc0f8/kml?layers=0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Road_Classification_Counts_March_2025/FeatureServer
 schema: default
 title: Road Classification Counts March 2025
 ---

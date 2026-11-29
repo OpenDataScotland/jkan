@@ -20,12 +20,12 @@ notes: "<p>This dataset shows the boundaies of all Community Councils within Nor
   . You can find general information about Community Councils on the Scottish Government\
   \ website or on the Scottish Community Councils website at www.communitycouncils.scot.</p>"
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::community-councils
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/1458fb6cacdd4beeb2076487aac71c8b_9
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::community-councils
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/1458fb6cacdd4beeb2076487aac71c8b_9
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal/MapServer/9

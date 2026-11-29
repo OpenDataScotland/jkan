@@ -36,12 +36,12 @@ notes: "<div>Under the Planning (Listed Buildings and Conservation Areas) (Scotl
   \ in conjunction with the Article 4 Directions dataset also published on a Scotland-wide\
   \ basis.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::planning-conservation-areas-2024
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/da7538f55e13461f8bd4c46b02723150
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::planning-conservation-areas-2024
+  url: https://data-stirling-council.hub.arcgis.com/apps/da7538f55e13461f8bd4c46b02723150
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://stirling-council.maps.arcgis.com/apps/instant/basic/index.html?appid=da7538f55e13461f8bd4c46b02723150

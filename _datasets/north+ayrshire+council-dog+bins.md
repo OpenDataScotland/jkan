@@ -9,12 +9,12 @@ maintainer: North Ayrshire Council
 notes: <p>Location of dog bins maintained by the North Ayrshire Council Streetscene
   team</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::dog-bins-2
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/ef5957a1de0241048b7b9ee7af1ba181_6
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::dog-bins-2
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/ef5957a1de0241048b7b9ee7af1ba181_6
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal2/MapServer/6

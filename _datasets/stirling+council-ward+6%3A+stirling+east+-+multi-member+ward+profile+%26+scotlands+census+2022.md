@@ -43,12 +43,12 @@ notes: "<p>This profile has been developed to provide an overview of key element
   \ adjustments made to protect privacy).</p>\n<p>email: research@stirling.gov.uk\
   \ | open data: data.stirling.gov.uk | website: stirling.gov.uk</p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::ward-6-stirling-east-multi-member-ward-profile-scotlands-census-2022
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/39d7d49a072641d6b67f7ca3fdc50679
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::ward-6-stirling-east-multi-member-ward-profile-scotlands-census-2022
+  url: https://data-stirling-council.hub.arcgis.com/apps/39d7d49a072641d6b67f7ca3fdc50679
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.reports.esriuk.com/view-report/39d7d49a072641d6b67f7ca3fdc50679

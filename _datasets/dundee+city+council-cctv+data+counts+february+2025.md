@@ -12,27 +12,15 @@ notes: <p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Nex
   counts in Dundee City for the period February 2025. The data is sourced from Dundee's
   CCTV cameras and is extracted using Briefcam Software.</span></p>
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::cctv-data-counts-february-2025
+original_dataset_link: https://data.dundeecity.gov.uk/maps/29a8eb67c5f24c12b44083d2dae02193_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::cctv-data-counts-february-2025
+  url: https://data.dundeecity.gov.uk/maps/29a8eb67c5f24c12b44083d2dae02193_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/CCTV_Data_Counts_February_2025/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data.dundeecity.gov.uk/api/download/v1/items/29a8eb67c5f24c12b44083d2dae02193/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data.dundeecity.gov.uk/api/download/v1/items/29a8eb67c5f24c12b44083d2dae02193/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data.dundeecity.gov.uk/api/download/v1/items/29a8eb67c5f24c12b44083d2dae02193/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data.dundeecity.gov.uk/api/download/v1/items/29a8eb67c5f24c12b44083d2dae02193/kml?layers=0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/CCTV_Data_Counts_February_2025/FeatureServer
 schema: default
 title: CCTV Data Counts February 2025
 ---

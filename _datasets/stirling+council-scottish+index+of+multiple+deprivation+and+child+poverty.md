@@ -43,12 +43,12 @@ notes: "<div><b>This app is published as Open Data, is the most recent, and repl
   \ href='https://stirling-council.maps.arcgis.com/home/item.html?id=c14b811acd4145c78f3bdddb1e376d59#overview'\
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>dataset</a><br /></li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::scottish-index-of-multiple-deprivation-and-child-poverty
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/f9d119c2e6f345aeb1eeabd53741456c
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::scottish-index-of-multiple-deprivation-and-child-poverty
+  url: https://data-stirling-council.hub.arcgis.com/apps/f9d119c2e6f345aeb1eeabd53741456c
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://stirling-council.maps.arcgis.com/apps/instant/basic/index.html?appid=f9d119c2e6f345aeb1eeabd53741456c

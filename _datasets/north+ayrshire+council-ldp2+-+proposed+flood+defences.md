@@ -8,12 +8,12 @@ maintainer: North Ayrshire Council
 notes: <p>Location of Proposed Flood Defences within North Ayrshire as set out in
   the Adopted Local Development Plan 2</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-proposed-flood-defences
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/61b1e4bce66c4a53bcb22a2fbb14c95e_47
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-proposed-flood-defences
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/61b1e4bce66c4a53bcb22a2fbb14c95e_47
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/47

@@ -7,12 +7,12 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: Stirling Council
 notes: ''
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::stirling-rural-west
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/b88478b587b944fc8e8c550317965e08
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::stirling-rural-west
+  url: https://data-stirling-council.hub.arcgis.com/apps/b88478b587b944fc8e8c550317965e08
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://storymaps.arcgis.com/collections/b88478b587b944fc8e8c550317965e08

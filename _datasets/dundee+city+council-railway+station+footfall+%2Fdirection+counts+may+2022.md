@@ -39,12 +39,12 @@ notes: "<div><font size='4'><b><u>Railway Station Footfall Direction</u></b></fo
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a><br\
   \ /></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::railway-station-footfall-direction-counts-may-2022
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/ae93c578b0154edb8436cd5c7f7ac5df
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::railway-station-footfall-direction-counts-may-2022
+  url: https://data.dundeecity.gov.uk/datasets/ae93c578b0154edb8436cd5c7f7ac5df
 schema: default
 title: Railway Station Footfall /Direction Counts May 2022
 ---

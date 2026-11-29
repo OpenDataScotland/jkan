@@ -5,7 +5,7 @@ category:
 - Planning and Development
 - Transportation
 date_created: '2024-07-09'
-date_updated: '2026-02-25'
+date_updated: '2025-03-22'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: <p>This dataset covers both Stirling and Clackmannanshire council areas and
@@ -13,15 +13,15 @@ notes: <p>This dataset covers both Stirling and Clackmannanshire council areas a
   shared with the Department of Transport as part of the national public transport
   access nodes (NaPTAN) national dataset.<br /></div></p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::bus-stop-locations-naptan-public-transport-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/128aef8a9e214bc294068d8a9cd0351f_1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::bus-stop-locations-naptan-public-transport-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/128aef8a9e214bc294068d8a9cd0351f_1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/public_transport_bus_stop_locations_stirling/FeatureServer/1
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/public_transport_bus_stop_locations_stirling/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/128aef8a9e214bc294068d8a9cd0351f/csv?layers=1

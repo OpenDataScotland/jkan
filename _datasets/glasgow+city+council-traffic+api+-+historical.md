@@ -13,12 +13,12 @@ notes: '<p style=''box-sizing:border-box; margin-top:0px; margin-bottom:1rem;''>
 
   <p style=''box-sizing:border-box; margin-top:0px; margin-bottom:1rem;''><br /></p>'
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::traffic-api-historical
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/ccbdc6ee9be44c3eb1c4b5290a10d050
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::traffic-api-historical
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/ccbdc6ee9be44c3eb1c4b5290a10d050
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://developer.glasgow.gov.uk/api-details#api=traffic&operation=5b044adda611ad4c9b1c58b2

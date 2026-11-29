@@ -18,12 +18,12 @@ notes: "<div>The Scottish Index of Multiple Deprivation is a relative measure of
   \ seven domains: income, employment, education, health, access to services, crime\
   \ and housing.<br /></div>"
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::scottish-index-of-multiple-deprivation-simd-2020
+original_dataset_link: https://data.pkc.gov.uk/datasets/cd52d661cc114d118f8248827c7353f2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::scottish-index-of-multiple-deprivation-simd-2020
+  url: https://data.pkc.gov.uk/datasets/cd52d661cc114d118f8248827c7353f2
 schema: default
 title: Scottish Index of Multiple Deprivation (SIMD) 2020
 ---

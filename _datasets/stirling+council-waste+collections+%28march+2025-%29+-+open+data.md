@@ -7,7 +7,7 @@ category:
 - Planning and Development
 - Transportation
 date_created: '2025-02-15'
-date_updated: '2025-02-23'
+date_updated: '2026-08-13'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div><b>All collections apart from the City Centre which has a different collection\
@@ -33,15 +33,15 @@ notes: "<div><b>All collections apart from the City Centre which has a different
   \ : Created based upon the input source file</li><li>DAY : Collection day</li><li>WEEK\
   \ : Collection week</li><li>ROUND : Collection round</li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::waste-collections-march-2025-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/6e20410bf96644aaa4ba60a7df84bb4e_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::waste-collections-march-2025-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/6e20410bf96644aaa4ba60a7df84bb4e_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/waste_collections_2025_open_data/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/waste_collections_2025_open_data/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/6e20410bf96644aaa4ba60a7df84bb4e/csv?layers=0

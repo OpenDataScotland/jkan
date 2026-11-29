@@ -2,20 +2,20 @@
 category:
 - Food and Environment
 date_created: '2022-04-24'
-date_updated: '2023-04-03'
+date_updated: '2024-07-22'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: <p>natural environment - local nature reserves (national)</p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-naturescot-local-nature-reserves-scotland
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/a80eae5c144a410eb598bcdb71ee4e38_3
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-naturescot-local-nature-reserves-scotland
+  url: https://data-stirling-council.hub.arcgis.com/datasets/a80eae5c144a410eb598bcdb71ee4e38_3
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Natural_Environment_Local_Nature_Reserves/FeatureServer/3
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Natural_Environment_Local_Nature_Reserves/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a80eae5c144a410eb598bcdb71ee4e38/csv?layers=3

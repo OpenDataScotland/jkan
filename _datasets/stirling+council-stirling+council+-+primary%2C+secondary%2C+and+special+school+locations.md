@@ -25,12 +25,12 @@ notes: '<div><b>This dataset is published as Open Data and replaces any previous
 
   <div>https://www.data.gov.uk/dataset/9a6f9d86-9698-4a5d-a2c8-89f3b212c52c/scottish-school-roll-and-locations</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::stirling-council-primary-secondary-and-special-school-locations
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/85614e5cf8bf48288b54eb96cde856c9
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::stirling-council-primary-secondary-and-special-school-locations
+  url: https://data-stirling-council.hub.arcgis.com/maps/85614e5cf8bf48288b54eb96cde856c9
 schema: default
 title: Stirling council - primary, secondary, and special school locations
 ---

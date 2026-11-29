@@ -15,15 +15,15 @@ notes: <div style='text-align:Left;font-size:12pt'><p><span>PKC designated lands
   by Perth &amp; Kinross Council in 2020. The polygons were digitised by Land Use
   Consultants, the Consultants hired to undertake the study to identify the LLAs.  </span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::local-landscape-area-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/e47fc21cb9184e64981620d31810d86a_5
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::local-landscape-area-open-data
+  url: https://data.pkc.gov.uk/datasets/e47fc21cb9184e64981620d31810d86a_5
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Local_Landscape_Area_open_data/FeatureServer/5
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Local_Landscape_Area_open_data/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/e47fc21cb9184e64981620d31810d86a/csv?layers=5

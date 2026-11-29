@@ -34,15 +34,15 @@ notes: "<div>Introduced in Scotland from October 2000, the licensing of houses i
   <div><br /></div>\n<div>The local authority sets the standards required and also\
   \ sets the fees charged for a licence application.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::houses-of-multiple-occupancy-licensing-stirling-council-housing-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/b2f657eec91444c8aa8218c253c78a59_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::houses-of-multiple-occupancy-licensing-stirling-council-housing-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/b2f657eec91444c8aa8218c253c78a59_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/hmo_licensing_stirling_council/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/hmo_licensing_stirling_council/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b2f657eec91444c8aa8218c253c78a59/csv?layers=0

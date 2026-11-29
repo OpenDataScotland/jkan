@@ -14,12 +14,12 @@ notes: '<div>A key component of Stirling Council''s Openspace Strategy was an au
 
   <div>This dataset is not maintained and is for reference purposes only.</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::planning-ldp-openspace-audit-sites-2010-1
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/8ecdcafaa65a4ea7895fac28cfcacb09_51
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::planning-ldp-openspace-audit-sites-2010-1
+  url: https://data-stirling-council.hub.arcgis.com/datasets/8ecdcafaa65a4ea7895fac28cfcacb09_51
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Planning_LDP_Openspace_Audit/FeatureServer/51

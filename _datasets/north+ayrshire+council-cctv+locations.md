@@ -12,12 +12,12 @@ notes: '<figure style=''width:1346pt;''><figure><table style=''border-collapse:c
   to ODP:<span>&nbsp; </span>August 2018.<br />Last reviewed: June 2025.<br />Refresh
   frequency: Annually</td></tr></tbody></table></figure></figure>'
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::cctv-locations
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/082112796ccd448bb1abba9e9603e9f0_12
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::cctv-locations
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/082112796ccd448bb1abba9e9603e9f0_12
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/12

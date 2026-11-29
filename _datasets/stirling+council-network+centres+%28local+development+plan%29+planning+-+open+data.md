@@ -3,7 +3,7 @@ category:
 - Council and Government
 - Planning and Development
 date_created: '2024-07-09'
-date_updated: '2024-08-12'
+date_updated: '2025-03-20'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><b>network centres (local development plan) planning - open data</b></div>
@@ -23,15 +23,15 @@ notes: '<div><b>network centres (local development plan) planning - open data</b
   and policies. These centres may be defined in local development plans in the first
   instance.</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::network-centres-local-development-plan-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/9098c263a4214aa7a364fe872f5ca35e_1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::network-centres-local-development-plan-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/9098c263a4214aa7a364fe872f5ca35e_1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_ldp_network_centres/FeatureServer/1
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_ldp_network_centres/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/9098c263a4214aa7a364fe872f5ca35e/csv?layers=1

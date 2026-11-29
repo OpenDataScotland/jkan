@@ -10,12 +10,12 @@ maintainer: North Ayrshire Council
 notes: <p>Boundaries of Long Term Housing Sites within North Ayrshire as set out in
   the Adopted Local Development Plan 2</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-long-term-housing-sites
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/d0a4f3cbd7e649c8af176c509f42fd30_54
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-long-term-housing-sites
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/d0a4f3cbd7e649c8af176c509f42fd30_54
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/54

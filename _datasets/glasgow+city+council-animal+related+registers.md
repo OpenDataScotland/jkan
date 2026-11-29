@@ -12,12 +12,12 @@ notes: '<p style=''margin-top:0px; margin-bottom:0.75rem; max-width:100%; font-f
   Establishments Public Register, Animal Boarding Establishments Register, Riding
   Establishment Public Register, Breeding Establishments Public Register.</span></p>'
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::animal-related-registers
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/cb411b5621f0404fa7cd6f7000b5a603
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::animal-related-registers
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/cb411b5621f0404fa7cd6f7000b5a603
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://glasgow.gov.uk/article/9426/Animal-Related-Registers

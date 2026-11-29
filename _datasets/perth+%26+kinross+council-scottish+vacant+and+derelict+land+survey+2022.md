@@ -4,7 +4,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2023-03-27'
-date_updated: '2023-03-27'
+date_updated: '2025-06-04'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Perth & Kinross Council
 notes: <div style='text-align:Left;font-size:12pt'><div><div><p><span>T</span><span>he
@@ -13,15 +13,15 @@ notes: <div style='text-align:Left;font-size:12pt'><div><div><p><span>T</span><s
   Scotland wide data is issued by the Scottish Government once Local Authorities return
   data to them to collate. The survey has been operating since 1988.</span></p></div></div></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::scottish-vacant-and-derelict-land-survey-2022
+original_dataset_link: https://data.pkc.gov.uk/datasets/e09c5b846f2f4f979bbceb347a0d1bb0_43
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::scottish-vacant-and-derelict-land-survey-2022
+  url: https://data.pkc.gov.uk/datasets/e09c5b846f2f4f979bbceb347a0d1bb0_43
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Scottish_Vacant_Derelict_Land_Survey_2022/FeatureServer/43
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Scottish_Vacant_Derelict_Land_Survey_2022/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/e09c5b846f2f4f979bbceb347a0d1bb0/csv?layers=43

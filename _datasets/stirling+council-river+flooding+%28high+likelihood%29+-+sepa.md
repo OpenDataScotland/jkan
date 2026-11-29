@@ -22,15 +22,12 @@ notes: '<p>The following probabilities are available for river flooding:&nbsp;</
   <p><strong>When using this map, a visibility scale has been set due to the size
   and number of records.</strong></p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::river-flooding-high-likelihood-sepa-1
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/5c5d779b73214e64baa2d2a04558fc4a
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::river-flooding-high-likelihood-sepa-1
-- format: ARCGIS GEOSERVICE
-  name: Esri REST
-  url: https://stirling-council.maps.arcgis.com/apps/instant/basic/index.html?appid=7713f209d7904861bc170fcde5434d19
+  url: https://data-stirling-council.hub.arcgis.com/maps/5c5d779b73214e64baa2d2a04558fc4a
 schema: default
 title: River flooding (high likelihood) - sepa
 ---

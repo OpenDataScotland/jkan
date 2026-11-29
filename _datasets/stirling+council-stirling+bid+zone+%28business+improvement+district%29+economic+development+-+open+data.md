@@ -14,15 +14,15 @@ notes: "<p>A Business Improvement District (BID) is a defined area in which busi
   \ can be provided through a BID, as long as they are an addition to services provided\
   \ by local authorities.</div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-bid-zone-business-improvement-district-economic-development-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/8c3e34d7f9c14338ab3ec9aca57fe3fa_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-bid-zone-business-improvement-district-economic-development-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/8c3e34d7f9c14338ab3ec9aca57fe3fa_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/CityBidArea/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/CityBidArea/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/8c3e34d7f9c14338ab3ec9aca57fe3fa/csv?layers=0

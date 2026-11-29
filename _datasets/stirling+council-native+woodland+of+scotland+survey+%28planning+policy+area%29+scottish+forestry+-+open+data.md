@@ -20,15 +20,15 @@ notes: "<div>The Native Woodland Survey of Scotland (NWSS) identified and mapped
   \ Threats from non-native tree species and invasive non-native shrub species (especially\
   \ rhododendron) are locally important.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::native-woodland-of-scotland-survey-planning-policy-area-scottish-forestry-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/b7151fdc43524d678722d17f9b506386_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::native-woodland-of-scotland-survey-planning-policy-area-scottish-forestry-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/b7151fdc43524d678722d17f9b506386_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/native_woodland_survey_stirling/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/native_woodland_survey_stirling/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b7151fdc43524d678722d17f9b506386/csv?layers=0

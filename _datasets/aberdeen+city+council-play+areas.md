@@ -9,15 +9,15 @@ notes: <div style='text-align:Left;'><div><div><p><span>The council maintains va
   playparks throughout the city for the enjoyment of young people and families in
   Aberdeen.</span></p></div></div></div>
 organization: Aberdeen City Council
-original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::play-areas-1
+original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/82bf4b0efaf24e7288df8773f5f80a84_13
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::play-areas-1
+  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/82bf4b0efaf24e7288df8773f5f80a84_13
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Play_Areas/FeatureServer/13
+  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Play_Areas/FeatureServer
 - format: CSV
   name: CSV
   url: https://spatialdata-accabdn.opendata.arcgis.com/api/download/v1/items/82bf4b0efaf24e7288df8773f5f80a84/csv?layers=13

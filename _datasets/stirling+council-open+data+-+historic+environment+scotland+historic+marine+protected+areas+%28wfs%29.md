@@ -23,12 +23,12 @@ notes: '<div><div><b>This dataset is published as Open Data</b></div><div><br />
   <div>https://inspire.hes.scot/arcgis/services/HES/HES_Designations/MapServer/WFSServer?request=GetCapabilities&amp;service=WFS<br
   /></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::open-data-historic-environment-scotland-historic-marine-protected-areas-wfs
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/0d524afbe53b423f9959335c73b8234d
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::open-data-historic-environment-scotland-historic-marine-protected-areas-wfs
+  url: https://data-stirling-council.hub.arcgis.com/maps/0d524afbe53b423f9959335c73b8234d
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://inspire.hes.scot/arcgis/services/HES/HES_Designations/MapServer/WFSServer

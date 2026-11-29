@@ -5,7 +5,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2022-11-04'
-date_updated: '2024-11-21'
+date_updated: '2025-07-11'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Highland Council
 notes: "<p>Settlement Development Areas in the adopted Highland Council Local Development\
@@ -27,7 +27,7 @@ resources:
   url: https://map-highland.opendata.arcgis.com/datasets/791282bed8274d5799578a1b1459542c_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/SettlementDevelopmentAreas/FeatureServer/0
+  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/SettlementDevelopmentAreas/FeatureServer
 - format: CSV
   name: CSV
   url: https://map-highland.opendata.arcgis.com/api/download/v1/items/791282bed8274d5799578a1b1459542c/csv?layers=0

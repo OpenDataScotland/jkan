@@ -35,42 +35,15 @@ notes: "<p>This dataset covers a single reporting year for all schools within th
   \ it was open for. Schools that opened or closed during the year will still be captured.</p>\n\
   <p>S6 pupils are included in all figures in this publication.</p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::primary-school-attendance-2023-2024-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/17995bfb410149a7819ee87cd2c8e4c0_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::primary-school-attendance-2023-2024-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/17995bfb410149a7819ee87cd2c8e4c0_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/sc_education_primary_school_attendance_2023_2024/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/17995bfb410149a7819ee87cd2c8e4c0/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/17995bfb410149a7819ee87cd2c8e4c0/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/17995bfb410149a7819ee87cd2c8e4c0/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/17995bfb410149a7819ee87cd2c8e4c0/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/17995bfb410149a7819ee87cd2c8e4c0/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/17995bfb410149a7819ee87cd2c8e4c0/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/17995bfb410149a7819ee87cd2c8e4c0/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/17995bfb410149a7819ee87cd2c8e4c0/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/17995bfb410149a7819ee87cd2c8e4c0/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/sc_education_primary_school_attendance_2023_2024/FeatureServer
 schema: default
 title: Primary school attendance (2023-2024) - open data
 ---

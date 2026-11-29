@@ -13,12 +13,12 @@ notes: '<p style=''box-sizing:border-box; margin-top:0px; margin-bottom:1rem;''>
   II Protocol, including traffic movement, traffic events, and parking volumes at
   Council run car parks.</p>'
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::traffic-datex-ii-api-traffic-and-car-parking
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/f1970f4776484272a05231586522c670
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::traffic-datex-ii-api-traffic-and-car-parking
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/f1970f4776484272a05231586522c670
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://developer.glasgow.gov.uk/api-details#api=55c36a318b3a0306f0009483&operation=563cea91aab82f1168298575

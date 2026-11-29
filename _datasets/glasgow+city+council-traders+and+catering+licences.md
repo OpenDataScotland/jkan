@@ -10,12 +10,12 @@ notes: '<p>Public Registers for information on the following types of Licences: 
   Market Operators, Metal and Second Had Dealers, Window Cleaners, Skin Piercing and
   Tattoo Licences.</p>'
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::traders-and-catering-licences
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/c0144004469a4738bd3ce14c55d1fa99
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::traders-and-catering-licences
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/c0144004469a4738bd3ce14c55d1fa99
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://glasgow.gov.uk/article/6335/Traders-and-Catering-Licences

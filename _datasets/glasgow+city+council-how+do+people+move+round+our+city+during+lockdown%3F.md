@@ -7,12 +7,12 @@ license: No licence
 maintainer: Glasgow City Council
 notes: <p>{{description}}</p>
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/apps/GlasgowGIS::how-do-people-move-round-our-city-during-lockdown
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/apps/94d5254200a5417689dbab2f7923817f
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/apps/GlasgowGIS::how-do-people-move-round-our-city-during-lockdown
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/apps/94d5254200a5417689dbab2f7923817f
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://storymaps.arcgis.com/stories/94d5254200a5417689dbab2f7923817f

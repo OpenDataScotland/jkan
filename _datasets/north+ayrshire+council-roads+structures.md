@@ -5,14 +5,14 @@ date_created: '2018-10-30'
 date_updated: '2025-11-18'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: North Ayrshire Council
-notes: <p>Structures including Bridges and Culverts that are within North Ayrshire</p>
+notes: ''
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::roads-structures
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/d945e1c60ce5426ab1d5c4fda4b62990_6
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::roads-structures
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/d945e1c60ce5426ab1d5c4fda4b62990_6
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/6

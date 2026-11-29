@@ -3,7 +3,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2026-04-02'
-date_updated: '2026-11-20'
+date_updated: '2026-04-02'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: North Ayrshire Council
 notes: <p>The Building Standards Register is list of applications designed to meet
@@ -11,12 +11,12 @@ notes: <p>The Building Standards Register is list of applications designed to me
   local authorities to keep a Building Standards Register for the geographical area
   of the authority.</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::building-warrant-decisions-weekly
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/e719294bcc0a4401b63cefeec813d2fa_1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::building-warrant-decisions-weekly
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/e719294bcc0a4401b63cefeec813d2fa_1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Building_Warrant_Applications_Weekly/FeatureServer/1

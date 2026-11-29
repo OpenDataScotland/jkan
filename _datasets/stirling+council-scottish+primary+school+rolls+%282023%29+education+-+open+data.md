@@ -15,15 +15,15 @@ notes: "<p>Information about Scottish schools are updated by the Scottish Govern
   \ 2023 school roll, FTE teachers, proportion minority background, and proportion\
   \ 20% most deprived data (published 19th March 2024).</div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scottish-primary-school-rolls-2023-education-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/4d6b0083193e42b2861c1685b7b7e5c5_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scottish-primary-school-rolls-2023-education-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/4d6b0083193e42b2861c1685b7b7e5c5_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scottish_primary_school_rolls_open_data/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scottish_primary_school_rolls_open_data/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/4d6b0083193e42b2861c1685b7b7e5c5/csv?layers=0

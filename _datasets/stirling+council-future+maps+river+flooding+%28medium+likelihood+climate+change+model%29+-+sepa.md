@@ -23,15 +23,12 @@ notes: '<p><strong><u>Future Maps - Climate Change Modelling</u></strong><br /><
   <p><strong>When using this map, a visibility scale has been set due to the size
   and number of records.</strong></p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::future-maps-river-flooding-medium-likelihood-climate-change-model-sepa-1
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/6d01443366be420eb2d2ae443d4c474c
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::future-maps-river-flooding-medium-likelihood-climate-change-model-sepa-1
-- format: ARCGIS GEOSERVICE
-  name: Esri REST
-  url: https://stirling-council.maps.arcgis.com/apps/instant/basic/index.html?appid=73174ad99c214bdd8b5d995fdfacf211
+  url: https://data-stirling-council.hub.arcgis.com/maps/6d01443366be420eb2d2ae443d4c474c
 schema: default
 title: Future maps river flooding (medium likelihood climate change model) - sepa
 ---

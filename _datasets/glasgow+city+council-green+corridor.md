@@ -8,12 +8,12 @@ license: No licence
 maintainer: Glasgow City Council
 notes: <p>Open Space categorised using PAN65 methodology</p>
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/GlasgowGIS::green-corridor
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/31a941574ee9499593d24d089326e67f_5
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/GlasgowGIS::green-corridor
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/datasets/31a941574ee9499593d24d089326e67f_5
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://utility.arcgis.com/usrsvcs/servers/31a941574ee9499593d24d089326e67f/rest/services/AGOL/Open_Space_PAN65/MapServer/5

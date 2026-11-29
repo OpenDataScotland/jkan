@@ -6,7 +6,7 @@ category:
 - Planning and Development
 - Public Safety
 date_created: '2025-07-01'
-date_updated: '2025-07-01'
+date_updated: '2025-07-04'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: City of Edinburgh Council
 notes: "<p>Edinburgh is divided into four localities\u2014North East, North West,\
@@ -15,12 +15,12 @@ notes: "<p>Edinburgh is divided into four localities\u2014North East, North West
   \ supports better community planning, service coordination, and improved outcomes\
   \ for residents.</p>"
 organization: City of Edinburgh Council
-original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::edinburgh-council-localities-1
+original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/19f10f5b3a0c4ca0ba3b5707a2ac383d_12
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::edinburgh-council-localities-1
+  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/19f10f5b3a0c4ca0ba3b5707a2ac383d_12
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://edinburghcouncilmaps.info/arcgis/rest/services/Atlas/Atlas/MapServer/12

@@ -17,12 +17,12 @@ notes: <p style='margin-top:0px; margin-bottom:0.75rem; max-width:100%; font-fam
   terrain, tree canopy, and building products derived from high-density airborne LiDAR
   data.</span></p>
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::glasgow-3d-city-models-derived-from-airborne-lidar-point-clouds-open-data
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/354bc66222b84a2cbd8f6290cdc460dc_15000747
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::glasgow-3d-city-models-derived-from-airborne-lidar-point-clouds-open-data
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/354bc66222b84a2cbd8f6290cdc460dc_15000747
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://zenodo.org/records/15000747

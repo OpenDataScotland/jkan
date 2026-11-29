@@ -6,7 +6,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2025-02-23'
-date_updated: '2025-02-23'
+date_updated: '2025-04-01'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div><b>output area boundaries scotland's census 2022 - open data</b></div>\n\
@@ -24,15 +24,15 @@ notes: "<div><b>output area boundaries scotland's census 2022 - open data</b></d
   \ Authority Code</li><li>Local Authority</li><li>Output Area Code</li><li>Master\
   \ Postcode</li><li>Easting (X)</li><li>Northing (Y)</li></ul></div></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::output-area-boundaries-stirling-council-census-2022-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/d6f5767e6c4c499584e9abb3c342ae92_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::output-area-boundaries-stirling-council-census-2022-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/d6f5767e6c4c499584e9abb3c342ae92_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/census_2022_output_area_boundaries/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/census_2022_output_area_boundaries/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d6f5767e6c4c499584e9abb3c342ae92/csv?layers=0

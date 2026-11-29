@@ -11,12 +11,12 @@ notes: <p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Nex
   font-size:16px;'>Public Contracts Register for Perth and Kinross Council. Searchable
   on the Public Contracts Scotland website.</span></p>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/documents/perth-kinross::contract-register
+original_dataset_link: https://data.pkc.gov.uk/documents/ecd76c3590b2494ab3aec5ea3f76b279
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/documents/perth-kinross::contract-register
+  url: https://data.pkc.gov.uk/documents/ecd76c3590b2494ab3aec5ea3f76b279
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.publiccontractsscotland.gov.uk/Contracts/Contracts_Search.aspx?AuthID=AA00372

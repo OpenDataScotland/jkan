@@ -7,7 +7,7 @@ category:
 - Planning and Development
 - Transportation
 date_created: '2026-09-01'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: "<p style='background-color:rgb(255, 255, 255); border:0px solid currentcolor;\
@@ -71,15 +71,15 @@ notes: "<p style='background-color:rgb(255, 255, 255); border:0px solid currentc
   \ text-transform:none; word-spacing:0px;'><span style='font-family:Arial;'>For further\
   \ information please contact planning@dundeecity.gov.uk</span></p>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::business-land-audit-2026-available
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/c4fe8fee8e9f46118d31c00c2ff4eb69_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::business-land-audit-2026-available
+  url: https://data.dundeecity.gov.uk/datasets/c4fe8fee8e9f46118d31c00c2ff4eb69_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Business_Land_Audit_2026_Available/FeatureServer/0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Business_Land_Audit_2026_Available/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/c4fe8fee8e9f46118d31c00c2ff4eb69/csv?layers=0

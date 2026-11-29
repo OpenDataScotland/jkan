@@ -7,12 +7,12 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: Stirling Council
 notes: ''
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::forth-local-flood-risk-management-plan-2022-to-2028
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/dce68641170345a5b607d1181da1123e
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::forth-local-flood-risk-management-plan-2022-to-2028
+  url: https://data-stirling-council.hub.arcgis.com/apps/dce68641170345a5b607d1181da1123e
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://storymaps.arcgis.com/collections/dce68641170345a5b607d1181da1123e

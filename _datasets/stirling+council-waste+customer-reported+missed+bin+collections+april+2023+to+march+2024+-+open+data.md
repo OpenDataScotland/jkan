@@ -27,42 +27,15 @@ notes: '<p><span>This dataset provides information about customer-reported misse
   and public holidays and does not represent the number of working days or staff hours
   spent handling a call.</span></p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::waste-customer-reported-missed-bin-collections-april-2023-to-march-2024-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/c7a9d429c679452baffa1de6cb58725c_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::waste-customer-reported-missed-bin-collections-april-2023-to-march-2024-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/c7a9d429c679452baffa1de6cb58725c_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/waste_customer_reported_missed_bin_collections_2023_2024/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c7a9d429c679452baffa1de6cb58725c/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c7a9d429c679452baffa1de6cb58725c/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c7a9d429c679452baffa1de6cb58725c/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c7a9d429c679452baffa1de6cb58725c/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c7a9d429c679452baffa1de6cb58725c/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c7a9d429c679452baffa1de6cb58725c/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c7a9d429c679452baffa1de6cb58725c/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c7a9d429c679452baffa1de6cb58725c/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/c7a9d429c679452baffa1de6cb58725c/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/waste_customer_reported_missed_bin_collections_2023_2024/FeatureServer
 schema: default
 title: Waste Customer-reported Missed Bin Collections April 2023 to March 2024 - Open
   Data

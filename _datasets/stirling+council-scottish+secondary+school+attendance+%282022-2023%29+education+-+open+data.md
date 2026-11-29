@@ -14,42 +14,15 @@ notes: <p>This dataset contains information released by the Scottish Government 
   Absence Percentage</li><li>Unauthorised Absence</li><li>Unauthorised Absence Percentage</li><li>Exclusions</li><li>Exclusions
   Percentage</li></ul></div></div></p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scottish-secondary-school-attendance-2022-2023-education-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/a15ab68f460142c5891e3a9bc0a99c87_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scottish-secondary-school-attendance-2022-2023-education-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/a15ab68f460142c5891e3a9bc0a99c87_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scottish_secondary_school_attendance/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a15ab68f460142c5891e3a9bc0a99c87/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a15ab68f460142c5891e3a9bc0a99c87/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a15ab68f460142c5891e3a9bc0a99c87/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a15ab68f460142c5891e3a9bc0a99c87/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a15ab68f460142c5891e3a9bc0a99c87/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a15ab68f460142c5891e3a9bc0a99c87/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a15ab68f460142c5891e3a9bc0a99c87/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a15ab68f460142c5891e3a9bc0a99c87/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a15ab68f460142c5891e3a9bc0a99c87/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/scottish_secondary_school_attendance/FeatureServer
 schema: default
 title: Scottish secondary school attendance (2022-2023) education - open data
 ---

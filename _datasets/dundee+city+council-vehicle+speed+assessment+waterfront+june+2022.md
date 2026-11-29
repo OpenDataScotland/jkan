@@ -33,12 +33,12 @@ notes: "<div><font size='4'><b><u>Vehicle Speed Assessment - Waterfront</u></b><
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a><br\
   \ /></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::vehicle-speed-assessment-waterfront-june-2022
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/cf6f43cf59f74b1e837ee29828c1462a
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::vehicle-speed-assessment-waterfront-june-2022
+  url: https://data.dundeecity.gov.uk/datasets/cf6f43cf59f74b1e837ee29828c1462a
 schema: default
 title: Vehicle Speed Assessment Waterfront June 2022
 ---

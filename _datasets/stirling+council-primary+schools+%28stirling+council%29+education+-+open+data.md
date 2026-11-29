@@ -4,7 +4,7 @@ category:
 - Education
 - Sport and Leisure
 date_created: '2024-07-18'
-date_updated: '2024-07-19'
+date_updated: '2025-03-30'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><b>This dataset is published as Open Data and replaces any previously
@@ -26,15 +26,15 @@ notes: '<div><b>This dataset is published as Open Data and replaces any previous
   <div>https://www.data.gov.uk/dataset/9a6f9d86-9698-4a5d-a2c8-89f3b212c52c/scottish-school-roll-and-locations<br
   /></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::primary-schools-stirling-council-education-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/4fc2d4c10f7f417f9060a5ccd6f01627_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::primary-schools-stirling-council-education-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/4fc2d4c10f7f417f9060a5ccd6f01627_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_stirling_council_primary_schools/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_stirling_council_primary_schools/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/4fc2d4c10f7f417f9060a5ccd6f01627/csv?layers=0

@@ -16,12 +16,12 @@ notes: <p><span style='background-color:rgb(255,255,255); color:rgb(76,76,76); f
   (e.g. single yellow, double yellow etc.) within the City Of Edinburgh Council administrative
   area backed by a Traffic Regulation Order (TRO).</span></span></p>
 organization: City of Edinburgh Council
-original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::waiting-and-loading-markings-1
+original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/f8ddf20c780e4e50b0ad2290b43bb015_10
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::waiting-and-loading-markings-1
+  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/f8ddf20c780e4e50b0ad2290b43bb015_10
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://edinburghcouncilmaps.info/arcgis/rest/services/Misc/INSPIRE/MapServer/10

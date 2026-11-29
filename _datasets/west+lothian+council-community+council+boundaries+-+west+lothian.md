@@ -4,7 +4,7 @@ category:
 - Elections / Politics
 - Planning and Development
 date_created: '2016-05-24'
-date_updated: '2026-11-13'
+date_updated: '2026-11-26'
 license: 'Custom licence: Open'
 maintainer: West Lothian Council
 notes: '<p>Community councils are required to be established by local authorities.
@@ -28,6 +28,9 @@ resources:
 - format: ZIP
   name: Community Council Boundaries
   url: https://data.spatialhub.scot/dataset/33609934-c9a0-4801-a982-062327540f68/resource/46abf8a8-f01e-4f46-b87e-f2aca6ebee1c/download/communitycouncil.zip
+- format: REST
+  name: Community Council Boundaries 2025
+  url: https://services-eu1.arcgis.com/Sx4zi6vTSfTqa3IJ/ArcGIS/rest/services/CommunityCouncil2025/FeatureServer/0
 schema: default
 title: Community Council Boundaries - West Lothian
 ---

@@ -3,7 +3,7 @@ category:
 - Law and Licensing
 - Planning and Development
 date_created: '2022-03-18'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next\
@@ -13,15 +13,15 @@ notes: "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Ne
   <br /></span>This data is also available as a WFS at\_<a href='https://dundeecity.maps.arcgis.com/home/item.html?id=51457c5c0b9649ed9da7e82c9f142c6e'\
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://dundeecity.maps.arcgis.com/home/item.html?id=51457c5c0b9649ed9da7e82c9f142c6e</a></p>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::area-of-special-control
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/d9ac4af16e5b41f3800ba99cdc699c5d_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::area-of-special-control
+  url: https://data.dundeecity.gov.uk/datasets/d9ac4af16e5b41f3800ba99cdc699c5d_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Area_of_Special_Control/FeatureServer/0
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Area_of_Special_Control/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/d9ac4af16e5b41f3800ba99cdc699c5d/csv?layers=0

@@ -10,12 +10,12 @@ maintainer: City of Edinburgh Council
 notes: <p>City of Edinburgh Council provides secure on-street cycle hangars for residents
   in high-density areas, like tenements, without private garages or gardens.&nbsp;</p>
 organization: City of Edinburgh Council
-original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::secure-cycle-hangars
+original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/82fe7ea9a700452c80e5433403a3fcb4_142
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::secure-cycle-hangars
+  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/82fe7ea9a700452c80e5433403a3fcb4_142
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://edinburghcouncilmaps.info/arcgis/rest/services/Transport/TransportHubAtlas/MapServer/142

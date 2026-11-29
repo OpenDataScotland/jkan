@@ -2,7 +2,7 @@
 category:
 - Food and Environment
 date_created: '2022-04-30'
-date_updated: '2020-08-06'
+date_updated: '2025-03-28'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: <p><b>Historic Environment Scotland Guidance;</b><div><br /></div><div><div>Historic
@@ -21,15 +21,15 @@ notes: <p><b>Historic Environment Scotland Guidance;</b><div><br /></div><div><d
   owners or occupiers may appeal our decisions.</div><div><br /></div><div>Scheduling
   is not the same as listing and uses different legislation.</div></div></p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scheduled-monuments-stirling-and-clacks-historic-environment-scotland-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/65c2975dbd064d0686b756a82117ef06_1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::scheduled-monuments-stirling-and-clacks-historic-environment-scotland-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/65c2975dbd064d0686b756a82117ef06_1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/historic_environment_scotland_scheduled_monuments_stirling_and_clacks/FeatureServer/1
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/historic_environment_scotland_scheduled_monuments_stirling_and_clacks/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/65c2975dbd064d0686b756a82117ef06/csv?layers=1

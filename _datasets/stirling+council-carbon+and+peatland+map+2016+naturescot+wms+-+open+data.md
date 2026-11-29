@@ -112,12 +112,12 @@ notes: "<div>Data are derived from the James Hutton Institute\u2019s (and its pr
   \ \u2013 available from https://www.nature.scot/professional-advice/planning-and-development/planning-and-development-advice/planning-and-development-soils)</div>\n\
   <div><br /></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::carbon-and-peatland-map-2016-naturescot-wms-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/bfda08394bee427a90b0187853b57e6b
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::carbon-and-peatland-map-2016-naturescot-wms-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/bfda08394bee427a90b0187853b57e6b
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://ogc.nature.scot/geoserver/renewables/wms?version=1.3.0

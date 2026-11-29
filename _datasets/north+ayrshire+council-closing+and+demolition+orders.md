@@ -7,12 +7,12 @@ license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version
 maintainer: North Ayrshire Council
 notes: <p>{{description}}</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/documents/north-ayrshire::closing-and-demolition-orders
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/documents/6fb5573bd4724972b4a1938fe6d11950
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/documents/north-ayrshire::closing-and-demolition-orders
+  url: https://maps-north-ayrshire.opendata.arcgis.com/documents/6fb5573bd4724972b4a1938fe6d11950
 schema: default
 title: Closing and Demolition Orders
 ---

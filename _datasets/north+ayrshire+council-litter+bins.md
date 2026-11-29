@@ -9,12 +9,12 @@ maintainer: North Ayrshire Council
 notes: <p>Location of litter bins maintained by the North Ayrshire Council Streetscene
   team</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::litter-bins-1
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/8fa8f2098fb940f58adaeb02fc5ee04d_7
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::litter-bins-1
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/8fa8f2098fb940f58adaeb02fc5ee04d_7
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal2/MapServer/7

@@ -13,15 +13,15 @@ notes: '<div style=''text-align:Left;font-size:12pt''><p style=''font-size:16ptm
 
   </p>'
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::non-residential-cycle-parking-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/8590143ea35f4f408066e700de18718c_68
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::non-residential-cycle-parking-open-data
+  url: https://data.pkc.gov.uk/datasets/8590143ea35f4f408066e700de18718c_68
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Non_Residential_Cycle_Parking/FeatureServer/68
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Non_Residential_Cycle_Parking/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/8590143ea35f4f408066e700de18718c/csv?layers=68

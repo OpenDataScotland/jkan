@@ -42,12 +42,12 @@ notes: "<div><font size='3'><b>This map is published as Open Data, is the most r
   \ size='3'>and used in app:\_<a href='https://stirling-council.maps.arcgis.com/home/item.html?id=f9d119c2e6f345aeb1eeabd53741456c#overview'\
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>App</a></font></li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::scottish-index-of-multiple-deprivation-population-estimates-and-child-poverty
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/da5ff16cbb1d42a48c43369e694619ec
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::scottish-index-of-multiple-deprivation-population-estimates-and-child-poverty
+  url: https://data-stirling-council.hub.arcgis.com/maps/da5ff16cbb1d42a48c43369e694619ec
 schema: default
 title: Scottish Index of Multiple Deprivation, Population Estimates, and Child Poverty
 ---

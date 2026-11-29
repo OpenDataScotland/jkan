@@ -46,12 +46,12 @@ notes: "<div><div><b>This dataset is published as Open Data and is taken from th
   \ accommodation in the grounds of premises licensed under the Licensing (Scotland)\
   \ Act 2005, as long as the accommodation is mentioned in the operating plan</li></ul></div></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::short-term-lets-licensing-app-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/apps/0bf37d5daeba4c308f786c5f277ded6a
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/apps/stirling-council::short-term-lets-licensing-app-open-data
+  url: https://data-stirling-council.hub.arcgis.com/apps/0bf37d5daeba4c308f786c5f277ded6a
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://stirling-council.maps.arcgis.com/apps/instant/basic/index.html?appid=0bf37d5daeba4c308f786c5f277ded6a

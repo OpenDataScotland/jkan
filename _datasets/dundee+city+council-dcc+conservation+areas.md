@@ -6,7 +6,7 @@ category:
 - Planning and Development
 - Transportation
 date_created: '2022-07-06'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: "<p>Conservation Areas are areas of &quot;special architectural or historic\
@@ -26,15 +26,15 @@ notes: "<p>Conservation Areas are areas of &quot;special architectural or histor
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://dundeecity.maps.arcgis.com/home/item.html?id=103be7b98124426a8591c68152795f6d</a><br\
   \ /></div></p>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::dcc-conservation-areas-2020
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/23c4defc164749408f4e963041e09641_1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::dcc-conservation-areas-2020
+  url: https://data.dundeecity.gov.uk/datasets/23c4defc164749408f4e963041e09641_1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/DCC_Conservation_Areas_2020/FeatureServer/1
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/DCC_Conservation_Areas_2020/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/23c4defc164749408f4e963041e09641/csv?layers=1

@@ -4,7 +4,7 @@ category:
 - Council and Government
 - Transportation
 date_created: '2025-05-09'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next\
@@ -24,15 +24,15 @@ notes: "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Ne
   \ style='color:rgb(0, 97, 155); text-decoration-line:none; font-family:inherit;'\
   \ rel='nofollow ugc'>Secure Residential Cycle Storage | Dundee City Council</a></div></div></p>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::bikehangers-public-view
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/034f7cb5dfd64a24866655f4e3250991_3
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::bikehangers-public-view
+  url: https://data.dundeecity.gov.uk/datasets/034f7cb5dfd64a24866655f4e3250991_3
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Bikehangers_public_view/FeatureServer/3
+  url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Bikehangers_public_view/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.dundeecity.gov.uk/api/download/v1/items/034f7cb5dfd64a24866655f4e3250991/csv?layers=3
@@ -45,6 +45,21 @@ resources:
 - format: KML
   name: KML
   url: https://data.dundeecity.gov.uk/api/download/v1/items/034f7cb5dfd64a24866655f4e3250991/kml?layers=3
+- format: ZIP
+  name: File Geodatabase
+  url: https://data.dundeecity.gov.uk/api/download/v1/items/034f7cb5dfd64a24866655f4e3250991/filegdb?layers=3
+- format: TXT
+  name: Feature Collection
+  url: https://data.dundeecity.gov.uk/api/download/v1/items/034f7cb5dfd64a24866655f4e3250991/featureCollection?layers=3
+- format: MS EXCEL
+  name: Excel
+  url: https://data.dundeecity.gov.uk/api/download/v1/items/034f7cb5dfd64a24866655f4e3250991/excel?layers=3
+- format: GPKG
+  name: GeoPackage
+  url: https://data.dundeecity.gov.uk/api/download/v1/items/034f7cb5dfd64a24866655f4e3250991/geoPackage?layers=3
+- format: GDB
+  name: SQLite Geodatabase
+  url: https://data.dundeecity.gov.uk/api/download/v1/items/034f7cb5dfd64a24866655f4e3250991/sqlite?layers=3
 - format: No file type
   name: No file type
   url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/Bikehangers_public_view/FeatureServer

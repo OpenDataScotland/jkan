@@ -9,15 +9,15 @@ maintainer: Stirling Council
 notes: <p>Dataset showing the locations of cemeteries and graveyards managed by Stirling
   Council's Cemeteries Service.</p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::cemeteries-stirling-council-managed-cemeteries-and-graveyards
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/591d4b6ac7e942d9886eebbcd5d6c222_22
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::cemeteries-stirling-council-managed-cemeteries-and-graveyards
+  url: https://data-stirling-council.hub.arcgis.com/datasets/591d4b6ac7e942d9886eebbcd5d6c222_22
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Land_Services_Cemetery_Sites/FeatureServer/22
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Land_Services_Cemetery_Sites/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/591d4b6ac7e942d9886eebbcd5d6c222/csv?layers=22

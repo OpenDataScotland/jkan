@@ -8,7 +8,7 @@ category:
 - Sport and Leisure
 - Transportation
 date_created: '2024-07-04'
-date_updated: '2024-07-04'
+date_updated: '2025-03-30'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div>Routes including canals, river corridors and old railway lines, linking
@@ -26,15 +26,15 @@ notes: '<div>Routes including canals, river corridors and old railway lines, lin
   and identity of the settlement; and</li><li>protecting and providing access to open
   space.</li></ul></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::green-corridors-linked-networks-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/71c219fbbecc472d8976b1964b81d514_1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::green-corridors-linked-networks-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/71c219fbbecc472d8976b1964b81d514_1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_green_corridor/FeatureServer/1
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_green_corridor/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/71c219fbbecc472d8976b1964b81d514/csv?layers=1

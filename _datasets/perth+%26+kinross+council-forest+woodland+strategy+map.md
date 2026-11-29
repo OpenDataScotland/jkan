@@ -8,7 +8,7 @@ category:
 - Parks / Recreation
 - Planning and Development
 date_created: '2023-03-27'
-date_updated: '2023-03-27'
+date_updated: '2024-04-12'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Perth & Kinross Council
 notes: "<div style='text-align:left;'><div><p style='font-size:12pt;'><span>The Strategy\
@@ -52,15 +52,15 @@ notes: "<div style='text-align:left;'><div><p style='font-size:12pt;'><span>The 
   \ tool</a></p><p style='font-size:12pt;'><span style='font-size:12pt;'><span style='font-size:11pt;\
   \ font-family:Calibri, sans-serif;'><br /></span></span></p></div></div>"
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::forest-woodland-strategy-map
+original_dataset_link: https://data.pkc.gov.uk/datasets/f3d4c65b022c4cecbd3b1886d68ed8d6_4
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::forest-woodland-strategy-map
+  url: https://data.pkc.gov.uk/datasets/f3d4c65b022c4cecbd3b1886d68ed8d6_4
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Forest_Woodland_Strategy_Map/FeatureServer/4
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Forest_Woodland_Strategy_Map/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/f3d4c65b022c4cecbd3b1886d68ed8d6/csv?layers=4

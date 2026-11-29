@@ -3,7 +3,7 @@ category:
 - Council and Government
 - Elections / Politics
 date_created: '2024-06-06'
-date_updated: '2024-06-06'
+date_updated: '2026-09-19'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div><b>This dataset is published as Open Data</b></div>\n<div><br /></div>\n\
@@ -17,15 +17,15 @@ notes: "<div><b>This dataset is published as Open Data</b></div>\n<div><br /></d
   \ on 29th November 2023.\_</li><li>The new constituencies will take effect at the\
   \ next General Election in 2024</li></ul></div></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-and-strathallan-parliamentary-boundary-2024-democracy-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/ec585401d761433ab03ad2a9938f7e45_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-and-strathallan-parliamentary-boundary-2024-democracy-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/ec585401d761433ab03ad2a9938f7e45_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Stirling_and_Strathallan_Constituency/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Stirling_and_Strathallan_Constituency/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ec585401d761433ab03ad2a9938f7e45/csv?layers=0

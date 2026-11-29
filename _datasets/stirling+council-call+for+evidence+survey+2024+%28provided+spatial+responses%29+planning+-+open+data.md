@@ -5,7 +5,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2024-09-03'
-date_updated: '2025-03-26'
+date_updated: '2025-03-27'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div>The following description is taken from the published engagement;</div>\n\
@@ -22,15 +22,15 @@ notes: "<div>The following description is taken from the published engagement;</
   \ locations where new development should take place. By participating in this early\
   \ stage, you'll contribute to shaping the future of Stirling\u2019s areas and places.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::call-for-evidence-survey-2024-provided-spatial-responses-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/334b5e32a9dd4efab3da37cbee8c7c5b_3
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::call-for-evidence-survey-2024-provided-spatial-responses-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/334b5e32a9dd4efab3da37cbee8c7c5b_3
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Call_for_Evidence_Spatial_Comments_02/FeatureServer/3
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Call_for_Evidence_Spatial_Comments_02/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/334b5e32a9dd4efab3da37cbee8c7c5b/csv?layers=3

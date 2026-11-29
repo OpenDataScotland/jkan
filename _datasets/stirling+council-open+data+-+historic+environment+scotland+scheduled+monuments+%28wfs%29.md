@@ -19,12 +19,12 @@ notes: '<div><div><b>This dataset is published as Open Data</b></div><div><br />
 
   <p>&amp;</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::open-data-historic-environment-scotland-scheduled-monuments-wfs
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/02a7edcde1bf481a97002b8a492e0ed0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::open-data-historic-environment-scotland-scheduled-monuments-wfs
+  url: https://data-stirling-council.hub.arcgis.com/maps/02a7edcde1bf481a97002b8a492e0ed0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://inspire.hes.scot/arcgis/services/HES/HES_Designations/MapServer/WFSServer

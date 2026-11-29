@@ -5,7 +5,7 @@ category:
 - Health and Social Care
 - Planning and Development
 date_created: '2022-04-24'
-date_updated: '2022-11-13'
+date_updated: '2024-07-27'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><b>This dataset is published as Open Data</b></div>
@@ -23,15 +23,15 @@ notes: '<div><b>This dataset is published as Open Data</b></div>
   will result in corresponding amendments to Health Board boundaries in order to maintain
   alignment.</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-nhs-health-boards-scotland
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/74b4d2353b184bb19afc9fe8263851be_2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-nhs-health-boards-scotland
+  url: https://data-stirling-council.hub.arcgis.com/datasets/74b4d2353b184bb19afc9fe8263851be_2
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Healthcare_NHS_Health_Boards__Scotland_/FeatureServer/2
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Healthcare_NHS_Health_Boards__Scotland_/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/74b4d2353b184bb19afc9fe8263851be/csv?layers=2

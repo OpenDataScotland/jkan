@@ -34,12 +34,12 @@ notes: "<div><font size='4'><b><u>Dundee Waterfront \u2013 Walking and Cycling C
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a><br\
   \ /></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-waterfront-walking-and-cycling-counts-june-2022-snapshot
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/4e66e5e396704e56892215aeea4f9732
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::dundee-waterfront-walking-and-cycling-counts-june-2022-snapshot
+  url: https://data.dundeecity.gov.uk/datasets/4e66e5e396704e56892215aeea4f9732
 schema: default
 title: Dundee Waterfront Walking and Cycling Counts June 2022 Snapshot
 ---

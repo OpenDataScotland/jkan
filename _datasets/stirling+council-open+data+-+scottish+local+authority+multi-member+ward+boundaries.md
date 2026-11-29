@@ -4,7 +4,7 @@ category:
 - Elections / Politics
 - Planning and Development
 date_created: '2022-06-04'
-date_updated: '2026-02-07'
+date_updated: '2024-07-11'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div><b>This dataset is published as Open Data</b></div>\n<div><br /></div>\n\
@@ -25,15 +25,15 @@ notes: "<div><b>This dataset is published as Open Data</b></div>\n<div><br /></d
   \ taken place.</div></div>\n<div><br /></div>\n<div><br /></div>\n<div>Source:\_\
   https://www.spatialdata.gov.scot/ and OS Boundaries dataset.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-scottish-local-authority-multi-member-ward-boundaries
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/ab957718414244c3a8ba972bf28f0e53_1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::open-data-scottish-local-authority-multi-member-ward-boundaries
+  url: https://data-stirling-council.hub.arcgis.com/datasets/ab957718414244c3a8ba972bf28f0e53_1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/All_Scotland_wards_4th/FeatureServer/1
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/All_Scotland_wards_4th/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ab957718414244c3a8ba972bf28f0e53/csv?layers=1

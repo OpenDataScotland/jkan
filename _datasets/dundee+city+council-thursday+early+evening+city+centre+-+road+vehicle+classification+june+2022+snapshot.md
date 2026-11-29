@@ -39,12 +39,12 @@ notes: "<div><font size='4'><b><u>Thursday Early Evening City Centre - Road Vehi
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a><br\
   \ /></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::thursday-early-evening-city-centre-road-vehicle-classification-june-2022-snapshot
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/5f6cb3881c934fa2a8d859b7aef3c130
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::thursday-early-evening-city-centre-road-vehicle-classification-june-2022-snapshot
+  url: https://data.dundeecity.gov.uk/datasets/5f6cb3881c934fa2a8d859b7aef3c130
 schema: default
 title: Thursday Early Evening City Centre - Road Vehicle Classification June 2022
   Snapshot

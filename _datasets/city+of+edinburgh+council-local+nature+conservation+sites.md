@@ -2,17 +2,17 @@
 category:
 - Uncategorised
 date_created: '2022-02-01'
-date_updated: '2026-11-20'
+date_updated: '2026-02-13'
 license: No licence
 maintainer: City of Edinburgh Council
-notes: ''
+notes: <p>{{description}}</p>
 organization: City of Edinburgh Council
-original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::local-nature-conservation-sites
+original_dataset_link: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/e7554df993b44b3497b7e888c5776f77_57
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/cityofedinburgh::local-nature-conservation-sites
+  url: https://city-of-edinburgh-council-open-spatial-data-cityofedinburgh.hub.arcgis.com/datasets/e7554df993b44b3497b7e888c5776f77_57
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://edinburghcouncilmaps.info/arcgis/rest/services/Misc/INSPIRE/MapServer/57

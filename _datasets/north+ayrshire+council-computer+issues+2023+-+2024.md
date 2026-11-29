@@ -10,12 +10,12 @@ notes: "<div>Statistics representing computer issues within North Ayrshire libra
   \ between 2023 and 2024.</div>\n<div>These have been published to North Ayrshire\
   \ Council's Open Data Portal and are available to download.\_</div>"
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/documents/north-ayrshire::computer-issues-2023-2024
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/documents/625534cf274c4b5196a7ea0041f9e8d1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/documents/north-ayrshire::computer-issues-2023-2024
+  url: https://maps-north-ayrshire.opendata.arcgis.com/documents/625534cf274c4b5196a7ea0041f9e8d1
 schema: default
 title: Computer Issues 2023 - 2024
 ---

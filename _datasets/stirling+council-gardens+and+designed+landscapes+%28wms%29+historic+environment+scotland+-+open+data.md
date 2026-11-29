@@ -52,12 +52,12 @@ notes: '<p><span style=''color:#000000; font-family:Arial; font-size:18px;''>Thi
   legislation that affords protection to Inventory gardens and designed landscapes.
   However, Inventory status is a material consideration in the planning system.</span></p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::gardens-and-designed-landscapes-wms-historic-environment-scotland-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/b5c3344755e047c2b537e2ab3b6b1f3b
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::gardens-and-designed-landscapes-wms-historic-environment-scotland-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/b5c3344755e047c2b537e2ab3b6b1f3b
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://inspire.hes.scot/arcgis/services/HES/Gardens_and_Designed_Landscapes/MapServer/WMSServer

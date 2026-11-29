@@ -22,12 +22,12 @@ notes: '<div>The profile of Perth and Kinross labour market brings together data
   <div>Data sets can be queried and downloaded and used as per the Open Government
   Licence.</div>'
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/documents/perth-kinross::labour-market-profile-perth-and-kinross
+original_dataset_link: https://data.pkc.gov.uk/documents/b004d99bd4584652b2377ca385a74424
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/documents/perth-kinross::labour-market-profile-perth-and-kinross
+  url: https://data.pkc.gov.uk/documents/b004d99bd4584652b2377ca385a74424
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.nomisweb.co.uk/reports/lmp/la/1946157428/report.aspx

@@ -3,7 +3,7 @@ category:
 - Council and Government
 - Planning and Development
 date_created: '2022-04-24'
-date_updated: '2024-07-29'
+date_updated: '2025-03-31'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><b>This dataset is published as Open Data.</b></div>
@@ -12,15 +12,15 @@ notes: '<div><b>This dataset is published as Open Data.</b></div>
 
   <div>Historic burgh boundaries.</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::former-burgh-boundaries-stirling-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/af328cf87ce94dcfa9f18eacb63b2633_9
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::former-burgh-boundaries-stirling-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/af328cf87ce94dcfa9f18eacb63b2633_9
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Boundaries_Former_Burgh_Boundary/FeatureServer/9
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Boundaries_Former_Burgh_Boundary/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/af328cf87ce94dcfa9f18eacb63b2633/csv?layers=9

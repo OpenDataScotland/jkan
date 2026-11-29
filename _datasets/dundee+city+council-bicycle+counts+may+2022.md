@@ -31,12 +31,12 @@ notes: "<div><b><u><font size='4'>Bicycle Count</font></u></b></div>\n<div>This 
   \ website and can be accessed using the following link:</div>\n<div><a href='https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-systemhttps://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system'\
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::bicycle-counts-may-2022
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/a363235a11a247d69f2a3817ad7a38f5
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::bicycle-counts-may-2022
+  url: https://data.dundeecity.gov.uk/datasets/a363235a11a247d69f2a3817ad7a38f5
 schema: default
 title: Bicycle Counts May 2022
 ---

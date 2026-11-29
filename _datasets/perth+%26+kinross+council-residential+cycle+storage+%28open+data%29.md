@@ -8,15 +8,15 @@ maintainer: Perth & Kinross Council
 notes: <div style='text-align:Left;font-size:12pt'><p style='font-size:16ptmargin:0
   0 0 0;'><span><span>Secure bicycle storage for local residents</span></span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::residential-cycle-storage-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/c09e0875a3de4feb876455aae31c7a70_69
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::residential-cycle-storage-open-data
+  url: https://data.pkc.gov.uk/datasets/c09e0875a3de4feb876455aae31c7a70_69
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Residential_Cycle_Storage/FeatureServer/69
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Residential_Cycle_Storage/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/c09e0875a3de4feb876455aae31c7a70/csv?layers=69

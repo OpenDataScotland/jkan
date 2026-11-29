@@ -34,12 +34,12 @@ notes: "<div><font size='4'><b><u>Taxi Rank People and Cars Count</u></b></font>
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a><br\
   \ /></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::taxi-rank-people-and-cars-count-june-2022-snapshot
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/693614564175496eb36144e15d40b202
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::taxi-rank-people-and-cars-count-june-2022-snapshot
+  url: https://data.dundeecity.gov.uk/datasets/693614564175496eb36144e15d40b202
 schema: default
 title: Taxi Rank People and Cars Count June 2022 Snapshot
 ---

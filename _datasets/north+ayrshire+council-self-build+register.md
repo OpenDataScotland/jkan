@@ -63,27 +63,15 @@ notes: '<p style=''background-color:rgb(255, 255, 255); box-sizing:border-box; c
   in the right locations. With an aim to provide choice across tenures that meet the
   diverse housing needs of people and communities.</p>'
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::self-build-register
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/maps/e77bba83963a472d804929c498ce97d9_45
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::self-build-register
+  url: https://maps-north-ayrshire.opendata.arcgis.com/maps/e77bba83963a472d804929c498ce97d9_45
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal/FeatureServer/45
-- format: CSV
-  name: CSV
-  url: https://maps-north-ayrshire.opendata.arcgis.com/api/download/v1/items/e77bba83963a472d804929c498ce97d9/csv?layers=45
-- format: ZIP
-  name: Shapefile
-  url: https://maps-north-ayrshire.opendata.arcgis.com/api/download/v1/items/e77bba83963a472d804929c498ce97d9/shapefile?layers=45
-- format: GEOJSON
-  name: GeoJSON
-  url: https://maps-north-ayrshire.opendata.arcgis.com/api/download/v1/items/e77bba83963a472d804929c498ce97d9/geojson?layers=45
-- format: KML
-  name: KML
-  url: https://maps-north-ayrshire.opendata.arcgis.com/api/download/v1/items/e77bba83963a472d804929c498ce97d9/kml?layers=45
 schema: default
 title: Self-Build Register
 ---

@@ -2,7 +2,7 @@
 category:
 - Transportation
 date_created: '2024-07-27'
-date_updated: '2024-07-27'
+date_updated: '2026-09-19'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div><b>This dataset is published as Open Data</b></div>\n<div><br /></div>\n\
@@ -25,15 +25,15 @@ notes: "<div><b>This dataset is published as Open Data</b></div>\n<div><br /></d
   \ information about USRNs which you can visualise with a location.</li></ul></div>\n\
   <div><br /></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::ordnance-survey-open-usrn-for-stirling-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/1feeba6f00f94efbb49db65e712a6fb4_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::ordnance-survey-open-usrn-for-stirling-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/1feeba6f00f94efbb49db65e712a6fb4_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_ordnance_survey_open_usrn_stirling/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/open_data_ordnance_survey_open_usrn_stirling/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/1feeba6f00f94efbb49db65e712a6fb4/csv?layers=0

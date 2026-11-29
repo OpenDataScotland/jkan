@@ -24,12 +24,12 @@ notes: '<div><b>This dataset is published as Open Data</b></div>
 
   <div>https://inspire.hes.scot/arcgis/services/HES/Battlefields_Inventory_Boundary/MapServer/WMSServer?service=WMS</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::battlefields-web-map-service-historic-environment-scotland-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/51c2b3353c3c4bd48014ac9f4fbeca3f
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::battlefields-web-map-service-historic-environment-scotland-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/51c2b3353c3c4bd48014ac9f4fbeca3f
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://inspire.hes.scot/arcgis/services/HES/Battlefields_Inventory_Boundary/MapServer/WMSServer?version=1.3.0

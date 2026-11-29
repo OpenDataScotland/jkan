@@ -32,15 +32,15 @@ notes: "<div><b>City Centre collections, only. Please refer to our other dataset
   \ REFUSE, GLASS, ORGANICS, PLASTICS, and PAPER</b></div><ul><li>DAY : Collection\
   \ day</li><li>WEEK : Collection week</li></ul><div><br /></div></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::waste-collections-city-centre-march-2025-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/78535e97f00a4308ba3f7fc324c283a1_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::waste-collections-city-centre-march-2025-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/78535e97f00a4308ba3f7fc324c283a1_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/waste_collections_2025_city_centre_open_data/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/waste_collections_2025_city_centre_open_data/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/78535e97f00a4308ba3f7fc324c283a1/csv?layers=0

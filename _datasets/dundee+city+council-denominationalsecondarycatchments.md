@@ -4,7 +4,7 @@ category:
 - Education
 - Planning and Development
 date_created: '2024-11-01'
-date_updated: '2026-11-20'
+date_updated: '2026-11-29'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: "<div><b><font size='4'>WARNING<br /></font></b><div><span style='background-color:rgb(255,\
@@ -75,12 +75,12 @@ notes: "<div><b><font size='4'>WARNING<br /></font></b><div><span style='backgro
   \ a live integration in Firmstep/Granicus.</li></ul></div><div></div></div><p><br\
   \ /></p></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::denominationalsecondarycatchments
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/ae3e2864981c4e268bfe37b641321e6c_4
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::denominationalsecondarycatchments
+  url: https://data.dundeecity.gov.uk/datasets/ae3e2864981c4e268bfe37b641321e6c_4
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://services.arcgis.com/GlZ1P6ksdiXNYhvC/arcgis/rest/services/SchoolsAndCatchments/FeatureServer/4

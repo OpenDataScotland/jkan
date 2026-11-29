@@ -26,42 +26,15 @@ notes: "<p>The National Records of Scotland publish Registered Marriages annuall
   \ in the relevant chapters of Scotland's Population - the Registrar General's Annual\
   \ Review of Demographic Trends.</div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::national-records-of-scotland-marriages-2000-onwards-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/24e0750384594688aea5a9340c8fff58_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::national-records-of-scotland-marriages-2000-onwards-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/24e0750384594688aea5a9340c8fff58_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/nrs_marriages_2000_onwards/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/24e0750384594688aea5a9340c8fff58/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/24e0750384594688aea5a9340c8fff58/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/24e0750384594688aea5a9340c8fff58/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/24e0750384594688aea5a9340c8fff58/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/24e0750384594688aea5a9340c8fff58/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/24e0750384594688aea5a9340c8fff58/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/24e0750384594688aea5a9340c8fff58/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/24e0750384594688aea5a9340c8fff58/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/24e0750384594688aea5a9340c8fff58/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/nrs_marriages_2000_onwards/FeatureServer
 schema: default
 title: National records of scotland marriages 2000 onwards - open data
 ---

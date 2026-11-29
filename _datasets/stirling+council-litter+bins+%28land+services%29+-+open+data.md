@@ -6,7 +6,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2025-09-07'
-date_updated: '2026-10-09'
+date_updated: '2025-09-07'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<p>This dataset shows the locations of litter bins managed by Stirling Council''s
@@ -23,15 +23,15 @@ notes: '<p>This dataset shows the locations of litter bins managed by Stirling C
   under review, therefore, inaccuracies may exist regarding presecence, location,
   and type of bin.</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::litter-bins-land-services-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/deaee7553412440aa5cff4f9985ccb64_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::litter-bins-land-services-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/deaee7553412440aa5cff4f9985ccb64_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/land_services_litter_bins_view/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/land_services_litter_bins_view/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/deaee7553412440aa5cff4f9985ccb64/csv?layers=0

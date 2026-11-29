@@ -3,21 +3,21 @@ category:
 - Council and Government
 - Transportation
 date_created: '2022-04-24'
-date_updated: '2023-04-02'
+date_updated: '2025-03-31'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<p>sustainable\_transportation - cycle paths<div><br /></div><div>this data\
   \ requires verification</div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::cycle-paths-stirling-council-sustainable-transport-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/14653e58f6834f54b6a1e436f9427af1_1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::cycle-paths-stirling-council-sustainable-transport-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/14653e58f6834f54b6a1e436f9427af1_1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Transportation_Cycle_Paths_Current/FeatureServer/1
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Transportation_Cycle_Paths_Current/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/14653e58f6834f54b6a1e436f9427af1/csv?layers=1

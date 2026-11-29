@@ -29,15 +29,15 @@ notes: '<p>There are 36 car parks within the Stirling Council area. These car pa
 
   <p><br />https://www.stirling.gov.uk/roads-transport-and-parking/parking-and-permits/parking-in-stirling/</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-council-car-parks-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/33ee4caf3dfa44c7b627fd2336bac944_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-council-car-parks-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/33ee4caf3dfa44c7b627fd2336bac944_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/sc_car_parks/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/sc_car_parks/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/33ee4caf3dfa44c7b627fd2336bac944/csv?layers=0

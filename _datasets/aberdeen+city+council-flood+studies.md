@@ -2,7 +2,7 @@
 category:
 - Uncategorised
 date_created: '2025-11-11'
-date_updated: '2025-11-20'
+date_updated: '2025-11-21'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Aberdeen City Council
 notes: '<div style=''text-align:Left;''><div><div><p style=''margin:0 0 0 0;''><span>Flood
@@ -15,15 +15,15 @@ notes: '<div style=''text-align:Left;''><div><div><p style=''margin:0 0 0 0;''><
 
   </p>'
 organization: Aberdeen City Council
-original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::flood-studies
+original_dataset_link: https://spatialdata-accabdn.opendata.arcgis.com/datasets/de019942ffda4f5e8adc3364d8ff270b_23
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/accabdn::flood-studies
+  url: https://spatialdata-accabdn.opendata.arcgis.com/datasets/de019942ffda4f5e8adc3364d8ff270b_23
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Flood_Studies/FeatureServer/23
+  url: https://services5.arcgis.com/0sktPVp3t1LvXc9z/arcgis/rest/services/Flood_Studies/FeatureServer
 - format: CSV
   name: CSV
   url: https://spatialdata-accabdn.opendata.arcgis.com/api/download/v1/items/de019942ffda4f5e8adc3364d8ff270b/csv?layers=23

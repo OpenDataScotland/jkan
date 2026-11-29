@@ -25,12 +25,12 @@ notes: '<div><b>This dataset is published as Open Data</b></div>
   <div>https://inspire.hes.scot/arcgis/services/HES/HES_Designations/MapServer/WFSServer?request=GetCapabilities&amp;service=WFS<br
   /></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::open-data-historic-environment-scotland-battlefields-wfs
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/fae5b80578004f76a2f66ac844fba7b1
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::open-data-historic-environment-scotland-battlefields-wfs
+  url: https://data-stirling-council.hub.arcgis.com/maps/fae5b80578004f76a2f66ac844fba7b1
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://inspire.hes.scot/arcgis/services/HES/HES_Designations/MapServer/WFSServer

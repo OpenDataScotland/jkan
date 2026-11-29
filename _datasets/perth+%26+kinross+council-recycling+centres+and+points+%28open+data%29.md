@@ -9,15 +9,15 @@ maintainer: Perth & Kinross Council
 notes: <div style='text-align:Left;font-size:12pt'><p><span>Location of Council recycling
   facilities in PKC</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::recycling-centres-and-points-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/8e321cc321104d108679de7d19a43a65_29
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::recycling-centres-and-points-open-data
+  url: https://data.pkc.gov.uk/datasets/8e321cc321104d108679de7d19a43a65_29
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Recycling_Centres_and_Points_open_data/FeatureServer/29
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Recycling_Centres_and_Points_open_data/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/8e321cc321104d108679de7d19a43a65/csv?layers=29

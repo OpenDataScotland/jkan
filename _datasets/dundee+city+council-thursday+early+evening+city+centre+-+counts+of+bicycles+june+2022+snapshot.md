@@ -38,12 +38,12 @@ notes: "<div><font size='4'><b><u>Thursday Early Evening City Centre - Counts of
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a><br\
   \ /></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::thursday-early-evening-city-centre-counts-of-bicycles-june-2022-snapshot
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/4ebc25d5250d48a29503113f7c6257ec
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::thursday-early-evening-city-centre-counts-of-bicycles-june-2022-snapshot
+  url: https://data.dundeecity.gov.uk/datasets/4ebc25d5250d48a29503113f7c6257ec
 schema: default
 title: Thursday Early Evening City Centre - Counts of Bicycles June 2022 Snapshot
 ---

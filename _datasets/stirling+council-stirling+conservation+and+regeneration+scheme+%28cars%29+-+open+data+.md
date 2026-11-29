@@ -9,7 +9,7 @@ category:
 - Sport and Leisure
 - Transportation
 date_created: '2024-11-07'
-date_updated: '2025-07-16'
+date_updated: '2026-07-24'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<p>This dataset shows the area of coverage, as part of the building grant\
@@ -24,15 +24,15 @@ notes: "<p>This dataset shows the area of coverage, as part of the building gran
   s built and cultural heritage.</li><li>Provide opportunities for local contractors\
   \ to improve and upskill in traditional building skills and methods.</li></ul></div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-conservation-and-regeneration-scheme-cars-open-data-
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/5169b40a899a4767b2c0e5bf4534cb4a_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-conservation-and-regeneration-scheme-cars-open-data-
+  url: https://data-stirling-council.hub.arcgis.com/datasets/5169b40a899a4767b2c0e5bf4534cb4a_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/CARS_Focus_Area/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/CARS_Focus_Area/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/5169b40a899a4767b2c0e5bf4534cb4a/csv?layers=0

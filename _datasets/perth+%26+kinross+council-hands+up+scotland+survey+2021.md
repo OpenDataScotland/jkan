@@ -17,12 +17,12 @@ notes: "<div>The project is funded by Transport Scotland and is a joint survey b
   \ /></div>\n<div>The most recent results, published on 24th June 2021 in the 2020\
   \ Annual Report, provide a valuable snapshot of school travel in Scotland.</div>"
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::hands-up-scotland-survey-2021
+original_dataset_link: https://data.pkc.gov.uk/datasets/5322f3d38ae74e43aab47493714e7b7c
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::hands-up-scotland-survey-2021
+  url: https://data.pkc.gov.uk/datasets/5322f3d38ae74e43aab47493714e7b7c
 schema: default
 title: Hands Up Scotland Survey 2021
 ---

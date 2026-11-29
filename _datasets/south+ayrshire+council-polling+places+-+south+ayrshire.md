@@ -5,7 +5,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2017-01-27'
-date_updated: '2024-06-12'
+date_updated: '2026-11-26'
 license: 'Custom licence: Open'
 maintainer: South Ayrshire Council
 notes: "<p>A Polling District is a geographical subdivision of an electoral area such\
@@ -36,8 +36,8 @@ organization: South Ayrshire Council
 original_dataset_link: https://data.spatialhub.scot/dataset/polling_places-sa
 records: null
 resources:
-- format: No file type
-  name: Polling_Places
+- format: WFS
+  name: Polling Places 2026
   url: https://gisext.south-ayrshire.gov.uk/server/services/Inspire/OpenData/MapServer/WFSServer?request=GetCapabilities&service=WFS
 schema: default
 title: Polling Places - South Ayrshire

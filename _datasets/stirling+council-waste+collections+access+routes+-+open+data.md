@@ -31,15 +31,15 @@ notes: '<div style=''background-color:#FFFFFF; border-radius:12px; border:0 soli
   font-size:16px; line-height:1.25; margin:0 0 14px;''><strong>Data Included</strong></div><ul><li>Street
   name</li><li>Postcode</li></ul></div></div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::waste-collections-access-routes-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/9ce6b8e06f334db79aa8b5a1c07076de_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::waste-collections-access-routes-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/9ce6b8e06f334db79aa8b5a1c07076de_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/waste_collections_access_routes/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/waste_collections_access_routes/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/9ce6b8e06f334db79aa8b5a1c07076de/csv?layers=0

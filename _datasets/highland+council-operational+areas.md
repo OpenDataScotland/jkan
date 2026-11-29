@@ -2,7 +2,7 @@
 category:
 - Council and Government
 date_created: '2019-11-18'
-date_updated: '2022-01-07'
+date_updated: '2025-07-18'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Highland Council
 notes: "<p>The Highland Council Operational Areas (from 2007).<div><br /></div><div>Gemini\
@@ -18,7 +18,7 @@ resources:
   url: https://map-highland.opendata.arcgis.com/datasets/d31e35a0f7464253aedb3f5557e8e4f2_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/OperationalAreas/FeatureServer/0
+  url: https://services1.arcgis.com/MfbPb778y5QTu2Wv/arcgis/rest/services/OperationalAreas/FeatureServer
 - format: CSV
   name: CSV
   url: https://map-highland.opendata.arcgis.com/api/download/v1/items/d31e35a0f7464253aedb3f5557e8e4f2/csv?layers=0

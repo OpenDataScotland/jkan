@@ -8,12 +8,12 @@ maintainer: North Ayrshire Council
 notes: <p>Location of Secondary Schools within North Ayrshire, both non-denominational
   and Roman Catholic</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::secondary-schools
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/0c9731b633784e2c893492f9aa60acfe_6
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::secondary-schools
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/0c9731b633784e2c893492f9aa60acfe_6
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal/MapServer/6

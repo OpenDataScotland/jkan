@@ -9,12 +9,12 @@ maintainer: North Ayrshire Council
 notes: <p>Adopted Core Paths within North Ayrshire as defined in the Core Path Plan
   and Adopted Local Development Plan 2</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-adopted-core-paths
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/bf0465fdaf5b4265a92e1937a242b0c2_18
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-adopted-core-paths
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/bf0465fdaf5b4265a92e1937a242b0c2_18
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/18

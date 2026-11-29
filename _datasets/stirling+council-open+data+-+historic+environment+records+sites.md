@@ -45,12 +45,12 @@ notes: "<div><b>This dataset is published as Open Data on Stirling Council's Ope
   \ Known Site Extents and Areas of Archaeological Interest) - Historic Environment\
   \ Events (also known as interventions)</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::open-data-historic-environment-records-sites-1
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/f47c019164b64e7da2193fc4ce28b3e2
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/stirling-council::open-data-historic-environment-records-sites-1
+  url: https://data-stirling-council.hub.arcgis.com/maps/f47c019164b64e7da2193fc4ce28b3e2
 schema: default
 title: Open data - historic environment records sites
 ---

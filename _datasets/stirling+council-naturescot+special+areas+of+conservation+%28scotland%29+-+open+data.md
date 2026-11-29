@@ -2,7 +2,7 @@
 category:
 - Law and Licensing
 date_created: '2024-07-08'
-date_updated: '2025-12-10'
+date_updated: '2026-07-26'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: <div style='text-align:Left; font-size:12pt;'><p><b>This dataset references
@@ -15,12 +15,12 @@ notes: <div style='text-align:Left; font-size:12pt;'><p><b>This dataset referenc
   1994 (as amended). Possible Special Areas of Conservation (pSAC) At Consultation
   stage may be subject to change prior to submission.</span></p></div>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::naturescot-special-areas-of-conservation-scotland-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/5bff9b269cba4f599d031dedf6d3769a_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::naturescot-special-areas-of-conservation-scotland-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/5bff9b269cba4f599d031dedf6d3769a_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://services1.arcgis.com/LM9GyVFsughzHdbO/arcgis/rest/services/Special_Areas_of_Conservation/FeatureServer/0

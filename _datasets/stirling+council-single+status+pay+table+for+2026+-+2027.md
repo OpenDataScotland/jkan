@@ -8,12 +8,12 @@ maintainer: Stirling Council
 notes: <p>This pdf document provides a detailed view of Stirling Council's pay structure
   by grade for the year 2026 - 2027</p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/documents/stirling-council::single-status-pay-table-for-2026-2027
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/documents/b666ccb944b54a408749a671dd115f56
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/documents/stirling-council::single-status-pay-table-for-2026-2027
+  url: https://data-stirling-council.hub.arcgis.com/documents/b666ccb944b54a408749a671dd115f56
 schema: default
 title: Single Status Pay Table for 2026 - 2027
 ---

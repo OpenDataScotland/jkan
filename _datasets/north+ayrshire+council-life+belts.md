@@ -8,12 +8,12 @@ maintainer: North Ayrshire Council
 notes: <p>Location of life belts maintained by the North Ayrshire Council Streetscene
   team</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::life-belts
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/5353ff3606f44b639d0c98646fc6b186_7
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::life-belts
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/5353ff3606f44b639d0c98646fc6b186_7
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/7

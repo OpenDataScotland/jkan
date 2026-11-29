@@ -5,7 +5,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2024-06-15'
-date_updated: '2025-03-22'
+date_updated: '2025-03-28'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div>The Listed Building Dataset comprises the statutory addresses and supplementary\
@@ -27,15 +27,15 @@ notes: "<div>The Listed Building Dataset comprises the statutory addresses and s
   \ constructed or moderately altered; and simple traditional buildings which group\
   \ well with others in Categories A and B.</li></ul></div></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::listed-buildings-stirling-historic-environment-scotland-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/0af4b48aa0cd4898b228ad4515ef4af7_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::listed-buildings-stirling-historic-environment-scotland-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/0af4b48aa0cd4898b228ad4515ef4af7_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/historic_environment_scotland_listed_buildings_stirling/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/historic_environment_scotland_listed_buildings_stirling/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/0af4b48aa0cd4898b228ad4515ef4af7/csv?layers=0

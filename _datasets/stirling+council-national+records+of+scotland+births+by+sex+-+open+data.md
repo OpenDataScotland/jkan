@@ -27,42 +27,15 @@ notes: "<p>The National Records of Scotland publish Births by Sex annually and t
   \ in the relevant chapters of Scotland's Population - the Registrar General's Annual\
   \ Review of Demographic Trends.</div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::national-records-of-scotland-births-by-sex-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/7641ec32a4ac47488d1be524409d4b55_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::national-records-of-scotland-births-by-sex-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/7641ec32a4ac47488d1be524409d4b55_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/nrs_births_by_sex/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/7641ec32a4ac47488d1be524409d4b55/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/7641ec32a4ac47488d1be524409d4b55/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/7641ec32a4ac47488d1be524409d4b55/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/7641ec32a4ac47488d1be524409d4b55/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/7641ec32a4ac47488d1be524409d4b55/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/7641ec32a4ac47488d1be524409d4b55/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/7641ec32a4ac47488d1be524409d4b55/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/7641ec32a4ac47488d1be524409d4b55/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/7641ec32a4ac47488d1be524409d4b55/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/nrs_births_by_sex/FeatureServer
 schema: default
 title: National records of scotland births by sex - open data
 ---

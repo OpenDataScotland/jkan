@@ -15,12 +15,12 @@ notes: "<div>Household estimates by data zone are estimates of the number and pe
   \ (data zone).\_</div>\n<div>This data extract comes from the National Records of\
   \ Scotland (NRS) web pages and is covered by Crown Copyright. https://www.nrscotland.gov.uk/copyright-and-disclaimer</div>"
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::houshold-estimates-by-datazone-pkc
+original_dataset_link: https://data.pkc.gov.uk/datasets/be132f71d5ff49a097d457a1d2a31c30
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::houshold-estimates-by-datazone-pkc
+  url: https://data.pkc.gov.uk/datasets/be132f71d5ff49a097d457a1d2a31c30
 schema: default
 title: Houshold Estimates By Datazone PKC
 ---

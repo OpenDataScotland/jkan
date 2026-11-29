@@ -13,42 +13,15 @@ notes: <p>Within the city centre there are a number of sensors that have been pl
   A percentage change value has also been calculated between the reported days for
   each location.</div></div></p>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-city-centre-bike-traffic-by-day-and-location-2025-open-data-1
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/d860ff2e280741a2838de31029bd9320_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::stirling-city-centre-bike-traffic-by-day-and-location-2025-open-data-1
+  url: https://data-stirling-council.hub.arcgis.com/maps/d860ff2e280741a2838de31029bd9320_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_city_centre_bike_traffic_2025/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d860ff2e280741a2838de31029bd9320/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d860ff2e280741a2838de31029bd9320/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d860ff2e280741a2838de31029bd9320/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d860ff2e280741a2838de31029bd9320/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d860ff2e280741a2838de31029bd9320/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d860ff2e280741a2838de31029bd9320/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d860ff2e280741a2838de31029bd9320/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d860ff2e280741a2838de31029bd9320/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/d860ff2e280741a2838de31029bd9320/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_city_centre_bike_traffic_2025/FeatureServer
 schema: default
 title: Stirling city centre bike traffic by day and location 2025 - open data
 ---

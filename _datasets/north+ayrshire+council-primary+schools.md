@@ -8,12 +8,12 @@ maintainer: North Ayrshire Council
 notes: <p>Location of Primary Schools within North Ayrshire, both non-denominational
   and Roman Catholic</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::primary-schools
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/f8b041e65fef4fd2ba5c5dda2226b263_5
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::primary-schools
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/f8b041e65fef4fd2ba5c5dda2226b263_5
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal/MapServer/5

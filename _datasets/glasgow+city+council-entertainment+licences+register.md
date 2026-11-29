@@ -12,12 +12,12 @@ notes: <p style='margin-top:0px; margin-bottom:0.75rem; max-width:100%; font-fam
   our Public Registers for information on Public Entertainment Licences and Indoor
   Sports Premises.</span><div><br /></div></p>
 organization: Glasgow City Council
-original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::entertainment-licences-register
+original_dataset_link: https://open-data-design-glasgowgis.hub.arcgis.com/documents/d80e58a5d7084429ac18841e4edc6145
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/GlasgowGIS::entertainment-licences-register
+  url: https://open-data-design-glasgowgis.hub.arcgis.com/documents/d80e58a5d7084429ac18841e4edc6145
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://glasgow.gov.uk/article/6325/Entertainment-Licences-Register

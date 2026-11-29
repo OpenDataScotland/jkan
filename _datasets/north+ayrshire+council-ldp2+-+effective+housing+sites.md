@@ -10,12 +10,12 @@ maintainer: North Ayrshire Council
 notes: <p>Boundaries of Effective Housing Sites within North Ayrshire as set out in
   the Adopted Local Development Plan 2</p>
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-effective-housing-sites
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/bc8468637be64069b1b0b5ea71dc46bd_68
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::ldp2-effective-housing-sites
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/bc8468637be64069b1b0b5ea71dc46bd_68
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/68

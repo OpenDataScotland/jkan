@@ -8,15 +8,15 @@ maintainer: Perth & Kinross Council
 notes: <div style='text-align:Left;font-size:12pt'><p><span>Location of Street lights
   in PKC</span><span>. Updated quarterly from WDM</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::street-lighting-1
+original_dataset_link: https://data.pkc.gov.uk/datasets/fb92ae2c48cd440cb58ab3f7430d9627_27
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::street-lighting-1
+  url: https://data.pkc.gov.uk/datasets/fb92ae2c48cd440cb58ab3f7430d9627_27
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Street_Lighting/FeatureServer/27
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Street_Lighting/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/fb92ae2c48cd440cb58ab3f7430d9627/csv?layers=27

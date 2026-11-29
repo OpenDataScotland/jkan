@@ -28,15 +28,15 @@ notes: '<h4 style=''font-weight:400; margin:0.375rem 0px 0.75rem; font-size:1.41
   polygons and data including 1st floor and 2010 (historic). To be used as a bases
   of updating on the platform with this years survey.</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::retail-audit-2023-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/ce98d208695b431b9962f3e5f8331375_8
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::retail-audit-2023-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/ce98d208695b431b9962f3e5f8331375_8
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Retail_ALL_2023_03/FeatureServer/8
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Retail_ALL_2023_03/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ce98d208695b431b9962f3e5f8331375/csv?layers=8

@@ -8,7 +8,7 @@ category:
 - Sport and Leisure
 - Transportation
 date_created: '2024-07-06'
-date_updated: '2024-07-06'
+date_updated: '2025-03-31'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: "<div><b>This dataset is published as Open Data</b></div>\n<div><br /></div>\n\
@@ -28,15 +28,15 @@ notes: "<div><b>This dataset is published as Open Data</b></div>\n<div><br /></d
   \ for rolling out this national standardised grading system information, which is\
   \ set out at https://www.pathsforall.org.uk/resources/resource/the-path-managers-guide-to-grading</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::core-paths-stirling-council-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/5a9767afbe2e48ca8598230c35aba838_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::core-paths-stirling-council-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/5a9767afbe2e48ca8598230c35aba838_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/core_paths/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/core_paths/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/5a9767afbe2e48ca8598230c35aba838/csv?layers=0

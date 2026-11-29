@@ -14,15 +14,15 @@ notes: <div style='text-align:Left;font-size:12pt'><p><span>The location of Publ
   team and linked to CAG by UPRN.</span></p><p><span>Waste Team inform when an update
   is required.</span></p></div>
 organization: Perth & Kinross Council
-original_dataset_link: https://data.pkc.gov.uk/datasets/perth-kinross::public-toilets-and-comfort-schemes-open-data
+original_dataset_link: https://data.pkc.gov.uk/datasets/ed05361981ae4d8db41ab3bb84cee386_53
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.pkc.gov.uk/datasets/perth-kinross::public-toilets-and-comfort-schemes-open-data
+  url: https://data.pkc.gov.uk/datasets/ed05361981ae4d8db41ab3bb84cee386_53
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Public_Toilets___Comfort_Schemes/FeatureServer/53
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Public_Toilets___Comfort_Schemes/FeatureServer
 - format: CSV
   name: CSV
   url: https://data.pkc.gov.uk/api/download/v1/items/ed05361981ae4d8db41ab3bb84cee386/csv?layers=53

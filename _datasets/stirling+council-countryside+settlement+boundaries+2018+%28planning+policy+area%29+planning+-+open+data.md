@@ -33,15 +33,15 @@ notes: "<div>A Countryside Policy Boundary (CPB) is a planning designation used 
   \ the Green Belt is a national designation aimed at preventing urban expansion over\
   \ a much wider area.</li></ul></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::countryside-settlement-boundaries-2018-planning-policy-area-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/a3da1c0f6a6f4464bb3df904919f479e_48
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::countryside-settlement-boundaries-2018-planning-policy-area-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/a3da1c0f6a6f4464bb3df904919f479e_48
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Countryside_Policy_Boundary_Inverse_LDP2018/FeatureServer/48
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Countryside_Policy_Boundary_Inverse_LDP2018/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/a3da1c0f6a6f4464bb3df904919f479e/csv?layers=48

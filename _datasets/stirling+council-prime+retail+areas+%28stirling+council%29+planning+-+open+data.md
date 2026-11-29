@@ -5,7 +5,7 @@ category:
 - Planning and Development
 - Transportation
 date_created: '2024-07-17'
-date_updated: '2024-07-17'
+date_updated: '2025-03-30'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div><b>This dataset is published as Open Data.</b><div><b>This dataset was
@@ -19,15 +19,15 @@ notes: '<div><b>This dataset is published as Open Data.</b><div><b>This dataset 
   the local economy and offer diverse shopping and dining experiences for residents
   and visitors.</p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::prime-retail-areas-stirling-council-planning-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/f889c8ef91f94897ac55b61998f88ac5_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::prime-retail-areas-stirling-council-planning-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/f889c8ef91f94897ac55b61998f88ac5_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_prime_retail_area/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/planning_prime_retail_area/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/f889c8ef91f94897ac55b61998f88ac5/csv?layers=0

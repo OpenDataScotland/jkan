@@ -5,7 +5,7 @@ category:
 - Parks / Recreation
 - Sport and Leisure
 date_created: '2024-07-08'
-date_updated: '2026-10-01'
+date_updated: '2025-03-30'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: <div style='text-align:Left; font-size:12pt;'><div><div><p style='margin-top:0px;
@@ -29,12 +29,12 @@ notes: <div style='text-align:Left; font-size:12pt;'><div><div><p style='margin-
   forward, and all new SSSI designations are now made, under the Nature Conservation
   (Scotland) Act 2004.</span></p></div></div></div>
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::sites-of-special-scientific-interest-scotland-naturescot-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/691c77f80c2a4abe8d31ea8a61ef3d0e_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::sites-of-special-scientific-interest-scotland-naturescot-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/691c77f80c2a4abe8d31ea8a61ef3d0e_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Sites_of_Special_Scientific_Interest/FeatureServer/0

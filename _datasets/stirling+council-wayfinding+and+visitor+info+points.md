@@ -7,15 +7,15 @@ license: No licence
 maintainer: Stirling Council
 notes: ''
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::wayfinding-and-visitor-info-points
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/ccf0ba9d8a1548d2abadc45ad925905a_95
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::wayfinding-and-visitor-info-points
+  url: https://data-stirling-council.hub.arcgis.com/datasets/ccf0ba9d8a1548d2abadc45ad925905a_95
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Wayfinding_and_Visitor_Info_Points/FeatureServer/95
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Wayfinding_and_Visitor_Info_Points/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/ccf0ba9d8a1548d2abadc45ad925905a/csv?layers=95

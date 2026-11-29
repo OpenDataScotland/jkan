@@ -6,7 +6,7 @@ category:
 - Planning and Development
 - Transportation
 date_created: '2024-10-02'
-date_updated: '2026-10-14'
+date_updated: '2026-10-08'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div>This dataset is published as Open Data and represents Stirling Council''s
@@ -36,15 +36,15 @@ notes: '<div>This dataset is published as Open Data and represents Stirling Coun
 
   <div>&nbsp;</div>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::winter-maintenance-carriageway-gritting-routes-public
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/e9c7ce09897c4fbbb1efc4f46c6834f7_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::winter-maintenance-carriageway-gritting-routes-public
+  url: https://data-stirling-council.hub.arcgis.com/datasets/e9c7ce09897c4fbbb1efc4f46c6834f7_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Winter_Maintenance_Carriageway_Gritting_Routes_2024_Public/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/Winter_Maintenance_Carriageway_Gritting_Routes_2024_Public/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/e9c7ce09897c4fbbb1efc4f46c6834f7/csv?layers=0

@@ -32,12 +32,12 @@ notes: "<p><span style='margin:0px; padding:0px; color:rgb(0, 0, 0); font-size:1
   \ color:rgb(0, 0, 0); font-size:10.5pt; font-family:&quot;Avenir Next&quot;, &quot;Avenir\
   \ Next_MSFontService&quot;, sans-serif;'>\_</span></p>"
 organization: North Ayrshire Council
-original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::traffic-sensitive-roads
+original_dataset_link: https://maps-north-ayrshire.opendata.arcgis.com/datasets/df1565da63aa4de092561c3264cde033_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/north-ayrshire::traffic-sensitive-roads
+  url: https://maps-north-ayrshire.opendata.arcgis.com/datasets/df1565da63aa4de092561c3264cde033_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
   url: https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/MapServer/0

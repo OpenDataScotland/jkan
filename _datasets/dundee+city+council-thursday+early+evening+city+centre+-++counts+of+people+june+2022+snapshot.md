@@ -37,12 +37,12 @@ notes: "<div><font size='4'><b><u>Thursday Early Evening City Centre - Counts of
   \ link:</div>\n<div><a href='https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system'\
   \ target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.dundeecity.gov.uk/service-area/city-development/sustainable-transport-and-roads/dundees-public-space-camera-surveillance-system</a></div>"
 organization: Dundee City Council
-original_dataset_link: https://data.dundeecity.gov.uk/datasets/dundeecity::thursday-early-evening-city-centre-counts-of-people-june-2022-snapshot
+original_dataset_link: https://data.dundeecity.gov.uk/datasets/2d19b6750b1742f4a899dab86c443f7c
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data.dundeecity.gov.uk/datasets/dundeecity::thursday-early-evening-city-centre-counts-of-people-june-2022-snapshot
+  url: https://data.dundeecity.gov.uk/datasets/2d19b6750b1742f4a899dab86c443f7c
 schema: default
 title: Thursday Early Evening City Centre -  Counts Of People June 2022 Snapshot
 ---

@@ -5,7 +5,7 @@ category:
 - Law and Licensing
 - Planning and Development
 date_created: '2026-02-15'
-date_updated: '2026-11-07'
+date_updated: '2026-02-27'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<p><strong>Overview</strong></p>
@@ -40,42 +40,15 @@ notes: '<p><strong>Overview</strong></p>
   licensing management.</li><li>Valuable resource for businesses, researchers, and
   the general public interested in civic licensing activities within Stirling Council.</li></ul>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::civic-licences-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/dfb00aa5764245e3b0eb415b77d0f173_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::civic-licences-open-data
+  url: https://data-stirling-council.hub.arcgis.com/maps/dfb00aa5764245e3b0eb415b77d0f173_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/civic_licences_new/FeatureServer/0
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dfb00aa5764245e3b0eb415b77d0f173/csv?layers=0
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dfb00aa5764245e3b0eb415b77d0f173/shapefile?layers=0
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dfb00aa5764245e3b0eb415b77d0f173/geojson?layers=0
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dfb00aa5764245e3b0eb415b77d0f173/kml?layers=0
-- format: ZIP
-  name: File Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dfb00aa5764245e3b0eb415b77d0f173/filegdb?layers=0
-- format: TXT
-  name: Feature Collection
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dfb00aa5764245e3b0eb415b77d0f173/featureCollection?layers=0
-- format: MS EXCEL
-  name: Excel
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dfb00aa5764245e3b0eb415b77d0f173/excel?layers=0
-- format: GPKG
-  name: GeoPackage
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dfb00aa5764245e3b0eb415b77d0f173/geoPackage?layers=0
-- format: GDB
-  name: SQLite Geodatabase
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/dfb00aa5764245e3b0eb415b77d0f173/sqlite?layers=0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/civic_licences_new/FeatureServer
 schema: default
 title: Civic licences - open data
 ---

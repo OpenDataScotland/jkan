@@ -35,15 +35,15 @@ notes: "<p>Land Services carries out grass cutting operations across the Stirlin
   \ only one is shown)</li></ul><div>Please Note: the council title deed information\
   \ is just for reference and should not be used as a definitive record for an area.</div></div></div></div></div></p>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::pollinator-strategy-area-maintenance-land-services-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/b80e250972054fd2b881a3d76daa1044_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::pollinator-strategy-area-maintenance-land-services-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/b80e250972054fd2b881a3d76daa1044_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/land_services_pollinator_strategy_open_data/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/land_services_pollinator_strategy_open_data/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/b80e250972054fd2b881a3d76daa1044/csv?layers=0

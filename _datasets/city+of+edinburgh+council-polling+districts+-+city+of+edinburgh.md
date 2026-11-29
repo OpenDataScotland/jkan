@@ -5,7 +5,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2017-01-27'
-date_updated: '2022-10-27'
+date_updated: '2026-11-26'
 license: 'Custom licence: Open'
 maintainer: City of Edinburgh Council
 notes: "<p>A Polling District is a geographical subdivision of an electoral area such\
@@ -37,8 +37,8 @@ organization: City of Edinburgh Council
 original_dataset_link: https://data.spatialhub.scot/dataset/polling_districts-ce
 records: null
 resources:
-- format: No file type
-  name: Polling_districts_boundaries
+- format: WFS
+  name: Polling Districts 2026
   url: https://edinburghcouncilmaps.info/arcgis/services/Misc/INSPIRE/MapServer/WFSServer?
 schema: default
 title: Polling Districts - City of Edinburgh

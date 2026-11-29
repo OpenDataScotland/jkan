@@ -21,15 +21,15 @@ notes: "<div>Intermediate zones are a statistical geography that sit between dat
   \ Following the update to intermediate zones using 2011 Census data, there are now\
   \ 1,279 Intermediate Zones covering the whole of Scotland.</div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::intermediate-zones-boundaries-for-stirling-scottish-government-2011-open-data
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/06347274ea21497d90cebd4eb564c1d2_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/stirling-council::intermediate-zones-boundaries-for-stirling-scottish-government-2011-open-data
+  url: https://data-stirling-council.hub.arcgis.com/datasets/06347274ea21497d90cebd4eb564c1d2_0
 - format: ARCGIS GEOSERVICE
   name: Esri REST
-  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_council_intermediate_zone_boundaries/FeatureServer/0
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/stirling_council_intermediate_zone_boundaries/FeatureServer
 - format: CSV
   name: CSV
   url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/06347274ea21497d90cebd4eb564c1d2/csv?layers=0
