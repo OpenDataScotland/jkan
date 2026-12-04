@@ -3,15 +3,15 @@ category:
 - Council and Government
 - Elections / Politics
 - Planning and Development
-date_created: '2026-11-25'
-date_updated: '2026-11-26'
+date_created: '2026-12-03'
+date_updated: '2026-12-03'
 license: No licence
 maintainer: Argyll and Bute Council
 notes: ''
 organization: Argyll and Bute Council
-original_dataset_link: https://www.arcgis.com/home/item.html?id=9c228b64d4cd4a99a5e61809c00ce972
+original_dataset_link: https://www.arcgis.com/home/item.html?id=c98756a4f8744e0889d8b03fd6b6930c
 records: 416
 resources: []
 schema: default
-title: 'ABC COUNCIL AREA  SINGLEPART '
+title: Council Area
 ---

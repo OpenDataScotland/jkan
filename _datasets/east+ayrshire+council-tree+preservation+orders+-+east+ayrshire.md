@@ -8,7 +8,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2017-01-27'
-date_updated: '2025-07-08'
+date_updated: '2026-12-04'
 license: 'Custom licence: Open'
 maintainer: East Ayrshire Council
 notes: '<p><em>Whilst TPOs are a legal requirement they may not always be digitised
@@ -46,6 +46,9 @@ resources:
 - format: ZIP
   name: Tree Preservation Orders
   url: https://data.spatialhub.scot/dataset/1eace3eb-2ecd-45bc-b8b2-dd40c8591879/resource/5be30476-1043-47f5-914f-8c972f40a6db/download/tpos.zip
+- format: QGIS Shapefile
+  name: Tree Preservation Orders
+  url: https://data.spatialhub.scot/dataset/1eace3eb-2ecd-45bc-b8b2-dd40c8591879/resource/4e7dcb49-2170-48c6-a376-f9b7d12923a1/download/treepos1.shp
 schema: default
 title: Tree Preservation Orders - East Ayrshire
 ---

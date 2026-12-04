@@ -4,7 +4,7 @@ category:
 - Elections / Politics
 - Health and Social Care
 date_created: '2026-08-13'
-date_updated: '2026-11-03'
+date_updated: '2026-12-02'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Public Health Scotland
 notes: '<p>This publication provides monthly census snapshot position of hospital
@@ -19,8 +19,8 @@ original_dataset_link: https://data.gov.scot/dataset/delayed_discharges___monthl
 records: null
 resources:
 - format: CSV
-  name: landing/4a7bcd30-665f-487a-a734-8156493f8a2b/Delayed Discharges - Monthly
-    Census Sep2026.csv
+  name: landing/120dc047-2977-4e32-a4e9-17535ecf3385/Delayed Discharges - Monthly
+    Census Oct2026.csv
   url: https://api.data.gov.scot/resource/6baff6ee-263c-4ebc-b387-ad7595dc5ac9/download
 schema: default
 title: Delayed Discharges - Monthly Census

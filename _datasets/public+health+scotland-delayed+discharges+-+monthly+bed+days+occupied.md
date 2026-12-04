@@ -3,7 +3,7 @@ category:
 - Elections / Politics
 - Health and Social Care
 date_created: '2026-08-13'
-date_updated: '2026-11-03'
+date_updated: '2026-12-02'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Public Health Scotland
 notes: <p>This publication provides monthly information on the number of bed days
@@ -15,8 +15,8 @@ original_dataset_link: https://data.gov.scot/dataset/delayed_discharges___monthl
 records: null
 resources:
 - format: CSV
-  name: landing/72c4f41a-773d-4a09-b988-4731bc85fb43/Delayed Discharges - Monthly
-    Bed Days Occupied Sep2026.csv
+  name: landing/d8b04489-eb46-45dc-bec9-93e711a02d82/Delayed Discharges - Monthly
+    Bed Days Occupied Oct2026.csv
   url: https://api.data.gov.scot/resource/953141de-04e1-41f1-ab47-ede43a972909/download
 schema: default
 title: Delayed Discharges - Monthly Bed Days Occupied

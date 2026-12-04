@@ -6,7 +6,7 @@ category:
 - Planning and Development
 - Transportation
 date_created: '2022-07-06'
-date_updated: '2026-11-29'
+date_updated: '2026-12-04'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: "<p>Conservation Areas are areas of &quot;special architectural or historic\

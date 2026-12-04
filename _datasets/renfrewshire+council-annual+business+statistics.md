@@ -18,7 +18,7 @@ notes: <p>Scottish Annual Business Survey 2020 - filtered for Renfrewshire.  Sco
   and labour costs per head are also available.</p>
 organization: Renfrewshire Council
 original_dataset_link: https://www.arcgis.com/home/item.html?id=549c194eaec6427cb9b93808d7a2afda
-records: null
+records: 12
 resources: []
 schema: default
 title: Annual Business Statistics

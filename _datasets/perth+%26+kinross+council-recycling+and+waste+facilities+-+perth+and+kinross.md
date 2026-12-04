@@ -3,7 +3,7 @@ category:
 - Council and Government
 - Food and Environment
 date_created: '2017-11-14'
-date_updated: '2026-01-19'
+date_updated: '2026-12-04'
 license: 'Custom licence: Open'
 maintainer: Perth & Kinross Council
 notes: '<p>Most councils will keep a record of their recycling and waste management
@@ -25,7 +25,7 @@ resources:
   url: https://utility.arcgis.com/usrsvcs/servers/cc021467dcad43d4816bef3d369e7505/rest/services/Recycle_Centres_and_Points/FeatureServer/28/query?outFields=*&where=1%3D1&f=json
 - format: REST
   name: Recycling Centres and Points
-  url: https://utility.arcgis.com/usrsvcs/servers/cc021467dcad43d4816bef3d369e7505/rest/services/Recycle_Centres_and_Points/FeatureServer/28
+  url: https://services-eu1.arcgis.com/WD0cvOmDKf7CA0Xy/arcgis/rest/services/Recycling_Centres_and_Points_open_data/FeatureServer/29
 schema: default
 title: Recycling And Waste Facilities - Perth and Kinross
 ---

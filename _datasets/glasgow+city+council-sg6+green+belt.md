@@ -2,7 +2,7 @@
 category:
 - Planning and Development
 date_created: '2017-03-23'
-date_updated: '2024-12-16'
+date_updated: '2026-12-02'
 license: No licence
 maintainer: Glasgow City Council
 notes: <p>IPG 6 Green Belt</p>

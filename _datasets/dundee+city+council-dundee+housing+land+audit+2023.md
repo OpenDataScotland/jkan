@@ -6,7 +6,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2024-02-27'
-date_updated: '2026-11-29'
+date_updated: '2026-12-04'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Dundee City Council
 notes: '<p style=''margin-bottom:16px;margin-top:0px;''>Dundee Housing Land Audit
