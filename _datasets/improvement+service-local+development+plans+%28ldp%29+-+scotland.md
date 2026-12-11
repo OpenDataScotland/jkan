@@ -2,7 +2,7 @@
 category:
 - Planning and Development
 date_created: '2021-06-11'
-date_updated: '2026-09-16'
+date_updated: '2026-12-08'
 license: 'Custom licence: Open'
 maintainer: Improvement Service
 notes: "<p>Development plans set out the long term vision for development in each\
@@ -14,7 +14,7 @@ notes: "<p>Development plans set out the long term vision for development in eac
   \ National Planning Framework 4 policy that now forms part of all local development\
   \ plans.\n Data is unavailable for the City of Edinburgh LDP</p>"
 organization: Improvement Service
-original_dataset_link: https://data.spatialhub.scot/dataset/local_development_plans-is
+original_dataset_link: https://data.spatialhub.scot/dataset/local-development-plans-ldp-scotland
 records: null
 resources:
 - format: ZIP
@@ -117,5 +117,5 @@ resources:
   name: West Lothian Local Development Plan 2018
   url: https://data.spatialhub.scot/dataset/4ae8db12-7f8f-41b9-93ad-ea52ab0f1267/resource/537e1fa4-f004-4447-9664-14afaa12dcc0/download/west-lothian-ldp-2018.zip
 schema: default
-title: Local Development Plans - Scotland
+title: Local Development Plans (LDP) - Scotland
 ---

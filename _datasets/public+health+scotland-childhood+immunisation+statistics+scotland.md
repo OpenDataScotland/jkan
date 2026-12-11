@@ -2,14 +2,13 @@
 category:
 - Elections / Politics
 - Health and Social Care
-- Planning and Development
 date_created: '2022-12-16'
-date_updated: '2026-09-23'
+date_updated: '2026-12-11'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Public Health Scotland
 notes: <p>Uptake rates of routine childhood immunisations, by 12 months, 24 months,
-  5 years and 6 years. The data are presented by NHS Board, local authority, ethnicity
-  and urban rural levels. </p>
+  5 years and 6 years. The data are presented by NHS Board, local authority and child
+  characteristics.</p>
 organization: Public Health Scotland
 original_dataset_link: https://www.opendata.nhs.scot/dataset/childhood-immunisation-statistics
 records: null

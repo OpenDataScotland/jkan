@@ -4,8 +4,8 @@ category:
 - Law and Licensing
 - Planning and Development
 - Sport and Leisure
-date_created: '2021-04-01'
-date_updated: '2025-07-29'
+date_created: '2020-07-16'
+date_updated: '2026-12-09'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Aberdeen City Council
 notes: '<div style=''text-align:Left;''><div><div><p><span>T</span><span>rees are

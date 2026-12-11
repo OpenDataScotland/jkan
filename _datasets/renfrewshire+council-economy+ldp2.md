@@ -5,7 +5,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2024-04-19'
-date_updated: '2026-12-04'
+date_updated: '2026-12-07'
 license: No licence
 maintainer: Renfrewshire Council
 notes: "<p>The Renfrewshire Local Development Plan sets out an ambitious Spatial Strategy\

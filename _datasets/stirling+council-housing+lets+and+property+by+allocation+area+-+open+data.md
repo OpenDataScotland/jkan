@@ -5,7 +5,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2024-03-08'
-date_updated: '2026-11-24'
+date_updated: '2026-12-11'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
 notes: '<div style=''background-color:#FFFFFF; border-radius:12px; border:0 solid
