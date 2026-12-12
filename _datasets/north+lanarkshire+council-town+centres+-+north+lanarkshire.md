@@ -1,0 +1,22 @@
+---
+category:
+- Planning and Development
+date_created: '2016-05-24'
+date_updated: '2026-03-19'
+license: 'Custom licence: Open'
+maintainer: North Lanarkshire Council
+notes: <p>Town centres are defined by local authorities to meet the requirement of
+  Scottish Planning Policy (paragraph 61) to identify town centres and other retail
+  locations as part of a network of centres to support retail type development in
+  the most appropriate locations. This forms part of the sequential test in assessing
+  planning applications.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      </p>
+organization: North Lanarkshire Council
+original_dataset_link: https://data.spatialhub.scot/dataset/town_centres-nl
+records: null
+resources:
+- format: REST
+  name: Mixed Use Centres
+  url: https://services-eu1.arcgis.com/9edRUxcMgH07BEka/arcgis/rest/services/LDP_2022_View/FeatureServer/35
+schema: default
+title: Town Centres - North Lanarkshire
+---

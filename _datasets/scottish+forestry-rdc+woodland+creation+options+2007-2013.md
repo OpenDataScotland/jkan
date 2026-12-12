@@ -33,7 +33,7 @@ notes: "<p>Woodland Creation formed part of the Scottish Rural Development Progr
   \ </p>"
 organization: Scottish Forestry
 original_dataset_link: https://www.arcgis.com/home/item.html?id=e19945d8db6d456c9649c9b0ad23c762
-records: 2213
+records: null
 resources: []
 schema: default
 title: RDC Woodland Creation Options 2007-2013
