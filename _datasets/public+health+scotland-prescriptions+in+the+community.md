@@ -3,7 +3,7 @@ category:
 - Budget / Finance
 - Health and Social Care
 date_created: '2018-01-17'
-date_updated: '2026-11-17'
+date_updated: '2026-12-15'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Public Health Scotland
 notes: <p>** Please note that releases for the rest of 2026 and the first quarter
@@ -41,8 +41,14 @@ original_dataset_link: https://www.opendata.nhs.scot/dataset/prescriptions-in-th
 records: null
 resources:
 - format: CSV
-  name: "Data by Board \u2013 July - August 2026"
-  url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/d7ac1208-1a90-40b6-8bad-04e42968e8e5/download/hb_pitc2026_07_08.csv
+  name: "Data by Board \u2013 July - September 2026"
+  url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/d7ac1208-1a90-40b6-8bad-04e42968e8e5/download/hb_pitc2026_07_09.csv
+- format: CSV
+  name: Data by Dispenser Location - September 2026
+  url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/179847a3-18d4-4607-92c2-d3d9abc9c251/download/disp_pitc202609.csv
+- format: CSV
+  name: "Data by Prescriber Location \u2013 September 2026"
+  url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/77205540-3d5f-445a-b8c6-c3e8c93e7f58/download/pitc202609.csv
 - format: CSV
   name: "Data by Dispenser Location \u2013 August 2026"
   url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/26370a04-07b2-4486-9fa2-c7225a3d6625/download/disp_pitc202608.csv
@@ -195,7 +201,7 @@ resources:
   url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/00cdf8d7-f784-4e87-894c-34f2540ea6ab/download/pitc202312.csv
 - format: CSV
   name: Data by Prescriber Location - November 2023
-  url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/21d11fed-a494-4e30-9bb6-46143c3b9530/download/pitc_202311.csv
+  url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/21d11fed-a494-4e30-9bb6-46143c3b9530/download/pitc202311_fixed.csv
 - format: CSV
   name: Data by Prescriber Location - October 2023
   url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/94134438-db1d-4b8d-8f70-5e9b0e47bd03/download/pitc202310.csv
@@ -626,11 +632,11 @@ resources:
   name: Data by Dispenser Location - November 2021
   url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/7497e52d-2fdc-4328-b816-a0c2a73fcb0d/download/disp_pitc202111_updated.csv
 - format: CSV
-  name: Data by Dispenser Location - October 2021
-  url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/b2d4c765-5b0a-4894-8bc9-b27d5116bffa/download/disp_pitc202110_updated.csv
-- format: CSV
   name: Data by Dispenser Location - September 2021
   url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/ff37bead-c6b8-4499-aeb7-30f09c781d4a/download/disp_pitc202109_updated.csv
+- format: CSV
+  name: Data by Dispenser Location - October 2021
+  url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/b2d4c765-5b0a-4894-8bc9-b27d5116bffa/download/disp_pitc202110_updated.csv
 - format: CSV
   name: Data by Dispenser Location - August 2021
   url: https://www.opendata.nhs.scot/dataset/84393984-14e9-4b0d-a797-b288db64d088/resource/b38c8723-e6fa-4800-8b57-18e23196f489/download/disp_pitc202108_updated.csv

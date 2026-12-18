@@ -3,13 +3,13 @@ category:
 - Food and Environment
 - Planning and Development
 date_created: '2026-11-18'
-date_updated: '2026-12-08'
+date_updated: '2026-12-17'
 license: 'Custom licence: Restricted'
-maintainer: AI Dash
+maintainer: AiDASH
 notes: '<p>Consistent, reliable biodiversity information about development sites across
   Scotland. </p>
 
-  <p>These assessments are commissioned from AI Dash by developers to understand the
+  <p>These assessments are commissioned from AiDASH by developers to understand the
   biodiversity characteristics of their sites, and to inform development planning.</p>
 
   <p>Assessment outputs are then made available to local planning authorities, enabling
@@ -22,8 +22,8 @@ notes: '<p>Consistent, reliable biodiversity information about development sites
   boundaries).</p>
 
   <p>The dataset will be updated as and when new survey data is created and provided.</p>'
-organization: AI Dash
-original_dataset_link: https://data.spatialhub.scot/dataset/biodiversity_data_by_ai_dash-unknown
+organization: AiDASH
+original_dataset_link: https://data.spatialhub.scot/dataset/biodiversity-data-by-aidash-scotland
 records: null
 resources:
 - format: WFS
@@ -36,5 +36,5 @@ resources:
   name: Biodiversity Data by AI Dash (polygons)
   url: https://geo.spatialhub.scot/geoserver/ext_aibd/wfs?service=wfs&typeName=ext_aibd:pub_aibdpol
 schema: default
-title: Biodiversity Data by AI Dash - Scotland
+title: Biodiversity Data by AiDASH - Scotland
 ---

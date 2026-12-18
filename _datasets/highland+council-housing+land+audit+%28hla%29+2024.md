@@ -5,7 +5,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2025-03-26'
-date_updated: '2026-01-27'
+date_updated: '2026-12-17'
 license: No licence
 maintainer: Highland Council
 notes: <p>Housing Land Audit Data (HLA2024) for 1st April 2024 snapshot. This data

@@ -21,7 +21,7 @@ notes: "<p>The Woodland Grant Scheme (WGS) provided incentives for people to cre
   \ SpatialData.gov.scot Metadata Portal.</p>"
 organization: Scottish Forestry
 original_dataset_link: https://www.arcgis.com/home/item.html?id=0611e771fd014c809b4d02de194400fc
-records: 9611
+records: null
 resources: []
 schema: default
 title: Woodland Grant Scheme 2 1991-1994
