@@ -45,7 +45,7 @@ To watch for front-end asset changes during development, run in a separate termi
 npm run watch
 ```
 
-## Docker (experimental - may have performance issues)
+## Docker
 
 You can run the full site using Docker without installing Ruby or Node locally:
 
@@ -53,7 +53,9 @@ You can run the full site using Docker without installing Ruby or Node locally:
 docker compose up
 ```
 
-The site will be available at http://localhost:4000.
+This runs two services: `assets` builds the front-end with webpack and rebuilds on changes, and `jekyll` serves the site with live reload. The site will be available at http://localhost:4000 once the first Jekyll build finishes.
+
+Gems and npm packages are cached in Docker volumes. Run `docker compose down -v` to clear them, for example after changing the Ruby or Node version.
 
 ## Content
 

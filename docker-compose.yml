@@ -1,13 +1,32 @@
 ---
+# Local development: builds front-end assets and serves the site with Jekyll.
+# Keep the image versions in step with .nvmrc and .ruby-version.
 services:
+  assets:
+    image: node:26-slim
+    working_dir: /srv/jekyll
+    environment:
+      - WATCHPACK_POLLING=true
+    # Production mode writes to assets/scripts/dist, where Jekyll picks it up.
+    command: sh -c "npm ci && npx webpack --mode production --watch"
+    volumes:
+      - .:/srv/jekyll
+      - node_modules:/srv/jekyll/node_modules
+
   jekyll:
-    image: jekyll/jekyll:4.2.0
+    image: ruby:3.4.13
+    working_dir: /srv/jekyll
     environment:
       - JEKYLL_ENV=development
       - LANG=C.UTF-8
-    command: jekyll serve --watch --incremental --host 0.0.0.0
+    command: sh -c "bundle install && bundle exec jekyll serve --host 0.0.0.0 --livereload --force_polling"
     ports:
-        - '4000:4000'
+      - "4000:4000"
+      - "35729:35729"
     volumes:
-        - .:/srv/jekyll:cached
-        - ./vendor/bundle:/usr/local/bundle:cached
+      - .:/srv/jekyll
+      - bundle:/usr/local/bundle
+
+volumes:
+  node_modules:
+  bundle:
