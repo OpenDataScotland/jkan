@@ -29,6 +29,72 @@ export function slugify(text) {
 }
 
 
+const BLOCK_ELEMENTS = new Set([
+  'ADDRESS', 'ARTICLE', 'ASIDE', 'BLOCKQUOTE', 'DD', 'DIV', 'DL', 'DT', 'FIELDSET',
+  'FIGCAPTION', 'FIGURE', 'FOOTER', 'FORM', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6',
+  'HEADER', 'HR', 'LI', 'MAIN', 'NAV', 'OL', 'P', 'PRE', 'SECTION', 'TABLE',
+  'TBODY', 'TD', 'TFOOT', 'TH', 'THEAD', 'TR', 'UL'
+])
+
+// Returns the first line of an HTML string, keeping its inline markup, and
+// shortens it to maxLength characters at a word boundary, adding an ellipsis.
+// A line ends at a <br>, a newline in the text, or the edge of a block element,
+// once some visible text has been seen.
+export function clipHtml(html, maxLength) {
+  if (!html) return ''
+
+  const source = new DOMParser().parseFromString(html, 'text/html').body
+  const output = document.createElement('div')
+  let length = 0
+  let started = false
+  let done = false
+
+  const addText = (text, target) => {
+    if (!started) {
+      text = text.trimStart()
+      if (!text) return
+      started = true
+    }
+    const newline = text.indexOf('\n')
+    if (newline !== -1) {
+      text = text.slice(0, newline)
+      done = true
+    }
+
+    if (length + text.length > maxLength) {
+      const room = maxLength - length
+      const lastSpace = text.lastIndexOf(' ', room)
+      text = text.slice(0, lastSpace > 0 ? lastSpace : room).trimEnd() + '…'
+      done = true
+    }
+    length += text.length
+    target.append(text)
+  }
+
+  const walk = (node, target) => {
+    for (const child of node.childNodes) {
+      if (done) return
+      if (child.nodeType === Node.TEXT_NODE) {
+        addText(child.textContent, target)
+      } else if (child.nodeType === Node.ELEMENT_NODE) {
+        const isBlock = BLOCK_ELEMENTS.has(child.tagName)
+        if (started && (child.tagName === 'BR' || isBlock)) {
+          done = true
+          return
+        }
+        if (child.tagName === 'BR') continue
+        const copy = child.cloneNode(false)
+        target.append(copy)
+        walk(child, copy)
+        if (started && isBlock) done = true
+      }
+    }
+  }
+
+  walk(source, output)
+  return output.innerHTML
+}
+
 // Given an object of filters to use, returns a function to be used by _.filter()
 export function createDatasetFilters(filters) {
   return function (dataset) {

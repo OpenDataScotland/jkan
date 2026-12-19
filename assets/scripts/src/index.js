@@ -21,6 +21,13 @@ import DateRangeFilter from './components/date-range-filter'
 import DatasetDisplay from './components/dataset-display'
 import {queryByComponent} from './util'
 
+// Helper function to ensure datasets.json is only fetched once per page
+let datasetsCache
+function getDatasets () {
+  datasetsCache = datasetsCache || $.getJSON(`${settings.BASE_URL}/datasets.json`)
+  return datasetsCache
+}
+
 const params = Object.fromEntries(new URLSearchParams(window.location.search))
 
 // Check for these components on the page and initialize them
@@ -49,11 +56,4 @@ for (let component of components) {
       els.each((index, el) => new component.class({el: $(el), params})) // eslint-disable-line
     }
   }
-}
-
-// Helper function to ensure datasets.json is only fetched once per page
-let datasetsCache
-function getDatasets () {
-  datasetsCache = datasetsCache || $.getJSON(`${settings.BASE_URL}/datasets.json`)
-  return datasetsCache
 }
