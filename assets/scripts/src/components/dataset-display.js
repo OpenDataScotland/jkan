@@ -7,6 +7,9 @@ import { queryByHook } from '../util'
 
 export default class {
   constructor(opts) {
+    const elements = {
+      resourceItem: queryByHook('resource-item', opts.el)
+    }
 
     // Mixed content catcher for HTTP links
     elements.resourceItem.on('click', 'a', (e) => {
