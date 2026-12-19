@@ -1,8 +1,8 @@
-import clip from "text-clipper";
+import { clipHtml } from "../util";
 
 export default (data) => {
   const resources = [... new Set(data.resources.map(function (res) { return `<span class="badge text-bg-secondary rounded-pill me-1">${res.format.toUpperCase()}</span>` }))].join('');
-  const clippedHtml = clip(data.notes, 450, { html: true, maxLines: 1 });
+  const clippedHtml = clipHtml(data.notes, 450);
 
   var formattedUpdatedDate = "Unknown";
   var formattedPublishedDate = "Unknown";
