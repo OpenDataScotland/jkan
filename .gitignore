@@ -8,3 +8,8 @@ node_modules
 .vscode/settings.json
 vendor/
 .DS_Store
+
+# Build output and local tooling
+assets/scripts/dist/
+.bundle/
+.ruby-lsp/

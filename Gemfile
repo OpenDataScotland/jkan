@@ -2,9 +2,9 @@
 
 source "https://rubygems.org"
 
-ruby "3.2.11"
+ruby file: ".ruby-version"
 
-gem "jekyll", "~> 4.3"
+gem "jekyll", "~> 4.4"
 gem "jekyll-sitemap"
 gem "jekyll-redirect-from"
 
