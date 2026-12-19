@@ -1,11 +1,10 @@
 /* global settings */
 import Dropdown from 'bootstrap/js/dist/dropdown'
 import Tooltip from 'bootstrap/js/dist/tooltip'
-import Popover from 'bootstrap/js/dist/popover'
 import Collapse from 'bootstrap/js/dist/collapse'
 
 // Expose Bootstrap components globally for data-attribute interactions
-window.bootstrap = { Dropdown, Tooltip, Popover, Collapse }
+window.bootstrap = { Dropdown, Tooltip, Collapse }
 import PopularDatasets from './components/popular-datasets'
 import RandomDatasets from './components/random-datasets'
 import DatasetsList from './components/datasets-list'
