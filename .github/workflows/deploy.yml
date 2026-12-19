@@ -3,16 +3,18 @@ name: Deploy Jekyll site to GitHub Pages
 on:
   push:
     branches: ["gh-pages"]
+  pull_request:
+    branches: ["gh-pages"]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
+# Deploys queue behind each other and are never cancelled. PR builds get a
+# group per PR, and a newer push to the same PR cancels the older build.
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || 'pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -43,9 +45,14 @@ jobs:
           JEKYLL_ENV: production
 
       - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
 
   deploy:
+    if: github.event_name != 'pull_request'
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
