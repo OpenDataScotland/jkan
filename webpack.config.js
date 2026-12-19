@@ -80,6 +80,6 @@ module.exports = (env, argv) => {
       open: true,
       hot: true
     },
-    devtool: isDevelopment ? 'eval-source-map' : 'source-map'
+    devtool: isDevelopment ? 'eval-source-map' : false
   };
 };
