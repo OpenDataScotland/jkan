@@ -1,7 +1,6 @@
-import $ from 'jquery'
 import { chain, pick, omit, filter, defaults, toUpper } from 'lodash'
 import TmplListGroupItem from '../templates/list-group-item'
-import { setContent, slugify, createDatasetFilters, collapseListGroup } from '../util'
+import { setContent, slugify, createDatasetFilters, collapseListGroup, toQueryString } from '../util'
 
 export default class {
     constructor(opts) {
@@ -26,7 +25,7 @@ export default class {
                 const itemParams = selected ? omit(params, 'fileType') : defaults({ fileType: fileTypeSlug }, params)
                 return {
                     title: fileTypeName,
-                    url: '?' + $.param(itemParams),
+                    url: '?' + toQueryString(itemParams),
                     count: fileTypeInstances.length,
                     unfilteredCount: fileTypeInstances.length,
                     selected: selected

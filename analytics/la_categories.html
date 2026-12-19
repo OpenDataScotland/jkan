@@ -131,9 +131,9 @@ full_width: true
 </section>
 
 <script>
-    $('#category-breakdown-table').DataTable( {
+    new DataTable('#category-breakdown-table', {
     fixedHeader: true,
-    dom: 't',
+    layout: { topStart: null, topEnd: null, bottomStart: null, bottomEnd: null },
     paging: false,
     ordering: false
 } );

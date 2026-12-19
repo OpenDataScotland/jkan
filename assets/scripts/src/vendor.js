@@ -1,13 +1,11 @@
 // Vendor entry point: imports third-party libraries and exposes them as globals
 // for use by inline scripts in the Jekyll templates.
 
-import $ from 'jquery'
 import _ from 'lodash'
 import Chart from 'chart.js'
 import L from 'leaflet'
 import Mustache from 'mustache'
 
-window.$ = window.jQuery = $
 window._ = _
 window.Chart = Chart
 window.L = L
@@ -26,8 +24,9 @@ L.Icon.Default.mergeOptions({
 })
 
 // DataTables (Bootstrap 5 styled, with FixedHeader extension)
-import 'datatables.net-bs5'
+import DataTable from 'datatables.net-bs5'
 import 'datatables.net-fixedheader-bs5'
+window.DataTable = DataTable
 
 // CSS imports (extracted to vendor.css by MiniCssExtractPlugin)
 import './styles/bootstrap.scss'

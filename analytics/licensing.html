@@ -14,7 +14,7 @@ permalink: /analytics/licensing/
         document.addEventListener('DOMContentLoaded', () => {
 
                 // loading the datasets data
-                $.getJSON('/datasets.json', function (datasets) {
+                fetch('/datasets.json').then(response => response.json()).then(function (datasets) {
                         // Load charts
                         chartDatasetsByLicense(datasets);
                 });

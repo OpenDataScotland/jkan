@@ -69,7 +69,7 @@ permalink: /analytics/local-authority-coverage/
     var map;
     const HAS_DATASETS_COLOUR = '#005AB5';
     const NO_DATASETS_COLOUR = '#CCCCC4';
-    $(document).ready(function () {
+    document.addEventListener('DOMContentLoaded', function () {
         map = L.map('map').setView(SCOTLAND_CENTRE, 6);
 
         OSM_TILE_LAYER.addTo(map);
