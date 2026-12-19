@@ -1,16 +1,16 @@
-import $ from 'jquery'
 import {omit, pickBy} from 'lodash'
+import {toQueryString} from '../util'
 
 export default class {
   constructor (opts) {
     const config = this._getConfig(opts.el)
     const markup = this._buildMarkup(opts.params, config)
-    opts.el.html(markup)
+    opts.el.innerHTML = markup
     this._bindEvents(opts.el, opts.params, config)
   }
 
   _getConfig (el) {
-    const data = el.data()
+    const data = el.dataset
     return {
       fromParam: data.fromParam || 'dateFrom',
       toParam: data.toParam || 'dateTo',
@@ -41,24 +41,24 @@ export default class {
   }
 
   _bindEvents (el, params, config) {
-    const dateRangeForm = el.find(`[data-hook="${config.prefix}-range-form"]`)
-    const dateFromInput = el.find(`[data-hook="${config.prefix}-from"]`)
-    const dateToInput = el.find(`[data-hook="${config.prefix}-to"]`)
+    const dateRangeForm = el.querySelector(`[data-hook="${config.prefix}-range-form"]`)
+    const dateFromInput = el.querySelector(`[data-hook="${config.prefix}-from"]`)
+    const dateToInput = el.querySelector(`[data-hook="${config.prefix}-to"]`)
 
-    dateRangeForm.on('submit', function (e) {
+    dateRangeForm.addEventListener('submit', function (e) {
       e.preventDefault()
 
       const newParams = pickBy(Object.assign({}, omit(params, [config.fromParam, config.toParam]), {
-        [config.fromParam]: dateFromInput.val(),
-        [config.toParam]: dateToInput.val()
+        [config.fromParam]: dateFromInput.value,
+        [config.toParam]: dateToInput.value
       }))
 
-      window.location.search = '?' + $.param(newParams)
+      window.location.search = '?' + toQueryString(newParams)
     })
 
-    el.find(`[data-hook="${config.prefix}-clear"]`).on('click', function () {
+    el.querySelector(`[data-hook="${config.prefix}-clear"]`).addEventListener('click', function () {
       const newParams = omit(params, [config.fromParam, config.toParam])
-      window.location.search = '?' + $.param(newParams)
+      window.location.search = '?' + toQueryString(newParams)
     })
   }
 }

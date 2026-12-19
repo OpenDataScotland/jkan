@@ -1,5 +1,4 @@
-import $ from 'jquery'
-import { setContent } from '../util';
+import { setContent, getJSON } from '../util';
 
 export default class PopularDatasets {
     constructor(opts) {
@@ -9,17 +8,9 @@ export default class PopularDatasets {
     }
 
     getPopularDatasets(datasets) {
-        var currentClass = this;        
-        $.ajax({
-            url: 'https://api.opendata.scot/stats/popular-datasets',
-            dataType: 'json',
-            success: function (data) {
-                currentClass.setPopularDatasets(data, datasets);                
-            },
-            error: function (data) {
-                console.debug("Error:", data);
-            }
-        });
+        getJSON('https://api.opendata.scot/stats/popular-datasets')
+            .then(data => this.setPopularDatasets(data, datasets))
+            .catch(error => console.debug("Error:", error));
     }
 
     setPopularDatasets(popularDatasets, datasets) {
@@ -48,6 +39,6 @@ export default class PopularDatasets {
             return listElement;
         })
 
-        setContent($("#popular-datasets"), top5AsElements)
+        setContent(document.getElementById("popular-datasets"), top5AsElements)
     }
 }

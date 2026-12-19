@@ -28,7 +28,7 @@ permalink: /analytics/
                 const datafilesCanvas = document.getElementById('chart-datafiles-by-org');
 
                 // loading the datasets data
-                $.getJSON('/datasets.json', function (datasets) {
+                fetch('/datasets.json').then(response => response.json()).then(function (datasets) {
                         // Getting count of data files
                         document
                                 .getElementById("stat-data-files")

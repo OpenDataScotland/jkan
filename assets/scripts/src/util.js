@@ -1,21 +1,46 @@
-import $ from 'jquery'
 import { isEmpty } from 'lodash'
 
-export function queryByHook(hook, container) {
-  return $(`[data-hook~=${hook}]`, container)
+// Returns the first element inside container (default: the document) with the given data-hook
+export function queryByHook(hook, container = document) {
+  return container.querySelector(`[data-hook~="${hook}"]`)
 }
 
-export function queryByComponent(component, container) {
-  return $(`[data-component~=${component}]`, container)
+// Returns every element inside container (default: the document) with the given data-hook
+export function queryAllByHook(hook, container = document) {
+  return container.querySelectorAll(`[data-hook~="${hook}"]`)
 }
 
+export function queryByComponent(component, container = document) {
+  return container.querySelectorAll(`[data-component~="${component}"]`)
+}
+
+// Replaces the container's content. Accepts a string of HTML or text, an element,
+// or an array of either
 export function setContent(container, content) {
-  return container.empty().append(content)
+  const items = [].concat(content)
+  if (items.every(item => typeof item === 'string')) {
+    container.innerHTML = items.join('')
+  } else {
+    container.replaceChildren(...items)
+  }
+}
+
+// Builds a query string from a flat object of parameters
+export function toQueryString(params) {
+  return new URLSearchParams(params).toString()
+}
+
+// Fetches and parses JSON, rejecting on HTTP errors as well as network errors
+export function getJSON(url) {
+  return fetch(url).then(response => {
+    if (!response.ok) throw new Error(`${response.status} ${response.statusText}: ${url}`)
+    return response.json()
+  })
 }
 
 export function setParams(params) {
   let newUrl = window.location.href.split('?')[0]
-  if (!isEmpty(params)) newUrl += '?' + $.param(params)
+  if (!isEmpty(params)) newUrl += '?' + toQueryString(params)
   window.history.replaceState(null, null, newUrl)
 }
 
@@ -138,27 +163,27 @@ export function createDatasetFilters(filters) {
 // Collapses a bootstrap list-group to only show a few items by default
 // Number of items to show can be specified in [data-show] attribute or passed as param
 export function collapseListGroup(container, show) {
-  if (!show) show = container.data('show') || 5
+  if (!show) show = container.dataset.show || 5
   show = Number(show)
 
-  const itemsToHide = $('.list-group-item:gt(' + (show - 1) + '):not(.active)', container)
+  const itemsToHide = [...container.querySelectorAll('.list-group-item')]
+    .filter((item, index) => index >= show && !item.classList.contains('active'))
   if (itemsToHide.length) {
-    itemsToHide.hide()
+    const setHidden = hidden => itemsToHide.forEach(item => { item.hidden = hidden })
+    const moreText = 'Show ' + itemsToHide.length + ' more...'
+    setHidden(true)
 
-    const toggleButton = $('<a href="#" class="list-group-item">Show ' + itemsToHide.length + ' more...</a>')
+    const toggleButton = document.createElement('a')
+    toggleButton.href = '#'
+    toggleButton.className = 'list-group-item'
+    toggleButton.textContent = moreText
     let isExpanded = false
 
-    toggleButton.on('click', function (e) {
+    toggleButton.addEventListener('click', function (e) {
       e.preventDefault()
       isExpanded = !isExpanded
-
-      if (isExpanded) {
-        itemsToHide.show()
-        $(this).text('Show less')
-      } else {
-        itemsToHide.hide()
-        $(this).text('Show ' + itemsToHide.length + ' more...')
-      }
+      setHidden(!isExpanded)
+      toggleButton.textContent = isExpanded ? 'Show less' : moreText
     })
 
     container.append(toggleButton)

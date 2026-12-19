@@ -295,9 +295,9 @@ permalink: /analytics/platform-health/
 </div>
 
 <script>
-    $('table').DataTable({
+    new DataTable('table', {
         fixedHeader: true,
-        dom: 't',
+        layout: { topStart: null, topEnd: null, bottomStart: null, bottomEnd: null },
         paging: false,
         orderCellsTop: true
     });

@@ -1,14 +1,10 @@
 /* global settings */
-import $ from 'jquery'
-import Tab from 'bootstrap/js/dist/tab'
-import Modal from 'bootstrap/js/dist/modal'
 import Dropdown from 'bootstrap/js/dist/dropdown'
 import Tooltip from 'bootstrap/js/dist/tooltip'
-import Popover from 'bootstrap/js/dist/popover'
 import Collapse from 'bootstrap/js/dist/collapse'
 
 // Expose Bootstrap components globally for data-attribute interactions
-window.bootstrap = { Dropdown, Tooltip, Popover, Collapse }
+window.bootstrap = { Dropdown, Tooltip, Collapse }
 import PopularDatasets from './components/popular-datasets'
 import RandomDatasets from './components/random-datasets'
 import DatasetsList from './components/datasets-list'
@@ -19,12 +15,12 @@ import FileTypesFilter from './components/file-types-filter'
 import OrgTypeFilter from './components/org-type-filter'
 import DateRangeFilter from './components/date-range-filter'
 import DatasetDisplay from './components/dataset-display'
-import {queryByComponent} from './util'
+import {queryByComponent, getJSON} from './util'
 
 // Helper function to ensure datasets.json is only fetched once per page
 let datasetsCache
 function getDatasets () {
-  datasetsCache = datasetsCache || $.getJSON(`${settings.BASE_URL}/datasets.json`)
+  datasetsCache = datasetsCache || getJSON(`${settings.BASE_URL}/datasets.json`)
   return datasetsCache
 }
 
@@ -48,12 +44,14 @@ for (let component of components) {
   if (els.length) {
     // If the component depends on datasets.json, fetch it first (once per page) and pass it
     if (component.usesDatasets) {
-      getDatasets().then((datasets) => {
-        els.each((index, el) => new component.class({el: $(el), params, datasets})) // eslint-disable-line
-      })
+      getDatasets()
+        .then((datasets) => {
+          els.forEach((el) => new component.class({el, params, datasets})) // eslint-disable-line
+        })
+        .catch((error) => console.error(`Could not load the ${component.tag} component`, error))
     // Otherwise simply initialize the component
     } else {
-      els.each((index, el) => new component.class({el: $(el), params})) // eslint-disable-line
+      els.forEach((el) => new component.class({el, params})) // eslint-disable-line
     }
   }
 }

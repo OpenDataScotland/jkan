@@ -1,4 +1,4 @@
-import $ from 'jquery'
+import { sampleSize } from 'lodash'
 import { setContent } from '../util';
 
 export default class {
@@ -8,7 +8,7 @@ export default class {
     }
 
     setRandomDatasets(datasets) {
-        var randomDatasets = _.sampleSize(datasets, 5);
+        var randomDatasets = sampleSize(datasets, 5);
 
         const randomDatasetsAsElements = randomDatasets.map(dataset => {
             var listElement = document.createElement("a");            
@@ -19,7 +19,7 @@ export default class {
             return listElement;
         })
 
-        setContent($("#random-datasets"),randomDatasetsAsElements)
+        setContent(document.getElementById("random-datasets"), randomDatasetsAsElements)
     }
 }
 

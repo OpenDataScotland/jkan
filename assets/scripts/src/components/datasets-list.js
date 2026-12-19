@@ -25,20 +25,18 @@ export default class {
 
     // Filter datasets and render in items container
     const paramFilters = pick(opts.params, ['organization', 'category', 'fileType', 'orgType', 'dateFrom', 'dateTo', 'updatedFrom', 'updatedTo'])
-    const attributeFilters = pick(opts.el.data(), ['organization', 'category'])
+    const attributeFilters = pick(opts.el.dataset, ['organization', 'category'])
     const filters = createDatasetFilters(defaults(paramFilters, attributeFilters))
     const filteredDatasets = filter(opts.datasets, filters)
     const datasetsMarkup = filteredDatasets.map(TmplDatasetItem)
     setContent(elements.datasetsItems, datasetsMarkup)
 
-    // // Dataset count
-    const datasetSuffix =  filteredDatasets.length > 1 ? 's' : ''
-    const datasetsCountMarkup = filteredDatasets.length + ' dataset' + datasetSuffix;
-    setContent(elements.datasetsCount, datasetsCountMarkup)
+    // Dataset count
+    setContent(elements.datasetsCount, this._countText(filteredDatasets.length))
 
     // Search datasets listener
     const searchFunction = this._createSearchFunction(filteredDatasets)
-    elements.searchQuery.on('keyup', (e) => {
+    elements.searchQuery.addEventListener('keyup', (e) => {
       const query = e.currentTarget.value
 
       // Datasets
@@ -47,9 +45,12 @@ export default class {
       setContent(elements.datasetsItems, resultsMarkup)
 
       // Dataset count
-      const resultsCountMarkup = results.length + ' datasets'
-      setContent(elements.datasetsCount, resultsCountMarkup)
+      setContent(elements.datasetsCount, this._countText(results.length))
     })
+  }
+
+  _countText (count) {
+    return `${count} dataset${count === 1 ? '' : 's'}`
   }
 
   // Returns a function that can be used to search an array of datasets
