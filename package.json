@@ -27,10 +27,9 @@
     "webpack-dev-server": "^6.4.1"
   },
   "dependencies": {
-    "@fortawesome/fontawesome-free": "^6.7.2",
+    "@fortawesome/fontawesome-free": "^7.3.1",
     "bootstrap": "^5.3.9",
     "chart.js": "^2.9.4",
-    "copy-to-clipboard": "^3.3.3",
     "core-js": "^3.52.0",
     "datatables.net-bs5": "^2.3.8",
     "datatables.net-fixedheader-bs5": "^4.0.6",

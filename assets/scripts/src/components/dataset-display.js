@@ -1,7 +1,6 @@
 import $ from 'jquery'
 import Modal from 'bootstrap/js/dist/modal'
 import tmpDatasetMixedContentModal from '../templates/dataset-mixed-content-modal'
-import copy from 'copy-to-clipboard';
 
 import { queryByHook } from '../util'
 
@@ -37,8 +36,16 @@ export default class {
         modalInstance.show();
 
         $('#mixed-content-warning-clipboard').on('click', function () {
-          copy(currentLink);
-          $(this).html('<i class="fa-solid fa-clipboard"></i> Copied!');
+          const button = this;
+          navigator.clipboard.writeText(currentLink)
+            .then(() => {
+              button.innerHTML = '<i class="fa-solid fa-clipboard-check"></i> Copied!';
+            })
+            .catch(() => {
+              // Clipboard access can be refused, so select the URL for a manual copy instead
+              button.closest('.input-group').querySelector('input').select();
+              button.textContent = 'Press Ctrl+C or ⌘C to copy';
+            });
         })
       }
     })
