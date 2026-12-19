@@ -4,8 +4,8 @@
 
 ## Prerequisites
 
-- [Ruby](https://www.ruby-lang.org/) and [Bundler](https://bundler.io/)
-- [Node.js](https://nodejs.org/) and npm
+- [Ruby](https://www.ruby-lang.org/) (version in `.ruby-version`) and [Bundler](https://bundler.io/)
+- [Node.js](https://nodejs.org/) (version in `.nvmrc`) and npm
 
 ### Optional
 
@@ -25,7 +25,7 @@ Install JavaScript dependencies:
 npm install
 ```
 
-Build the front-end assets:
+Build the front-end assets (output to `assets/scripts/dist/`, which is not committed; CI builds it on deploy):
 
 ```bash
 npm run build
@@ -87,7 +87,7 @@ The site uses modern JavaScript tooling:
 - **Core-js 3**: Polyfills for modern JavaScript features
 
 Build commands:
-- `npm run build` - Production build (minified bundle at scripts/dist/bundle.js) - needs built before committing changes to the site at the moment
+- `npm run build` - Production build (minified bundle at assets/scripts/dist/bundle.js). Not committed: the deploy workflow builds it
 - `npm run watch` - Development build with file watching
 - `npm start` - Development server with hot reload
 

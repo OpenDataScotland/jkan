@@ -16,7 +16,7 @@ module.exports = (env, argv) => {
       path: outputPath,
       filename: '[name].js',
       assetModuleFilename: 'assets/[hash][ext][query]',
-      clean: { keep: /map-utils\.js/ }
+      clean: true
     },
     module: {
       rules: [
