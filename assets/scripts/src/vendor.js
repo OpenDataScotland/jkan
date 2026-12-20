@@ -2,7 +2,7 @@
 // for use by inline scripts in the Jekyll templates.
 
 import _ from 'lodash'
-import Chart from 'chart.js'
+import Chart from 'chart.js/auto'
 import L from 'leaflet'
 import Mustache from 'mustache'
 

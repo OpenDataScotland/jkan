@@ -29,7 +29,7 @@
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
     "bootstrap": "^5.3.9",
-    "chart.js": "^2.9.4",
+    "chart.js": "^4.6.3",
     "core-js": "^3.52.0",
     "datatables.net-bs5": "^3.1.8",
     "datatables.net-fixedheader-bs5": "^5.1.2",

@@ -9,10 +9,6 @@ permalink: /analytics/file-types/
 
 <canvas id="chart-file-types" width="400" height="200"></canvas>
 
-<canvas id="chart-file-types-by-org" width="400" height="200"></canvas>
-
-<canvas id="chart-file-types-per-dataset" width="400" height="200"></canvas>
-
 <script>
         document.addEventListener('DOMContentLoaded', () => {
 
@@ -55,11 +51,9 @@ permalink: /analytics/file-types/
                         },
                         options: {
                                 scales: {
-                                        yAxes: [{
-                                                ticks: {
-                                                        beginAtZero: true
-                                                }
-                                        }]
+                                        y: {
+                                                beginAtZero: true
+                                        }
                                 }
                         }
                 });
