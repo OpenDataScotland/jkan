@@ -10,7 +10,12 @@ module.exports = (env, argv) => {
   return {
     entry: {
       vendor: path.resolve(__dirname, 'assets/scripts/src/vendor.js'),
-      bundle: path.resolve(__dirname, 'assets/scripts/src/index.js'),
+      // Shares vendor's modules (e.g. lodash) instead of bundling its own
+      // copies; vendor.js must be loaded on the page before bundle.js.
+      bundle: {
+        import: path.resolve(__dirname, 'assets/scripts/src/index.js'),
+        dependOn: 'vendor'
+      },
     },
     output: {
       path: outputPath,
@@ -70,6 +75,13 @@ module.exports = (env, argv) => {
           }
         })
       ]
+    },
+    // Webpack's default budget is 244 KiB. These leave some headroom over the
+    // current sizes so the warnings flag real growth rather than firing on
+    // every build. Revisit them if a deliberate addition pushes past them.
+    performance: {
+      maxAssetSize: 768 * 1024,
+      maxEntrypointSize: 1024 * 1024
     },
     externals: {},
     devServer: {
