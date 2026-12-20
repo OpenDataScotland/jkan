@@ -20,10 +20,6 @@ permalink: /analytics/
 
 <script>
         document.addEventListener('DOMContentLoaded', () => {
-                Chart
-                        .plugins
-                        .register(barValueLabelPlugin);
-
                 const datasetCanvas = document.getElementById('chart-datasets-by-org');
                 const datafilesCanvas = document.getElementById('chart-datafiles-by-org');
 
@@ -61,37 +57,46 @@ permalink: /analytics/
                 return Math.max(minimumHeight, rowCount * rowHeight + padding);
         }
 
-        function setCanvasHeight(canvas, height) {
-                canvas.height = height;
+        // Keeps the chart's height proportional to the number of rows as it
+        // resizes with its container, relative to the canvas's width attribute.
+        function calculateAspectRatio(canvas, rowCount) {
+                return canvas.width / calculateChartHeight(rowCount);
         }
 
         const baseChartOptions = {
-                legend: {
-                        display: false
+                indexAxis: 'y',
+                datasets: {
+                        bar: {
+                                barPercentage: 0.75,
+                                categoryPercentage: 1
+                        }
+                },
+                plugins: {
+                        legend: {
+                                display: false
+                        }
                 },
                 scales: {
-                        xAxes: [
-                                {
-                                        ticks: {
-                                                beginAtZero: true
-                                        }
+                        x: {
+                                beginAtZero: true
+                        },
+                        y: {
+                                grid: {
+                                        display: false
                                 }
-                        ],
-                        yAxes: [
-                                {
-                                        barPercentage: 0.75,
-                                        categoryPercentage: 1,
-                                        gridLines: {
-                                                display: false
-                                        }
-                                }
-                        ]
+                        }
                 }
         };
 
         const barValueLabelPlugin = {
+                id: 'barValueLabel',
                 afterDatasetsDraw: function (chart) {
                         const ctx = chart.ctx;
+                        ctx.save();
+                        ctx.fillStyle = '#314455';
+                        ctx.font = `bold 12px ${Chart.defaults.font.family}`;
+                        ctx.textAlign = 'left';
+                        ctx.textBaseline = 'middle';
                         chart
                                 .data
                                 .datasets
@@ -101,18 +106,11 @@ permalink: /analytics/
                                                 .data
                                                 .forEach(function (bar, index) {
                                                         const data = dataset.data[index];
-                                                        const model = bar._model;
-                                                        const xPosition = Math.max(model.x, model.base) + 8;
-                                                        const yPosition = model.y;
-                                                        ctx.fillStyle = '#314455';
-                                                        ctx.font = Chart
-                                                                .helpers
-                                                                .fontString(12, 'bold', Chart.defaults.global.defaultFontFamily);
-                                                        ctx.textAlign = 'left';
-                                                        ctx.textBaseline = 'middle';
-                                                        ctx.fillText(data, xPosition, yPosition);
+                                                        const xPosition = Math.max(bar.x, bar.base) + 8;
+                                                        ctx.fillText(data, xPosition, bar.y);
                                                 });
                                 });
+                        ctx.restore();
                 }
         };
 
@@ -136,11 +134,9 @@ permalink: /analytics/
                         .map('count')
                         .value();
 
-                let targetHeight = calculateChartHeight(labels.length);
-                setCanvasHeight(canvas, targetHeight);
-
                 new Chart(ctx, {
-                        type: 'horizontalBar',
+                        type: 'bar',
+                        plugins: [barValueLabelPlugin],
                         data: {
                                 labels: labels,
                                 datasets: [
@@ -153,10 +149,15 @@ permalink: /analytics/
                                 ]
                         },
                         options: _.merge({}, baseChartOptions, {
-                                title: {
-                                        display: true,
-                                        text: 'Distinct datasets by organisation',
-                                        fontSize: 18
+                                aspectRatio: calculateAspectRatio(canvas, labels.length),
+                                plugins: {
+                                        title: {
+                                                display: true,
+                                                text: 'Distinct datasets by organisation',
+                                                font: {
+                                                        size: 18
+                                                }
+                                        }
                                 }
                         })
                 });
@@ -189,11 +190,9 @@ permalink: /analytics/
                         .map('count')
                         .value();
 
-                let targetHeight = calculateChartHeight(labels.length);
-                setCanvasHeight(canvas, targetHeight);
-
                 new Chart(ctx, {
-                        type: 'horizontalBar',
+                        type: 'bar',
+                        plugins: [barValueLabelPlugin],
                         data: {
                                 labels: labels,
                                 datasets: [
@@ -206,10 +205,15 @@ permalink: /analytics/
                                 ]
                         },
                         options: _.merge({}, baseChartOptions, {
-                                title: {
-                                        display: true,
-                                        text: 'Total data files per organisation',
-                                        fontSize: 18
+                                aspectRatio: calculateAspectRatio(canvas, labels.length),
+                                plugins: {
+                                        title: {
+                                                display: true,
+                                                text: 'Total data files per organisation',
+                                                font: {
+                                                        size: 18
+                                                }
+                                        }
                                 }
                         })
                 });
