@@ -5,7 +5,7 @@ category:
 - Housing and Estates
 - Planning and Development
 date_created: '2017-01-27'
-date_updated: '2026-03-31'
+date_updated: '2026-12-22'
 license: 'Custom licence: Open'
 maintainer: Aberdeenshire Council
 notes: "<p>A Polling District is a geographical subdivision of an electoral area such\
@@ -39,12 +39,12 @@ resources:
 - format: OTHER
   name: Where to vote
   url: https://www.aberdeenshire.gov.uk/council-and-democracy/elections/where-to-vote/
-- format: OTHER
-  name: Map of Polling Districts & Places
-  url: https://gis.aberdeenshire.gov.uk/maps/Map.aspx?&MapName=Elections
-- format: ZIP
-  name: Polling Places 2026
-  url: https://data.spatialhub.scot/dataset/f9c153cb-5d6f-4d0e-a86c-c4301b6d008d/resource/5fa88e51-1be9-4796-a8f6-dca3a96e7106/download/pollingplaces2026.zip
+- format: REST
+  name: Polling Places REST
+  url: https://services2.arcgis.com/VIguPNrHLCWUHr2B/arcgis/rest/services/Polling_Places_2026/FeatureServer
+- format: KMZ
+  name: Polling_Places KML
+  url: https://data.spatialhub.scot/dataset/f9c153cb-5d6f-4d0e-a86c-c4301b6d008d/resource/96b88e15-1805-4eee-955b-60aa882a2023/download/polling_places.kmz
 schema: default
 title: Polling Places - Aberdeenshire
 ---

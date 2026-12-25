@@ -2,7 +2,7 @@
 category:
 - Uncategorised
 date_created: '2024-09-11'
-date_updated: '2026-10-23'
+date_updated: '2026-12-21'
 license: 'Custom licence: Restricted'
 maintainer: Highlands and Islands Airports Limited (HIAL)
 notes: <p>Highlands and Islands Airports Limited (HIAL) operate 11 regional airports.
@@ -11,7 +11,7 @@ notes: <p>Highlands and Islands Airports Limited (HIAL) operate 11 regional airp
   to or surrounding our aerodromes. This is to ensure any developments or activity
   do not adversely affect the safe operation of landing or departing aircraft.</p>
 organization: Highlands and Islands Airports Limited (HIAL)
-original_dataset_link: https://data.spatialhub.scot/dataset/hial_safeguarding_zones-unknown
+original_dataset_link: https://data.spatialhub.scot/dataset/hial_safeguarding_zones-hial
 records: null
 resources:
 - format: WFS

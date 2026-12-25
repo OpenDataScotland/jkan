@@ -5,7 +5,7 @@ category:
 - Planning and Development
 - Transportation
 date_created: '2023-06-14'
-date_updated: '2026-10-16'
+date_updated: '2026-12-21'
 license: 'Custom licence: Restricted'
 maintainer: Improvement Service
 notes: "<p>This planning application data has been created using a custom built 'Cloud\

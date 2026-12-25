@@ -2,7 +2,7 @@
 category:
 - Health and Social Care
 date_created: '2019-04-02'
-date_updated: '2026-12-01'
+date_updated: '2026-12-22'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Public Health Scotland
 notes: <p>The data presented includes number of planned operations, number of cancelled

@@ -4,7 +4,7 @@ category:
 - Law and Licensing
 - Public Safety
 - Transportation
-date_created: '2024-08-06'
+date_created: '2026-11-08'
 date_updated: '2026-11-08'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
@@ -20,11 +20,8 @@ notes: "<div style='color:#40566c; font-size:24px; line-height:1.25; margin:0 0 
   \ line-height:1.25; margin:0 0 12px;'><strong>Data status and updates</strong></div><p\
   \ style='margin:0 0 24px;'>Police Scotland publishes these records as provisional\
   \ management information. They are not official statistics and should not be compared\
-  \ directly with official statistics.</p><p style='margin:0 0 24px;'>Police Scotland\
-  \ publishes the source data quarterly, using snapshots taken on 2 January, 2 April,\
-  \ 2 July and 2 October. Earlier records are refreshed to reflect the latest information\
-  \ held, so figures for previous periods may change.</p><div style='color:#40566c;\
-  \ font-size:20px; line-height:1.25; margin:0 0 12px;'><strong>How the data is recorded</strong></div><p\
+  \ directly with official statistics.</p><div style='color:#40566c; font-size:20px;\
+  \ line-height:1.25; margin:0 0 12px;'><strong>How the data is recorded</strong></div><p\
   \ style='margin:0 0 24px;'>Police Scotland adopted the Collision Recording and Sharing\
   \ system (CRaSH) in 2019. Before CRaSH, Police Scotland compiled STATS19 data from\
   \ several legacy systems. Differences in data structures and recording practices\
@@ -41,12 +38,42 @@ notes: "<div style='color:#40566c; font-size:24px; line-height:1.25; margin:0 0 
   \ traffic collisions and casualties. The Department for Transport also publishes\
   \ historical collision statistics for periods before 2020.</p></div>"
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/5066aa3bfff0440d8714efbfa9cc0d1d
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/178a20e684ce4598a83bd6ffeedbd03d_0
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/maps/5066aa3bfff0440d8714efbfa9cc0d1d
+  url: https://data-stirling-council.hub.arcgis.com/datasets/178a20e684ce4598a83bd6ffeedbd03d_0
+- format: ARCGIS GEOSERVICE
+  name: Esri REST
+  url: https://services-eu1.arcgis.com/cECIr59LclpO818r/arcgis/rest/services/police_scotland_road_traffic_collisions_forth_valley_area/FeatureServer
+- format: CSV
+  name: CSV
+  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/178a20e684ce4598a83bd6ffeedbd03d/csv?layers=0
+- format: ZIP
+  name: Shapefile
+  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/178a20e684ce4598a83bd6ffeedbd03d/shapefile?layers=0
+- format: GEOJSON
+  name: GeoJSON
+  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/178a20e684ce4598a83bd6ffeedbd03d/geojson?layers=0
+- format: KML
+  name: KML
+  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/178a20e684ce4598a83bd6ffeedbd03d/kml?layers=0
+- format: ZIP
+  name: File Geodatabase
+  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/178a20e684ce4598a83bd6ffeedbd03d/filegdb?layers=0
+- format: TXT
+  name: Feature Collection
+  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/178a20e684ce4598a83bd6ffeedbd03d/featureCollection?layers=0
+- format: MS EXCEL
+  name: Excel
+  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/178a20e684ce4598a83bd6ffeedbd03d/excel?layers=0
+- format: GPKG
+  name: GeoPackage
+  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/178a20e684ce4598a83bd6ffeedbd03d/geoPackage?layers=0
+- format: GDB
+  name: SQLite Geodatabase
+  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/178a20e684ce4598a83bd6ffeedbd03d/sqlite?layers=0
 schema: default
 title: 'Road Traffic Collisions Forth Valley Area: Police Scotland 2020 Onwards'
 ---

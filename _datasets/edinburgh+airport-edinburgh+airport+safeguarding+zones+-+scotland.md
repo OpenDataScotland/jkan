@@ -4,7 +4,7 @@ category:
 - Planning and Development
 - Public Safety
 date_created: '2025-11-14'
-date_updated: '2026-10-23'
+date_updated: '2026-12-21'
 license: 'Custom licence: Restricted'
 maintainer: Edinburgh Airport
 notes: '<p>Edinburgh Airport has several safeguarding zones: a 30km radius for general
@@ -14,7 +14,7 @@ notes: '<p>Edinburgh Airport has several safeguarding zones: a 30km radius for g
   the airport on applications within the zones to prevent adverse impacts on flight
   safety.</p>'
 organization: Edinburgh Airport
-original_dataset_link: https://data.spatialhub.scot/dataset/edinburgh_airport_safeguarding_zones-unknown
+original_dataset_link: https://data.spatialhub.scot/dataset/edinburgh_airport_safeguarding_zones-ednair
 records: null
 resources:
 - format: WFS

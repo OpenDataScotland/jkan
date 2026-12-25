@@ -4,7 +4,7 @@ category:
 - Housing and Estates
 - Transportation
 date_created: '2017-11-13'
-date_updated: '2024-02-26'
+date_updated: '2026-12-22'
 license: 'Custom licence: Open'
 maintainer: Aberdeenshire Council
 notes: <p>Councils collect various datasets to do with their cycle network. These
@@ -18,11 +18,14 @@ original_dataset_link: https://data.spatialhub.scot/dataset/cycling_network-as
 records: null
 resources:
 - format: KMZ
-  name: Cycle routes
-  url: https://data.spatialhub.scot/dataset/c4d5e1b2-a66a-4584-ab87-d053b40191ad/resource/e08cf07e-4278-4ca5-874c-dcfa56708fa9/download/aberdeenshire_cycle_routes.kmz
-- format: OTHER
-  name: Map of Cycle Routes
-  url: https://gis.aberdeenshire.gov.uk/maps/map.aspx?x=337908&y=813529&resolution=200&epsg=27700&mapname=aberdeenshire&baseLayer=OS%20Greyscale&datalayers=Cycle%20Routes
+  name: Cycle routes KMZ
+  url: https://data.spatialhub.scot/dataset/c4d5e1b2-a66a-4584-ab87-d053b40191ad/resource/e08cf07e-4278-4ca5-874c-dcfa56708fa9/download/long_distance_cycling_routes.kmz
+- format: REST
+  name: Long Distance Cycling Routes REST
+  url: https://services2.arcgis.com/VIguPNrHLCWUHr2B/arcgis/rest/services/Long_Distance_Cycling_Routes/FeatureServer
+- format: ZIP
+  name: Long Distance Cycling Routes SHAPE
+  url: https://data.spatialhub.scot/dataset/c4d5e1b2-a66a-4584-ab87-d053b40191ad/resource/30afa9e3-d264-49a7-bb38-cd3191c062db/download/long_distance_cycling_routes.zip
 schema: default
 title: Cycling Network - Aberdeenshire
 ---

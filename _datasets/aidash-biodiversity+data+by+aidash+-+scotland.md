@@ -3,27 +3,21 @@ category:
 - Food and Environment
 - Planning and Development
 date_created: '2026-11-18'
-date_updated: '2026-12-17'
+date_updated: '2026-12-21'
 license: 'Custom licence: Restricted'
 maintainer: AiDASH
-notes: '<p>Consistent, reliable biodiversity information about development sites across
-  Scotland. </p>
-
-  <p>These assessments are commissioned from AiDASH by developers to understand the
-  biodiversity characteristics of their sites, and to inform development planning.</p>
-
-  <p>Assessment outputs are then made available to local planning authorities, enabling
-  them to access consistent biodiversity information without needing to commission
-  their own underlying assessments.</p>
-
-  <p>This dataset comprises three layers - points (recording individual features such
-  as trees), lines (recording linear features such as hedgerows and watercourses),
-  and polygons (recording larger areas of habitat as well as site and/or study area
-  boundaries).</p>
-
-  <p>The dataset will be updated as and when new survey data is created and provided.</p>'
+notes: <p>Consistent, reliable biodiversity information about development sites across
+  Scotland.   These assessments are commissioned from AiDASH by developers to understand
+  the biodiversity characteristics of their sites, and to inform development planning.  Assessment
+  outputs are then made available to local planning authorities, enabling them to
+  access consistent biodiversity information without needing to commission their own
+  underlying assessments.  This dataset comprises three layers - points (recording
+  individual features such as trees), lines (recording linear features such as hedgerows
+  and watercourses), and polygons (recording larger areas of habitat as well as site
+  and/or study area boundaries).  The dataset will be updated as and when new survey
+  data is created and provided.</p>
 organization: AiDASH
-original_dataset_link: https://data.spatialhub.scot/dataset/biodiversity-data-by-aidash-scotland
+original_dataset_link: https://data.spatialhub.scot/dataset/biodiversity_data_by_aidash-ai
 records: null
 resources:
 - format: WFS

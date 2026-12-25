@@ -7,7 +7,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2017-11-13'
-date_updated: '2023-07-27'
+date_updated: '2026-12-22'
 license: 'Custom licence: Open'
 maintainer: Aberdeenshire Council
 notes: '<p>Each Local Authority should have a list of libraries within their Council
@@ -24,9 +24,18 @@ organization: Aberdeenshire Council
 original_dataset_link: https://data.spatialhub.scot/dataset/libraries-as
 records: null
 resources:
-- format: ZIP
-  name: Libraries (incl Mobile)
-  url: https://data.spatialhub.scot/dataset/11e87996-1e72-4110-9fc9-7e8f0bdee3b6/resource/33688c90-098d-4c60-8d82-c8652060aefe/download/libraries.zip
+- format: REST
+  name: Libraries REST
+  url: https://services2.arcgis.com/VIguPNrHLCWUHr2B/arcgis/rest/services/Libraries/FeatureServer
+- format: REST
+  name: Mobile Library Stops REST
+  url: https://services2.arcgis.com/VIguPNrHLCWUHr2B/arcgis/rest/services/Mobile_Library_Stops/FeatureServer
+- format: KMZ
+  name: Libraries KML
+  url: https://data.spatialhub.scot/dataset/11e87996-1e72-4110-9fc9-7e8f0bdee3b6/resource/9a5395b0-28b3-4293-826e-4f07e1487f8c/download/libraries.kmz
+- format: KMZ
+  name: Mobile Library Stops KML
+  url: https://data.spatialhub.scot/dataset/11e87996-1e72-4110-9fc9-7e8f0bdee3b6/resource/7b0e6184-c93e-4ff3-814b-d1c6401918d1/download/mobile_library_stops.kmz
 schema: default
 title: Libraries - Aberdeenshire
 ---

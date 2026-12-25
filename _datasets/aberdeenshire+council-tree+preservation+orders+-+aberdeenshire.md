@@ -8,7 +8,7 @@ category:
 - Planning and Development
 - Sport and Leisure
 date_created: '2017-01-27'
-date_updated: '2025-12-09'
+date_updated: '2026-12-22'
 license: 'Custom licence: Open'
 maintainer: Aberdeenshire Council
 notes: '<p><em>Whilst TPOs are a legal requirement they may not always be digitised
@@ -43,12 +43,18 @@ organization: Aberdeenshire Council
 original_dataset_link: https://data.spatialhub.scot/dataset/tree_preservation_orders-as
 records: null
 resources:
-- format: ZIP
-  name: TPOs - Single Trees and Groups
-  url: https://data.spatialhub.scot/dataset/af8af530-cdc9-43e3-a239-65fa34e0b065/resource/356cd09f-476c-4d1a-98e3-d2d9b12068c1/download/tpo_09122025.zip
-- format: OTHER
-  name: Interactive Map of TPOs
-  url: https://gis.aberdeenshire.gov.uk/maps/Map.aspx?MapName=TPOs
+- format: REST
+  name: TPO Single Trees REST
+  url: https://services2.arcgis.com/VIguPNrHLCWUHr2B/arcgis/rest/services/Tree_Preservation_Orders/FeatureServer
+- format: REST
+  name: TPO Groups / Woodlands REST
+  url: https://services2.arcgis.com/VIguPNrHLCWUHr2B/arcgis/rest/services/Tree_Preservation_Orders/FeatureServer
+- format: KMZ
+  name: TPO Single Trees KML
+  url: https://data.spatialhub.scot/dataset/af8af530-cdc9-43e3-a239-65fa34e0b065/resource/f9fc56bf-7f9e-4e80-bf09-062490d32989/download/tree_preservation_orders_single.kmz
+- format: KMZ
+  name: TPO Groups / Woodlands KML
+  url: https://data.spatialhub.scot/dataset/af8af530-cdc9-43e3-a239-65fa34e0b065/resource/95e1b247-16e6-46d2-8349-0cad13e440e9/download/tree_preservation_orders_groups.kmz
 schema: default
 title: Tree Preservation Orders - Aberdeenshire
 ---

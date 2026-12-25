@@ -6,7 +6,7 @@ category:
 - Sport and Leisure
 - Transportation
 date_created: '2017-11-13'
-date_updated: '2024-01-29'
+date_updated: '2026-12-22'
 license: 'Custom licence: Open'
 maintainer: Aberdeenshire Council
 notes: "<p>Most councils will keep a record of their car parks, bays and zones. Therefore\
@@ -21,13 +21,13 @@ records: null
 resources:
 - format: ZIP
   name: Car Parks SHAPE
-  url: https://data.spatialhub.scot/dataset/9868697a-eee9-472a-9ae2-596668dc1f6e/resource/d51b7c4f-2951-4257-be00-90955e9f4d9d/download/carparks.zip
+  url: https://data.spatialhub.scot/dataset/9868697a-eee9-472a-9ae2-596668dc1f6e/resource/d51b7c4f-2951-4257-be00-90955e9f4d9d/download/council_managed_car_parks.zip
 - format: KMZ
   name: Car Parks KML
-  url: https://data.spatialhub.scot/dataset/9868697a-eee9-472a-9ae2-596668dc1f6e/resource/513c83c7-a65d-4974-825b-891dfdb772f5/download/car_parks.kmz
-- format: OTHER
-  name: Map of Car Parks
-  url: https://gis.aberdeenshire.gov.uk/maps/Map.aspx?&MapName=parking
+  url: https://data.spatialhub.scot/dataset/9868697a-eee9-472a-9ae2-596668dc1f6e/resource/513c83c7-a65d-4974-825b-891dfdb772f5/download/council_managed_car_parks.kmz
+- format: REST
+  name: Car Parks REST
+  url: https://services2.arcgis.com/VIguPNrHLCWUHr2B/arcgis/rest/services/Council_Managed_Car_Parks/FeatureServer
 schema: default
 title: Car Parking - Aberdeenshire
 ---

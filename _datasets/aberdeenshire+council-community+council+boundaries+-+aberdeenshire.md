@@ -4,7 +4,7 @@ category:
 - Elections / Politics
 - Planning and Development
 date_created: '2016-05-24'
-date_updated: '2025-06-05'
+date_updated: '2026-12-22'
 license: 'Custom licence: Open'
 maintainer: Aberdeenshire Council
 notes: '<p>Community councils are required to be established by local authorities.
@@ -27,7 +27,13 @@ records: null
 resources:
 - format: ZIP
   name: Community Councils SHAPE
-  url: https://data.spatialhub.scot/dataset/fd4c1b90-1623-4512-a7cf-790d8a882e79/resource/6640fb15-a2d7-42b3-8067-3ce084448802/download/communitycouncils.zip
+  url: https://data.spatialhub.scot/dataset/fd4c1b90-1623-4512-a7cf-790d8a882e79/resource/6640fb15-a2d7-42b3-8067-3ce084448802/download/community_councils.zip
+- format: REST
+  name: Community Councils REST
+  url: https://services2.arcgis.com/VIguPNrHLCWUHr2B/arcgis/rest/services/Community_Councils/FeatureServer
+- format: KMZ
+  name: Community Councils KML
+  url: https://data.spatialhub.scot/dataset/fd4c1b90-1623-4512-a7cf-790d8a882e79/resource/ce62a303-a56d-459a-a403-3e7e28ebba7d/download/community_councils.kmz
 schema: default
 title: Community Council Boundaries - Aberdeenshire
 ---
