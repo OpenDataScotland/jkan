@@ -61,6 +61,25 @@ const BLOCK_ELEMENTS = new Set([
   'TBODY', 'TD', 'TFOOT', 'TH', 'THEAD', 'TR', 'UL'
 ])
 
+// Index the full description without tags, attributes or non-content text.
+export function htmlToSearchText(html) {
+  if (!html || !/[<&]/.test(html)) return html || ''
+
+  const template = document.createElement('template')
+  template.innerHTML = html
+  const content = template.content
+  content.querySelectorAll('style, script, noscript, title, [hidden]').forEach(node => node.remove())
+
+  // Keep paragraphs apart but preserve words split by inline formatting.
+  for (const node of content.querySelectorAll('*')) {
+    if (node.tagName === 'BR' || BLOCK_ELEMENTS.has(node.tagName)) {
+      node.before(' ')
+      node.after(' ')
+    }
+  }
+  return content.textContent
+}
+
 // Returns the first line of an HTML string, keeping its inline markup, and
 // shortens it to maxLength characters at a word boundary, adding an ellipsis.
 // A line ends at a <br>, a newline in the text, or the edge of a block element,
