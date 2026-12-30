@@ -13,7 +13,7 @@
 import {pick, defaults, filter} from 'lodash'
 
 import TmplDatasetItem from '../templates/dataset-item'
-import {queryByHook, setContent, createDatasetFilters} from '../util'
+import {queryByHook, setContent, createDatasetFilters, htmlToSearchText} from '../util'
 
 export default class {
   constructor (opts) {
@@ -56,14 +56,12 @@ export default class {
   // Returns a function that can be used to search an array of datasets
   // The function returns the filtered array of datasets
   _createSearchFunction (datasets) {
-    const keys = ['title', 'notes']
+    const searchText = datasets.map(dataset =>
+      `${dataset.title || ''} ${htmlToSearchText(dataset.notes)}`.toLowerCase()
+    )
     return function (query) {
-      const lowerCaseQuery = query.toLowerCase()
-      return filter(datasets, function (dataset) {
-        return keys.reduce(function (previousValue, key) {
-          return previousValue || (dataset[key] && dataset[key].toLowerCase().indexOf(lowerCaseQuery) !== -1)
-        }, false)
-      })
+      const terms = query.toLowerCase().trim().split(/\s+/)
+      return datasets.filter((dataset, index) => terms.every(term => searchText[index].includes(term)))
     }
   }
 }
