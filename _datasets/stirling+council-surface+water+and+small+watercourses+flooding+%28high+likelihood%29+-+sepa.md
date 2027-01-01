@@ -1,7 +1,7 @@
 ---
 category:
 - Uncategorised
-date_created: '2026-03-07'
+date_created: '2026-03-08'
 date_updated: '2026-03-08'
 license: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 maintainer: Stirling Council
@@ -22,33 +22,15 @@ notes: '<p>The following probabilities are available for surface water &amp; sma
 
   <p>https://map.sepa.org.uk/server/rest/services/Open/Flood_Maps/MapServer</p>
 
-  <p><strong>When using this dataset, a visibility scale has been set due to the size
+  <p><strong>When using this map, a visibility scale has been set due to the size
   and number of records.</strong></p>'
 organization: Stirling Council
-original_dataset_link: https://data-stirling-council.hub.arcgis.com/datasets/48b1720604ee414fbdfbb41afaa3b422_3
+original_dataset_link: https://data-stirling-council.hub.arcgis.com/maps/5ad70891e7d941f7b01e0b40e41c3562
 records: null
 resources:
 - format: ARCGIS HUB DATASET
   name: Web Page
-  url: https://data-stirling-council.hub.arcgis.com/datasets/48b1720604ee414fbdfbb41afaa3b422_3
-- format: ARCGIS GEOSERVICE
-  name: Esri REST
-  url: https://map.sepa.org.uk/server/rest/services/Open/Flood_Maps/MapServer/3
-- format: OGC WMS
-  name: OGC WMS
-  url: https://map.sepa.org.uk/server/services/Open/Flood_Maps/MapServer/WMSServer?request=GetCapabilities&service=WMS
-- format: CSV
-  name: CSV
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/48b1720604ee414fbdfbb41afaa3b422/csv?layers=3
-- format: ZIP
-  name: Shapefile
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/48b1720604ee414fbdfbb41afaa3b422/shapefile?layers=3
-- format: GEOJSON
-  name: GeoJSON
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/48b1720604ee414fbdfbb41afaa3b422/geojson?layers=3
-- format: KML
-  name: KML
-  url: https://data-stirling-council.hub.arcgis.com/api/download/v1/items/48b1720604ee414fbdfbb41afaa3b422/kml?layers=3
+  url: https://data-stirling-council.hub.arcgis.com/maps/5ad70891e7d941f7b01e0b40e41c3562
 schema: default
 title: Surface water and small watercourses flooding (high likelihood) - sepa
 ---

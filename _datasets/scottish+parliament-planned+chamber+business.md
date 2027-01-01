@@ -3,7 +3,7 @@ category:
 - Business and Economy
 - Council and Government
 date_created: ''
-date_updated: '2026-12-25'
+date_updated: '2027-01-01'
 license: https://www.parliament.scot/about/copyright
 maintainer: Scottish Parliament
 notes: <p>This dataset contains Motions lodged by the Parliamentary Bureau that sets
