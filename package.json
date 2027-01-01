@@ -22,14 +22,14 @@
     "sass": "^1.109.0",
     "sass-loader": "^17.2.0",
     "terser-webpack-plugin": "^5.6.1",
-    "webpack": "^5.114.1",
+    "webpack": "^5.114.4",
     "webpack-cli": "^7.3.3",
     "webpack-dev-server": "^6.4.1"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
     "bootstrap": "^5.3.9",
-    "chart.js": "^4.6.3",
+    "chart.js": "^4.6.4",
     "core-js": "^3.52.0",
     "datatables.net-bs5": "^3.1.8",
     "datatables.net-fixedheader-bs5": "^5.1.2",
